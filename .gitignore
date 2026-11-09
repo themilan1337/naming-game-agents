@@ -1,0 +1,11 @@
+results/llm/*.checkpoint.jsonl
+logs/
+results/workers_ai/replay/*.answers.jsonl
+results/workers_ai_pilot/replay/*.answers.jsonl
+results/workers_ai*/llm/*.checkpoint.jsonl
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/

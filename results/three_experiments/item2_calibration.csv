@@ -1,0 +1,13 @@
+model,prompt,n_rows,predicted_share_t1_writes_argmax,observed_share_t1_writes_argmax
+Gemma 4 26B A4B,memory,4255,0.9821,0.9761
+Gemma 4 26B A4B,history,4255,0.9902,0.9836
+Llama 3.3 70B fp8,memory,4255,0.9706,0.9721
+Llama 3.3 70B fp8,history,4255,0.9439,0.946
+Qwen2.5 Coder 32B,memory,4255,0.8085,0.8306
+Qwen2.5 Coder 32B,history,4255,0.9327,0.9484
+Llama 4 Scout 17B,memory,4255,0.9652,0.9684
+Llama 4 Scout 17B,history,4255,0.9639,0.9637
+Mistral Small 3.1 24B,memory,4255,0.8297,0.8475
+Mistral Small 3.1 24B,history,4255,0.7151,0.6878
+Llama 3.1 8B fp8,memory,4255,0.4463,0.4638
+Llama 3.1 8B fp8,history,4255,0.4281,0.4089

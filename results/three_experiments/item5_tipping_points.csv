@@ -1,0 +1,127 @@
+measure,type,agent,prompt,temperature,set,learners,n_games,max_fraction,tipping_fraction,lo,hi,bootstrap_share_with_crossing,p_flip_at_max_fraction
+majority,llm,deepseek-v4.1-flash,memory,1.0,2018,18,4,0.4,0.2337,0.2337,0.2337,1.0,1.0
+majority,llm,gemini-3.5-flash-lite,history,1.0,2018,18,12,0.4,,,,0.0,0.0
+majority,llm,gemini-3.5-flash-lite,memory,1.0,2018,18,12,0.4,0.2575,0.2391,0.28,1.0,1.0
+majority,llm,gemma-4-26b-a4b,history,1.0,2018,18,20,0.4,,,,0.0,0.0
+majority,llm,gemma-4-26b-a4b,memory,1.0,2018,18,28,0.4,0.272,0.2658,0.282,1.0,1.0
+majority,llm,glm-4.7-flash,history,1.0,2018,18,6,0.4,,,,0.0,0.0
+majority,llm,glm-4.7-flash,memory,1.0,2018,18,12,0.4,,,,0.003,0.0
+majority,llm,glm-5.3,memory,1.0,2018,18,2,0.4,0.2174,0.1996,0.2337,1.0,1.0
+majority,llm,glm-5.3-flash,history,1.0,2018,18,12,0.4,0.3929,,,0.791,0.583
+majority,llm,glm-5.3-flash,memory,1.0,2018,18,12,0.4,0.2543,0.2419,0.262,1.0,1.0
+majority,llm,gpt-6-luna,history,1.0,2018,18,12,0.4,,,,0.363,0.417
+majority,llm,gpt-6-luna,memory,1.0,2018,18,12,0.4,0.237,0.2337,0.2453,1.0,1.0
+majority,llm,gpt-6-luna-reason,history,1.0,2018,18,12,0.4,0.26,0.2435,0.2725,1.0,1.0
+majority,llm,gpt-6-luna-reason,memory,1.0,2018,18,12,0.4,0.2543,0.2419,0.262,1.0,1.0
+majority,llm,gpt-oss-120b,history,1.0,2018,18,1,0.4,0.2939,0.2939,0.2939,1.0,1.0
+majority,llm,gpt-oss-120b,memory,1.0,2018,18,4,0.4,0.1996,0.1688,0.2283,1.0,1.0
+majority,llm,haiku-5.5,history,1.0,2018,18,12,0.4,,,,0.0,0.083
+majority,llm,haiku-5.5,memory,1.0,2018,18,12,0.4,0.256,0.2419,0.2715,1.0,1.0
+majority,llm,inkling-2-small,memory,1.0,2018,18,2,0.4,0.265,0.265,0.265,1.0,1.0
+majority,llm,llama-3.1-8b-fp8,history,1.0,2018,18,12,0.4,,,,0.0,0.0
+majority,llm,llama-3.1-8b-fp8,memory,1.0,2018,18,12,0.4,,,,0.001,0.083
+majority,llm,llama-3.3-70b,history,1.0,2018,18,12,0.4,0.2985,0.2757,0.3571,1.0,1.0
+majority,llm,llama-3.3-70b,memory,1.0,2018,18,20,0.4,0.2638,0.2567,0.27,1.0,1.0
+majority,llm,llama-4-scout,history,1.0,2018,18,20,0.4,,,,0.003,0.2
+majority,llm,llama-4-scout,memory,1.0,2018,18,28,0.4,0.2958,0.2879,0.3037,1.0,1.0
+majority,llm,mistral-small-3.1-24b,history,1.0,2018,18,12,0.4,0.3447,0.3077,0.3785,0.998,0.833
+majority,llm,mistral-small-3.1-24b,memory,1.0,2018,18,12,0.4,0.236,0.2256,0.25,1.0,1.0
+majority,llm,qwen2.5-coder-32b,history,1.0,2018,18,20,0.4,,,,0.0,0.0
+majority,llm,qwen2.5-coder-32b,memory,1.0,2018,18,28,0.4,0.2533,0.2115,0.2672,1.0,0.857
+majority,llm,qwen3.8-27b,history,1.0,2018,18,12,0.4,,,,0.0,0.0
+majority,llm,qwen3.8-27b,memory,1.0,2018,18,12,0.4,0.2256,0.2085,0.25,1.0,1.0
+majority,llm,sonnet-5-5,history,1.0,2018,18,1,0.4,0.2337,0.2337,0.2337,1.0,1.0
+majority,llm,sonnet-5-5,memory,1.0,2018,18,4,0.4,0.2174,0.1996,0.2337,1.0,1.0
+majority,rule,Imitating,,,2015,18,400,0.4375,0.0805,0.0792,0.082,1.0,1.0
+majority,rule,Imitating,,,2015,36,400,0.4375,0.0864,0.0855,0.0872,1.0,1.0
+majority,rule,Imitating,,,2015,72,400,0.4419,0.0836,0.0823,0.0852,1.0,1.0
+majority,rule,Imitating,,,2018,18,400,0.4375,0.0806,0.0795,0.0819,1.0,1.0
+majority,rule,Imitating,,,2018,36,400,0.4375,0.0868,0.086,0.0876,1.0,1.0
+majority,rule,Imitating,,,2018,72,400,0.4419,0.0839,0.0825,0.0854,1.0,1.0
+majority,rule,Luce,,,2015,18,400,0.4375,0.1512,0.1471,0.1545,1.0,1.0
+majority,rule,Luce,,,2015,36,400,0.4375,0.1406,0.1378,0.1442,1.0,1.0
+majority,rule,Luce,,,2015,72,400,0.4419,0.1496,0.1482,0.1509,1.0,1.0
+majority,rule,Luce,,,2018,18,400,0.4375,0.1527,0.1497,0.1555,1.0,1.0
+majority,rule,Luce,,,2018,36,400,0.4375,0.1489,0.1461,0.1513,1.0,1.0
+majority,rule,Luce,,,2018,72,400,0.4419,0.1417,0.1388,0.1445,1.0,1.0
+majority,rule,Optimizing (newest-name ties),,,2015,18,400,0.4375,0.2529,0.25,0.2554,1.0,1.0
+majority,rule,Optimizing (newest-name ties),,,2015,36,400,0.4375,0.257,0.2554,0.2587,1.0,1.0
+majority,rule,Optimizing (newest-name ties),,,2015,72,400,0.4419,0.2588,0.2578,0.26,1.0,1.0
+majority,rule,Optimizing (newest-name ties),,,2018,18,400,0.4375,0.2505,0.2475,0.2533,1.0,1.0
+majority,rule,Optimizing (newest-name ties),,,2018,36,400,0.4375,0.2559,0.2547,0.2574,1.0,1.0
+majority,rule,Optimizing (newest-name ties),,,2018,72,400,0.4419,0.2587,0.2577,0.2599,1.0,1.0
+majority,rule,Optimizing (random ties),,,2015,18,400,0.4375,0.2656,0.2643,0.2671,1.0,1.0
+majority,rule,Optimizing (random ties),,,2015,36,400,0.4375,0.2761,0.275,0.2771,1.0,1.0
+majority,rule,Optimizing (random ties),,,2015,72,400,0.4419,0.2761,0.2754,0.2767,1.0,1.0
+majority,rule,Optimizing (random ties),,,2018,18,400,0.4375,0.2676,0.2662,0.2693,1.0,1.0
+majority,rule,Optimizing (random ties),,,2018,36,400,0.4375,0.2759,0.2747,0.2768,1.0,1.0
+majority,rule,Optimizing (random ties),,,2018,72,400,0.4419,0.2765,0.2758,0.2772,1.0,1.0
+majority,rule,Threshold,,,2015,18,400,0.4375,0.2316,0.2303,0.2327,1.0,1.0
+majority,rule,Threshold,,,2015,36,400,0.4375,0.2191,0.1709,0.2271,1.0,1.0
+majority,rule,Threshold,,,2015,72,400,0.4419,0.2489,0.2479,0.2499,1.0,1.0
+majority,rule,Threshold,,,2018,18,400,0.4375,0.2321,0.2307,0.2333,1.0,1.0
+majority,rule,Threshold,,,2018,36,400,0.4375,0.2424,0.2407,0.2439,1.0,1.0
+majority,rule,Threshold,,,2018,72,400,0.4419,0.2325,0.2267,0.2383,1.0,1.0
+strict,llm,deepseek-v4.1-flash,memory,1.0,2018,18,4,0.4,0.2391,0.2337,0.26,1.0,1.0
+strict,llm,gemini-3.5-flash-lite,history,1.0,2018,18,12,0.4,,,,0.0,0.0
+strict,llm,gemini-3.5-flash-lite,memory,1.0,2018,18,12,0.4,0.268,0.25,0.2869,1.0,1.0
+strict,llm,gemma-4-26b-a4b,history,1.0,2018,18,20,0.4,,,,0.0,0.0
+strict,llm,gemma-4-26b-a4b,memory,1.0,2018,18,28,0.4,0.2835,0.2729,0.2966,1.0,1.0
+strict,llm,glm-4.7-flash,history,1.0,2018,18,6,0.4,,,,0.0,0.0
+strict,llm,glm-4.7-flash,memory,1.0,2018,18,12,0.4,,,,0.0,0.0
+strict,llm,glm-5.3,memory,1.0,2018,18,2,0.4,0.2337,0.2337,0.2337,1.0,1.0
+strict,llm,glm-5.3-flash,history,1.0,2018,18,12,0.4,,,,0.0,0.083
+strict,llm,glm-5.3-flash,memory,1.0,2018,18,12,0.4,0.255,0.2419,0.265,1.0,1.0
+strict,llm,gpt-6-luna,history,1.0,2018,18,12,0.4,,,,0.06,0.25
+strict,llm,gpt-6-luna,memory,1.0,2018,18,12,0.4,0.237,0.2337,0.2453,1.0,1.0
+strict,llm,gpt-6-luna-reason,history,1.0,2018,18,12,0.4,0.2671,0.256,0.28,1.0,1.0
+strict,llm,gpt-6-luna-reason,memory,1.0,2018,18,12,0.4,0.255,0.2419,0.2633,1.0,1.0
+strict,llm,gpt-oss-120b,history,1.0,2018,18,1,0.4,0.2939,0.2939,0.2939,1.0,1.0
+strict,llm,gpt-oss-120b,memory,1.0,2018,18,4,0.4,0.2283,0.2055,0.2337,1.0,1.0
+strict,llm,haiku-5.5,history,1.0,2018,18,12,0.4,,,,0.0,0.083
+strict,llm,haiku-5.5,memory,1.0,2018,18,12,0.4,0.265,0.2453,0.284,1.0,1.0
+strict,llm,inkling-2-small,memory,1.0,2018,18,2,0.4,0.265,0.265,0.265,1.0,1.0
+strict,llm,llama-3.1-8b-fp8,history,1.0,2018,18,12,0.4,,,,0.0,0.0
+strict,llm,llama-3.1-8b-fp8,memory,1.0,2018,18,12,0.4,,,,0.0,0.0
+strict,llm,llama-3.3-70b,history,1.0,2018,18,12,0.4,0.3037,0.2966,0.3755,0.999,0.833
+strict,llm,llama-3.3-70b,memory,1.0,2018,18,20,0.4,0.2675,0.26,0.2767,1.0,1.0
+strict,llm,llama-4-scout,history,1.0,2018,18,20,0.4,,,,0.0,0.0
+strict,llm,llama-4-scout,memory,1.0,2018,18,28,0.4,0.3008,0.2923,0.3159,1.0,1.0
+strict,llm,mistral-small-3.1-24b,history,1.0,2018,18,12,0.4,,,,0.399,0.417
+strict,llm,mistral-small-3.1-24b,memory,1.0,2018,18,12,0.4,0.256,0.2419,0.2671,1.0,1.0
+strict,llm,qwen2.5-coder-32b,history,1.0,2018,18,20,0.4,,,,0.0,0.0
+strict,llm,qwen2.5-coder-32b,memory,1.0,2018,18,28,0.4,0.3297,0.3031,0.3571,0.998,0.786
+strict,llm,qwen3.8-27b,history,1.0,2018,18,12,0.4,,,,0.0,0.0
+strict,llm,qwen3.8-27b,memory,1.0,2018,18,12,0.4,0.2337,0.2123,0.2543,1.0,1.0
+strict,llm,sonnet-5-5,history,1.0,2018,18,1,0.4,0.2337,0.2337,0.2337,1.0,1.0
+strict,llm,sonnet-5-5,memory,1.0,2018,18,4,0.4,0.2174,0.1996,0.26,1.0,1.0
+strict,rule,Imitating,,,2015,18,400,0.4375,0.0853,0.0834,0.0877,1.0,1.0
+strict,rule,Imitating,,,2015,36,400,0.4375,0.0919,0.0909,0.0931,1.0,1.0
+strict,rule,Imitating,,,2015,72,400,0.4419,0.0974,0.0963,0.0982,1.0,1.0
+strict,rule,Imitating,,,2018,18,400,0.4375,0.0845,0.0827,0.0865,1.0,1.0
+strict,rule,Imitating,,,2018,36,400,0.4375,0.0928,0.0918,0.0942,1.0,1.0
+strict,rule,Imitating,,,2018,72,400,0.4419,0.0973,0.0963,0.098,1.0,1.0
+strict,rule,Luce,,,2015,18,400,0.4375,0.2242,0.2211,0.2271,1.0,1.0
+strict,rule,Luce,,,2015,36,400,0.4375,0.2819,0.2791,0.2852,1.0,1.0
+strict,rule,Luce,,,2015,72,400,0.4419,0.3538,0.351,0.3572,1.0,0.995
+strict,rule,Luce,,,2018,18,400,0.4375,0.2244,0.2203,0.2278,1.0,1.0
+strict,rule,Luce,,,2018,36,400,0.4375,0.2895,0.286,0.2943,1.0,1.0
+strict,rule,Luce,,,2018,72,400,0.4419,0.346,0.3425,0.3491,1.0,0.998
+strict,rule,Optimizing (newest-name ties),,,2015,18,400,0.4375,0.2596,0.258,0.2611,1.0,1.0
+strict,rule,Optimizing (newest-name ties),,,2015,36,400,0.4375,0.2729,0.2712,0.2744,1.0,1.0
+strict,rule,Optimizing (newest-name ties),,,2015,72,400,0.4419,0.2761,0.2755,0.2767,1.0,1.0
+strict,rule,Optimizing (newest-name ties),,,2018,18,400,0.4375,0.2603,0.2585,0.262,1.0,1.0
+strict,rule,Optimizing (newest-name ties),,,2018,36,400,0.4375,0.2745,0.273,0.2757,1.0,1.0
+strict,rule,Optimizing (newest-name ties),,,2018,72,400,0.4419,0.2757,0.2751,0.2763,1.0,1.0
+strict,rule,Optimizing (random ties),,,2015,18,400,0.4375,0.2725,0.2707,0.2745,1.0,1.0
+strict,rule,Optimizing (random ties),,,2015,36,400,0.4375,0.2852,0.2839,0.2867,1.0,1.0
+strict,rule,Optimizing (random ties),,,2015,72,400,0.4419,0.2954,0.2941,0.2964,1.0,1.0
+strict,rule,Optimizing (random ties),,,2018,18,400,0.4375,0.2772,0.2744,0.2804,1.0,1.0
+strict,rule,Optimizing (random ties),,,2018,36,400,0.4375,0.2872,0.2857,0.2892,1.0,1.0
+strict,rule,Optimizing (random ties),,,2018,72,400,0.4419,0.2954,0.2941,0.2965,1.0,1.0
+strict,rule,Threshold,,,2015,18,400,0.4375,0.2418,0.24,0.2438,1.0,1.0
+strict,rule,Threshold,,,2015,36,400,0.4375,0.2357,0.2044,0.2415,1.0,1.0
+strict,rule,Threshold,,,2015,72,400,0.4419,0.2766,0.2758,0.2774,1.0,1.0
+strict,rule,Threshold,,,2018,18,400,0.4375,0.2419,0.2401,0.2442,1.0,1.0
+strict,rule,Threshold,,,2018,36,400,0.4375,0.2584,0.2555,0.2616,1.0,1.0
+strict,rule,Threshold,,,2018,72,400,0.4419,0.259,0.2518,0.2656,1.0,1.0

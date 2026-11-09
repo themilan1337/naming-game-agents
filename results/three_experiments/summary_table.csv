@@ -1,0 +1,430 @@
+agent,prompt,column,value,n_games,preliminary,lo,hi
+people,,"Next choice (Fig. 3A, M=12)",-,,,,
+people,,"Next choice, rounds 13+, rows where TP predicts",-,,,,
+people,,P(top name) at 5 / 6 / 7 of 12 slots,0.55 / 0.65 / 0.73,,,,
+people,,"Rounds, 2015 N=24",20 to 30*,,,,
+people,,"Rounds, 2015 N=48",20 to 30*,,,,
+people,,"Rounds, 2015 N=96",20 to 30*,,,,
+people,,"Rounds, 2018 N=24",-,,,,
+people,,"Rounds, 2018 N=48",-,,,,
+people,,"Rounds, 2018 N=96",-,,,,
+people,,"Critical mass, paper design (N=24)",20 to 25*,,,,
+people,,"Critical mass, 2018 design (18 learners + k)",-,,,,
+optimize,,"Next choice (Fig. 3A, M=12)",0.689,,,,
+optimize,,"Next choice, rounds 13+, rows where TP predicts",-,,,,
+optimize,,P(top name) at 5 / 6 / 7 of 12 slots,1.00 / 1.00 / 1.00,,,,
+optimize,,"Rounds, 2015 N=24",21 (2000/2000),2000,False,20.0,21.0
+optimize,,"Rounds, 2015 N=48",18 (2000/2000),2000,False,18.0,18.0
+optimize,,"Rounds, 2015 N=96",22 (2000/2000),2000,False,22.0,22.0
+optimize,,"Rounds, 2018 N=24",15 (2000/2000),2000,False,15.0,15.0
+optimize,,"Rounds, 2018 N=48",25 (2000/2000),2000,False,25.0,25.0
+optimize,,"Rounds, 2018 N=96",28 (1999/2000),2000,False,28.0,28.0
+optimize,,"Critical mass, paper design (N=24)",0.27,,,,
+optimize,,"Critical mass, 2018 design (18 learners + k)","0.27 [0.27, 0.27]",,,,
+imitate,,"Next choice (Fig. 3A, M=12)",0.764,,,,
+imitate,,"Next choice, rounds 13+, rows where TP predicts",-,,,,
+imitate,,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+imitate,,"Rounds, 2015 N=24",25 (1999/2000),2000,False,25.0,26.0
+imitate,,"Rounds, 2015 N=48",20 (2000/2000),2000,False,19.0,20.0
+imitate,,"Rounds, 2015 N=96",26 (2000/2000),2000,False,25.0,26.0
+imitate,,"Rounds, 2018 N=24",14 (2000/2000),2000,False,14.0,14.0
+imitate,,"Rounds, 2018 N=48",28 (2000/2000),2000,False,28.0,28.0
+imitate,,"Rounds, 2018 N=96",31 (1999/2000),2000,False,31.0,31.0
+imitate,,"Critical mass, paper design (N=24)",0.12,,,,
+imitate,,"Critical mass, 2018 design (18 learners + k)","0.08 [0.08, 0.08]",,,,
+luce,,"Next choice (Fig. 3A, M=12)",0.449,,,,
+luce,,"Next choice, rounds 13+, rows where TP predicts",-,,,,
+luce,,P(top name) at 5 / 6 / 7 of 12 slots,0.42 / 0.50 / 0.58,,,,
+luce,,"Rounds, 2015 N=24",>75 (974/2000),2000,False,75.0,76.0
+luce,,"Rounds, 2015 N=48",67 (1313/2000),2000,False,67.0,68.0
+luce,,"Rounds, 2015 N=96",>75 (0/2000),2000,False,76.0,76.0
+luce,,"Rounds, 2018 N=24",46 (1971/2000),2000,False,46.0,47.0
+luce,,"Rounds, 2018 N=48",>75 (229/2000),2000,False,76.0,76.0
+luce,,"Rounds, 2018 N=96",>75 (0/2000),2000,False,76.0,76.0
+luce,,"Critical mass, paper design (N=24)",0.15,,,,
+luce,,"Critical mass, 2018 design (18 learners + k)","0.15 [0.15, 0.16]",,,,
+threshold,,"Next choice (Fig. 3A, M=12)",0.879,,,,
+threshold,,"Next choice, rounds 13+, rows where TP predicts",0.879,,,,
+threshold,,P(top name) at 5 / 6 / 7 of 12 slots,0.42 / 0.50 / 0.58,,,,
+threshold,,"Rounds, 2015 N=24",52 (1334/2000),2000,False,51.0,53.0
+threshold,,"Rounds, 2015 N=48",37 (1999/2000),2000,False,37.0,37.0
+threshold,,"Rounds, 2015 N=96",66 (1886/2000),2000,False,66.0,66.0
+threshold,,"Rounds, 2018 N=24",30 (2000/2000),2000,False,30.0,30.0
+threshold,,"Rounds, 2018 N=48",65 (1388/2000),2000,False,64.0,66.0
+threshold,,"Rounds, 2018 N=96",>75 (706/2000),2000,False,76.0,76.0
+threshold,,"Critical mass, paper design (N=24)",0.24,,,,
+threshold,,"Critical mass, 2018 design (18 learners + k)","0.23 [0.23, 0.23]",,,,
+gemma-4-26b-a4b,memory,"Next choice (Fig. 3A, M=12)",0.618,,,,
+gemma-4-26b-a4b,memory,"Next choice, rounds 13+, rows where TP predicts",0.876,,,,
+gemma-4-26b-a4b,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.89 / 0.94 / 0.97,,,,
+gemma-4-26b-a4b,memory,"Rounds, 2015 N=24",21 (40/40),40,False,17.0,24.5
+gemma-4-26b-a4b,memory,"Rounds, 2015 N=48",17 (40/40),40,False,16.5,18.0
+gemma-4-26b-a4b,memory,"Rounds, 2015 N=96",21 (40/40),40,False,20.0,21.0
+gemma-4-26b-a4b,memory,"Rounds, 2018 N=24",14 (40/40),40,False,14.0,15.0
+gemma-4-26b-a4b,memory,"Rounds, 2018 N=48",24 (28/28),28,False,22.0,25.0
+gemma-4-26b-a4b,memory,"Rounds, 2018 N=96",27 (28/28),28,False,24.5,29.0
+gemma-4-26b-a4b,memory,"Critical mass, paper design (N=24)",0.26 (32),32,False,0.2473742652282929,0.2645060555682552
+gemma-4-26b-a4b,memory,"Critical mass, 2018 design (18 learners + k)","0.27 [0.27, 0.28] (28)",28,False,0.2658,0.282
+gemma-4-26b-a4b,history,"Next choice (Fig. 3A, M=12)",0.770,,,,
+gemma-4-26b-a4b,history,"Next choice, rounds 13+, rows where TP predicts",0.908,,,,
+gemma-4-26b-a4b,history,P(top name) at 5 / 6 / 7 of 12 slots,0.53 / 0.66 / 0.74,,,,
+gemma-4-26b-a4b,history,"Rounds, 2015 N=24",>75 (10/40),40,False,76.0,76.0
+gemma-4-26b-a4b,history,"Rounds, 2015 N=48",>75 (0/24),24,False,76.0,76.0
+gemma-4-26b-a4b,history,"Rounds, 2015 N=96",>75 (0/24),24,False,76.0,76.0
+gemma-4-26b-a4b,history,"Rounds, 2018 N=24",>75 (14/32),32,False,35.0,76.0
+gemma-4-26b-a4b,history,"Rounds, 2018 N=48",>75 (0/12),12,False,76.0,76.0
+gemma-4-26b-a4b,history,"Rounds, 2018 N=96",>75 (0/12),12,False,76.0,76.0
+gemma-4-26b-a4b,history,"Critical mass, paper design (N=24)",>0.42 (32),32,False,,
+gemma-4-26b-a4b,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (20),20,False,,
+llama-3.3-70b,memory,"Next choice (Fig. 3A, M=12)",0.637,,,,
+llama-3.3-70b,memory,"Next choice, rounds 13+, rows where TP predicts",0.879,,,,
+llama-3.3-70b,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.77 / 0.86 / 0.91,,,,
+llama-3.3-70b,memory,"Rounds, 2015 N=24",22 (40/40),40,False,17.0,25.5
+llama-3.3-70b,memory,"Rounds, 2015 N=48",16 (40/40),40,False,16.0,18.0
+llama-3.3-70b,memory,"Rounds, 2015 N=96",19 (40/40),40,False,19.0,19.0
+llama-3.3-70b,memory,"Rounds, 2018 N=24",14.5 (40/40),40,False,13.0,16.0
+llama-3.3-70b,memory,"Rounds, 2018 N=48",23 (20/20),20,False,21.0,26.0
+llama-3.3-70b,memory,"Rounds, 2018 N=96",26 (20/20),20,False,23.0,30.0
+llama-3.3-70b,memory,"Critical mass, paper design (N=24)",0.25 (16),16,False,0.23623434843151242,0.26656645860605854
+llama-3.3-70b,memory,"Critical mass, 2018 design (18 learners + k)","0.26 [0.26, 0.27] (20)",20,False,0.2567,0.27
+llama-3.3-70b,history,"Next choice (Fig. 3A, M=12)",0.744,,,,
+llama-3.3-70b,history,"Next choice, rounds 13+, rows where TP predicts",0.878,,,,
+llama-3.3-70b,history,P(top name) at 5 / 6 / 7 of 12 slots,0.63 / 0.74 / 0.76,,,,
+llama-3.3-70b,history,"Rounds, 2015 N=24",30.5 (40/40),40,False,21.5,37.5
+llama-3.3-70b,history,"Rounds, 2015 N=48",22.5 (40/40),40,False,19.5,24.0
+llama-3.3-70b,history,"Rounds, 2015 N=96",24 (37/37),37,False,24.0,25.0
+llama-3.3-70b,history,"Rounds, 2018 N=24",16 (24/24),24,False,13.5,17.0
+llama-3.3-70b,history,"Rounds, 2018 N=48",31 (12/12),12,False,27.5,37.0
+llama-3.3-70b,history,"Rounds, 2018 N=96",37 (12/12),12,False,34.5,44.5
+llama-3.3-70b,history,"Critical mass, paper design (N=24)",0.30 (16),16,False,0.1965510475651189,0.3518056668525658
+llama-3.3-70b,history,"Critical mass, 2018 design (18 learners + k)","0.30 [0.28, 0.36] (12)",12,False,0.2757,0.3571
+qwen2.5-coder-32b,memory,"Next choice (Fig. 3A, M=12)",0.571,,,,
+qwen2.5-coder-32b,memory,"Next choice, rounds 13+, rows where TP predicts",0.826,,,,
+qwen2.5-coder-32b,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.79 / 0.80 / 0.76,,,,
+qwen2.5-coder-32b,memory,"Rounds, 2015 N=24",22.5 (40/40),40,False,18.0,27.0
+qwen2.5-coder-32b,memory,"Rounds, 2015 N=48",18.5 (40/40),40,False,18.0,23.0
+qwen2.5-coder-32b,memory,"Rounds, 2015 N=96",60 (24/40),40,False,32.5,76.0
+qwen2.5-coder-32b,memory,"Rounds, 2018 N=24",15 (40/40),40,False,15.0,16.0
+qwen2.5-coder-32b,memory,"Rounds, 2018 N=48",29.5 (25/28),28,False,24.5,33.5
+qwen2.5-coder-32b,memory,"Rounds, 2018 N=96",35 (24/28),28,False,31.0,51.5
+qwen2.5-coder-32b,memory,"Critical mass, paper design (N=24)",0.16 (32),32,False,0.125,0.21176613406945727
+qwen2.5-coder-32b,memory,"Critical mass, 2018 design (18 learners + k)","0.25 [0.21, 0.27] (28)",28,False,0.2115,0.2672
+qwen2.5-coder-32b,history,"Next choice (Fig. 3A, M=12)",0.731,,,,
+qwen2.5-coder-32b,history,"Next choice, rounds 13+, rows where TP predicts",0.876,,,,
+qwen2.5-coder-32b,history,P(top name) at 5 / 6 / 7 of 12 slots,0.52 / 0.64 / 0.71,,,,
+qwen2.5-coder-32b,history,"Rounds, 2015 N=24",62.5 (23/40),40,False,41.0,76.0
+qwen2.5-coder-32b,history,"Rounds, 2015 N=48",36 (17/24),24,False,30.0,70.0
+qwen2.5-coder-32b,history,"Rounds, 2015 N=96",66 (24/24),24,False,65.0,67.0
+qwen2.5-coder-32b,history,"Rounds, 2018 N=24",26 (25/32),32,False,18.0,37.5
+qwen2.5-coder-32b,history,"Rounds, 2018 N=48",>75 (6/20),20,False,75.0,76.0
+qwen2.5-coder-32b,history,"Rounds, 2018 N=96",>75 (3/20),20,False,76.0,76.0
+qwen2.5-coder-32b,history,"Critical mass, paper design (N=24)",>0.42 (32),32,False,,
+qwen2.5-coder-32b,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (20),20,False,,
+llama-4-scout,memory,"Next choice (Fig. 3A, M=12)",0.602,,,,
+llama-4-scout,memory,"Next choice, rounds 13+, rows where TP predicts",0.877,,,,
+llama-4-scout,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.85 / 0.88 / 0.90,,,,
+llama-4-scout,memory,"Rounds, 2015 N=24",20.5 (40/40),40,False,16.0,24.0
+llama-4-scout,memory,"Rounds, 2015 N=48",17 (40/40),40,False,17.0,18.5
+llama-4-scout,memory,"Rounds, 2015 N=96",19 (40/40),40,False,19.0,19.5
+llama-4-scout,memory,"Rounds, 2018 N=24",15.5 (40/40),40,False,15.0,16.0
+llama-4-scout,memory,"Rounds, 2018 N=48",23.5 (28/28),28,False,22.0,24.5
+llama-4-scout,memory,"Rounds, 2018 N=96",27 (28/28),28,False,24.0,30.0
+llama-4-scout,memory,"Critical mass, paper design (N=24)",0.27 (32),32,False,0.2402939963627133,0.29173295900753904
+llama-4-scout,memory,"Critical mass, 2018 design (18 learners + k)","0.30 [0.29, 0.30] (28)",28,False,0.2879,0.3037
+llama-4-scout,history,"Next choice (Fig. 3A, M=12)",0.685,,,,
+llama-4-scout,history,"Next choice, rounds 13+, rows where TP predicts",0.851,,,,
+llama-4-scout,history,P(top name) at 5 / 6 / 7 of 12 slots,0.49 / 0.61 / 0.70,,,,
+llama-4-scout,history,"Rounds, 2015 N=24",47 (34/40),40,False,35.0,54.0
+llama-4-scout,history,"Rounds, 2015 N=48",64 (15/24),24,False,58.0,76.0
+llama-4-scout,history,"Rounds, 2015 N=96",68.5 (18/24),24,False,62.0,72.0
+llama-4-scout,history,"Rounds, 2018 N=24",32.5 (30/32),32,False,18.0,36.5
+llama-4-scout,history,"Rounds, 2018 N=48",53.5 (15/20),20,False,48.0,68.5
+llama-4-scout,history,"Rounds, 2018 N=96",>75 (9/20),20,False,63.0,76.0
+llama-4-scout,history,"Critical mass, paper design (N=24)",>0.42 (32),32,False,,
+llama-4-scout,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (20),20,False,,
+deepseek-v4.1-flash,memory,"Next choice (Fig. 3A, M=12)",0.565,,,,
+deepseek-v4.1-flash,memory,"Next choice, rounds 13+, rows where TP predicts",0.867,,,,
+deepseek-v4.1-flash,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+deepseek-v4.1-flash,memory,"Rounds, 2015 N=24",23.5 (8/8),8,False,15.0,28.0
+deepseek-v4.1-flash,memory,"Rounds, 2015 N=48",17 (8/8),8,False,16.0,22.0
+deepseek-v4.1-flash,memory,"Rounds, 2015 N=96",23 (8/8),8,False,22.0,23.5
+deepseek-v4.1-flash,memory,"Rounds, 2018 N=24",14 (8/8),8,False,14.0,15.0
+deepseek-v4.1-flash,memory,"Rounds, 2018 N=48",25.5 (4/4),4,True,22.0,33.0
+deepseek-v4.1-flash,memory,"Rounds, 2018 N=96",36.5 (4/4),4,True,29.0,41.0
+deepseek-v4.1-flash,memory,"Critical mass, paper design (N=24)",0.24 (8),8,False,0.22032752322955595,0.259838695944432
+deepseek-v4.1-flash,memory,"Critical mass, 2018 design (18 learners + k)","0.23 [0.23, 0.23] (4)",4,True,0.2337,0.2337
+deepseek-v4.1-flash,history,"Next choice (Fig. 3A, M=12)",0.772,,,,
+deepseek-v4.1-flash,history,"Next choice, rounds 13+, rows where TP predicts",0.906,,,,
+deepseek-v4.1-flash,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+deepseek-v4.1-flash,history,"Rounds, 2015 N=24",-,,,,
+deepseek-v4.1-flash,history,"Rounds, 2015 N=48",-,,,,
+deepseek-v4.1-flash,history,"Rounds, 2015 N=96",-,,,,
+deepseek-v4.1-flash,history,"Rounds, 2018 N=24",-,,,,
+deepseek-v4.1-flash,history,"Rounds, 2018 N=48",-,,,,
+deepseek-v4.1-flash,history,"Rounds, 2018 N=96",-,,,,
+deepseek-v4.1-flash,history,"Critical mass, paper design (N=24)",-,,,,
+deepseek-v4.1-flash,history,"Critical mass, 2018 design (18 learners + k)",-,,,,
+qwen3.8-27b,memory,"Next choice (Fig. 3A, M=12)",0.638,,,,
+qwen3.8-27b,memory,"Next choice, rounds 13+, rows where TP predicts",0.876,,,,
+qwen3.8-27b,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.74 / 0.80 / 0.80,,,,
+qwen3.8-27b,memory,"Rounds, 2015 N=24",20 (24/24),24,False,16.0,26.5
+qwen3.8-27b,memory,"Rounds, 2015 N=48",18 (24/24),24,False,17.0,24.0
+qwen3.8-27b,memory,"Rounds, 2015 N=96",20 (24/24),24,False,20.0,20.0
+qwen3.8-27b,memory,"Rounds, 2018 N=24",14 (24/24),24,False,14.0,14.5
+qwen3.8-27b,memory,"Rounds, 2018 N=48",26.5 (12/12),12,False,23.5,32.0
+qwen3.8-27b,memory,"Rounds, 2018 N=96",31 (12/12),12,False,28.5,36.5
+qwen3.8-27b,memory,"Critical mass, paper design (N=24)",0.21 (16),16,False,0.18968276481924468,0.22659845352351124
+qwen3.8-27b,memory,"Critical mass, 2018 design (18 learners + k)","0.23 [0.21, 0.25] (12)",12,False,0.2085,0.25
+qwen3.8-27b,history,"Next choice (Fig. 3A, M=12)",0.792,,,,
+qwen3.8-27b,history,"Next choice, rounds 13+, rows where TP predicts",0.916,,,,
+qwen3.8-27b,history,P(top name) at 5 / 6 / 7 of 12 slots,0.56 / 0.67 / 0.74,,,,
+qwen3.8-27b,history,"Rounds, 2015 N=24",31 (24/24),24,False,17.0,34.0
+qwen3.8-27b,history,"Rounds, 2015 N=48",26 (24/24),24,False,20.0,45.0
+qwen3.8-27b,history,"Rounds, 2015 N=96",27 (24/24),24,False,26.0,28.0
+qwen3.8-27b,history,"Rounds, 2018 N=24",16 (24/24),24,False,15.0,18.0
+qwen3.8-27b,history,"Rounds, 2018 N=48",45 (12/12),12,False,34.0,49.5
+qwen3.8-27b,history,"Rounds, 2018 N=96",49 (10/12),12,False,44.0,64.0
+qwen3.8-27b,history,"Critical mass, paper design (N=24)",0.39 (16),16,False,,
+qwen3.8-27b,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
+glm-5.3,memory,"Next choice (Fig. 3A, M=12)",0.602,,,,
+glm-5.3,memory,"Next choice, rounds 13+, rows where TP predicts",0.885,,,,
+glm-5.3,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+glm-5.3,memory,"Rounds, 2015 N=24",20.5 (4/4),4,True,15.0,25.0
+glm-5.3,memory,"Rounds, 2015 N=48",19 (4/4),4,True,18.0,22.0
+glm-5.3,memory,"Rounds, 2015 N=96",22 (4/4),4,True,22.0,24.0
+glm-5.3,memory,"Rounds, 2018 N=24",14 (4/4),4,True,14.0,15.0
+glm-5.3,memory,"Rounds, 2018 N=48",29 (2/2),2,True,24.0,34.0
+glm-5.3,memory,"Rounds, 2018 N=96",28.5 (2/2),2,True,27.0,30.0
+glm-5.3,memory,"Critical mass, paper design (N=24)",0.23 (4),4,True,0.22197564196625091,0.23515950985615344
+glm-5.3,memory,"Critical mass, 2018 design (18 learners + k)","0.22 [0.20, 0.23] (2)",2,True,0.1996,0.2337
+inkling-2-small,memory,"Next choice (Fig. 3A, M=12)",0.605,,,,
+inkling-2-small,memory,"Next choice, rounds 13+, rows where TP predicts",0.885,,,,
+inkling-2-small,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+inkling-2-small,memory,"Rounds, 2015 N=24",21.5 (4/4),4,True,15.0,30.0
+inkling-2-small,memory,"Rounds, 2015 N=48",18.5 (4/4),4,True,17.0,21.0
+inkling-2-small,memory,"Rounds, 2015 N=96",22 (4/4),4,True,22.0,22.0
+inkling-2-small,memory,"Rounds, 2018 N=24",14.5 (4/4),4,True,14.0,15.0
+inkling-2-small,memory,"Rounds, 2018 N=48",27 (2/2),2,True,24.0,30.0
+inkling-2-small,memory,"Rounds, 2018 N=96",30 (2/2),2,True,25.0,35.0
+inkling-2-small,memory,"Critical mass, paper design (N=24)",0.25 (4),4,True,0.23364653401797175,0.2646131018153118
+inkling-2-small,memory,"Critical mass, 2018 design (18 learners + k)","0.27 [0.27, 0.27] (2)",2,True,0.265,0.265
+gpt-oss-120b,memory,"Next choice (Fig. 3A, M=12)",0.593,,,,
+gpt-oss-120b,memory,"Next choice, rounds 13+, rows where TP predicts",0.850,,,,
+gpt-oss-120b,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gpt-oss-120b,memory,"Rounds, 2015 N=24",17 (12/12),12,False,13.0,33.5
+gpt-oss-120b,memory,"Rounds, 2015 N=48",20.5 (8/8),8,False,19.0,25.0
+gpt-oss-120b,memory,"Rounds, 2015 N=96",25 (8/8),8,False,24.0,26.0
+gpt-oss-120b,memory,"Rounds, 2018 N=24",15.5 (8/8),8,False,13.0,17.0
+gpt-oss-120b,memory,"Rounds, 2018 N=48",28 (4/4),4,True,25.0,37.0
+gpt-oss-120b,memory,"Rounds, 2018 N=96",37 (4/4),4,True,30.0,43.0
+gpt-oss-120b,memory,"Critical mass, paper design (N=24)",0.23 (8),8,False,0.2208370322178284,0.22953215297546192
+gpt-oss-120b,memory,"Critical mass, 2018 design (18 learners + k)","0.20 [0.17, 0.23] (4)",4,True,0.1688,0.2283
+gpt-oss-120b,history,"Next choice (Fig. 3A, M=12)",0.668,,,,
+gpt-oss-120b,history,"Next choice, rounds 13+, rows where TP predicts",0.840,,,,
+gpt-oss-120b,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gpt-oss-120b,history,"Rounds, 2015 N=24",25.5 (2/2),2,True,18.0,33.0
+gpt-oss-120b,history,"Rounds, 2015 N=48",20 (2/2),2,True,19.0,21.0
+gpt-oss-120b,history,"Rounds, 2015 N=96",41 (2/2),2,True,39.0,43.0
+gpt-oss-120b,history,"Rounds, 2018 N=24",15 (2/2),2,True,14.0,16.0
+gpt-oss-120b,history,"Rounds, 2018 N=48",43 (1/1),1,True,43.0,43.0
+gpt-oss-120b,history,"Rounds, 2018 N=96",45 (1/1),1,True,45.0,45.0
+gpt-oss-120b,history,"Critical mass, paper design (N=24)",0.30 (8),8,False,0.28587005554501377,0.3144535834847205
+gpt-oss-120b,history,"Critical mass, 2018 design (18 learners + k)","0.29 [0.29, 0.29] (1)",1,True,0.2939,0.2939
+glm-4.7-flash,memory,"Next choice (Fig. 3A, M=12)",0.462,,,,
+glm-4.7-flash,memory,"Next choice, rounds 13+, rows where TP predicts",0.758,,,,
+glm-4.7-flash,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.19 / 0.23 / 0.29,,,,
+glm-4.7-flash,memory,"Rounds, 2015 N=24",>75 (0/24),24,False,76.0,76.0
+glm-4.7-flash,memory,"Rounds, 2015 N=48",>75 (0/24),24,False,76.0,76.0
+glm-4.7-flash,memory,"Rounds, 2015 N=96",>75 (0/24),24,False,76.0,76.0
+glm-4.7-flash,memory,"Rounds, 2018 N=24",>75 (0/24),24,False,76.0,76.0
+glm-4.7-flash,memory,"Rounds, 2018 N=48",>75 (0/12),12,False,76.0,76.0
+glm-4.7-flash,memory,"Rounds, 2018 N=96",>75 (0/12),12,False,76.0,76.0
+glm-4.7-flash,memory,"Critical mass, paper design (N=24)",>0.42 (16),16,False,,
+glm-4.7-flash,memory,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
+glm-4.7-flash,history,"Next choice (Fig. 3A, M=12)",0.568,,,,
+glm-4.7-flash,history,"Next choice, rounds 13+, rows where TP predicts",0.771,,,,
+glm-4.7-flash,history,P(top name) at 5 / 6 / 7 of 12 slots,0.26 / 0.33 / 0.44,,,,
+glm-4.7-flash,history,"Rounds, 2015 N=24",>75 (0/24),24,False,76.0,76.0
+glm-4.7-flash,history,"Rounds, 2015 N=48",>75 (0/12),12,False,76.0,76.0
+glm-4.7-flash,history,"Rounds, 2015 N=96",>75 (0/12),12,False,76.0,76.0
+glm-4.7-flash,history,"Rounds, 2018 N=24",>75 (0/12),12,False,76.0,76.0
+glm-4.7-flash,history,"Rounds, 2018 N=48",>75 (0/6),6,True,76.0,76.0
+glm-4.7-flash,history,"Rounds, 2018 N=96",>75 (0/6),6,True,76.0,76.0
+glm-4.7-flash,history,"Critical mass, paper design (N=24)",>0.42 (16),16,False,,
+glm-4.7-flash,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (6),6,True,,
+mistral-small-3.1-24b,memory,"Next choice (Fig. 3A, M=12)",0.612,,,,
+mistral-small-3.1-24b,memory,"Next choice, rounds 13+, rows where TP predicts",0.879,,,,
+mistral-small-3.1-24b,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.84 / 0.85 / 0.82,,,,
+mistral-small-3.1-24b,memory,"Rounds, 2015 N=24",20.5 (24/24),24,False,16.0,28.0
+mistral-small-3.1-24b,memory,"Rounds, 2015 N=48",19 (24/24),24,False,18.0,25.5
+mistral-small-3.1-24b,memory,"Rounds, 2015 N=96",25 (24/24),24,False,24.0,26.0
+mistral-small-3.1-24b,memory,"Rounds, 2018 N=24",15 (24/24),24,False,14.0,15.0
+mistral-small-3.1-24b,memory,"Rounds, 2018 N=48",26 (12/12),12,False,24.5,28.5
+mistral-small-3.1-24b,memory,"Rounds, 2018 N=96",30 (12/12),12,False,29.0,35.0
+mistral-small-3.1-24b,memory,"Critical mass, paper design (N=24)",0.20 (16),16,False,0.18556889103960103,0.22934220792951315
+mistral-small-3.1-24b,memory,"Critical mass, 2018 design (18 learners + k)","0.24 [0.23, 0.25] (12)",12,False,0.2256,0.25
+mistral-small-3.1-24b,history,"Next choice (Fig. 3A, M=12)",0.668,,,,
+mistral-small-3.1-24b,history,"Next choice, rounds 13+, rows where TP predicts",0.846,,,,
+mistral-small-3.1-24b,history,P(top name) at 5 / 6 / 7 of 12 slots,0.49 / 0.56 / 0.60,,,,
+mistral-small-3.1-24b,history,"Rounds, 2015 N=24",38 (24/24),24,False,22.5,43.0
+mistral-small-3.1-24b,history,"Rounds, 2015 N=48",49.5 (24/24),24,False,39.0,52.5
+mistral-small-3.1-24b,history,"Rounds, 2015 N=96",>75 (6/24),24,False,76.0,76.0
+mistral-small-3.1-24b,history,"Rounds, 2018 N=24",22 (24/24),24,False,19.0,24.0
+mistral-small-3.1-24b,history,"Rounds, 2018 N=48",61.5 (11/12),12,False,46.5,70.5
+mistral-small-3.1-24b,history,"Rounds, 2018 N=96",60 (8/12),12,False,52.5,76.0
+mistral-small-3.1-24b,history,"Critical mass, paper design (N=24)",0.28 (16),16,False,0.20723019867528866,0.38310997794893703
+mistral-small-3.1-24b,history,"Critical mass, 2018 design (18 learners + k)","0.34 [0.31, 0.38] (12)",12,False,0.3077,0.3785
+llama-3.1-8b-fp8,memory,"Next choice (Fig. 3A, M=12)",0.331,,,,
+llama-3.1-8b-fp8,memory,"Next choice, rounds 13+, rows where TP predicts",0.553,,,,
+llama-3.1-8b-fp8,memory,P(top name) at 5 / 6 / 7 of 12 slots,0.22 / 0.27 / 0.33,,,,
+llama-3.1-8b-fp8,memory,"Rounds, 2015 N=24",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,memory,"Rounds, 2015 N=48",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,memory,"Rounds, 2015 N=96",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,memory,"Rounds, 2018 N=24",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,memory,"Rounds, 2018 N=48",>75 (0/12),12,False,76.0,76.0
+llama-3.1-8b-fp8,memory,"Rounds, 2018 N=96",>75 (0/12),12,False,76.0,76.0
+llama-3.1-8b-fp8,memory,"Critical mass, paper design (N=24)",>0.42 (16),16,False,,
+llama-3.1-8b-fp8,memory,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
+llama-3.1-8b-fp8,history,"Next choice (Fig. 3A, M=12)",0.457,,,,
+llama-3.1-8b-fp8,history,"Next choice, rounds 13+, rows where TP predicts",0.648,,,,
+llama-3.1-8b-fp8,history,P(top name) at 5 / 6 / 7 of 12 slots,0.21 / 0.26 / 0.30,,,,
+llama-3.1-8b-fp8,history,"Rounds, 2015 N=24",>75 (6/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,history,"Rounds, 2015 N=48",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,history,"Rounds, 2015 N=96",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,history,"Rounds, 2018 N=24",>75 (0/24),24,False,76.0,76.0
+llama-3.1-8b-fp8,history,"Rounds, 2018 N=48",>75 (0/12),12,False,76.0,76.0
+llama-3.1-8b-fp8,history,"Rounds, 2018 N=96",>75 (0/6),6,True,76.0,76.0
+llama-3.1-8b-fp8,history,"Critical mass, paper design (N=24)",>0.42 (16),16,False,,
+llama-3.1-8b-fp8,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
+haiku-5.5,memory,"Next choice (Fig. 3A, M=12)",0.629,,,,
+haiku-5.5,memory,"Next choice, rounds 13+, rows where TP predicts",0.880,,,,
+haiku-5.5,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+haiku-5.5,memory,"Rounds, 2015 N=24",19 (24/24),24,False,15.0,22.0
+haiku-5.5,memory,"Rounds, 2015 N=48",17 (24/24),24,False,16.0,20.0
+haiku-5.5,memory,"Rounds, 2015 N=96",24 (24/24),24,False,23.5,25.0
+haiku-5.5,memory,"Rounds, 2018 N=24",14 (24/24),24,False,14.0,15.0
+haiku-5.5,memory,"Rounds, 2018 N=48",23.5 (12/12),12,False,21.5,27.5
+haiku-5.5,memory,"Rounds, 2018 N=96",27 (12/12),12,False,25.5,30.0
+haiku-5.5,memory,"Critical mass, paper design (N=24)",0.25 (16),16,False,0.23810195023675476,0.26549863210809027
+haiku-5.5,memory,"Critical mass, 2018 design (18 learners + k)","0.26 [0.24, 0.27] (12)",12,False,0.2419,0.2715
+haiku-5.5,history,"Next choice (Fig. 3A, M=12)",0.779,,,,
+haiku-5.5,history,"Next choice, rounds 13+, rows where TP predicts",0.905,,,,
+haiku-5.5,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+haiku-5.5,history,"Rounds, 2015 N=24",28 (24/24),24,False,15.0,35.0
+haiku-5.5,history,"Rounds, 2015 N=48",23.5 (24/24),24,False,22.0,25.0
+haiku-5.5,history,"Rounds, 2015 N=96",42 (23/24),24,False,39.0,45.0
+haiku-5.5,history,"Rounds, 2018 N=24",15 (24/24),24,False,13.0,16.0
+haiku-5.5,history,"Rounds, 2018 N=48",37.5 (12/12),12,False,31.0,52.0
+haiku-5.5,history,"Rounds, 2018 N=96",37 (12/12),12,False,34.5,41.5
+haiku-5.5,history,"Critical mass, paper design (N=24)",0.40 (16),16,False,,
+haiku-5.5,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
+glm-5.3-flash,memory,"Next choice (Fig. 3A, M=12)",0.628,,,,
+glm-5.3-flash,memory,"Next choice, rounds 13+, rows where TP predicts",0.879,,,,
+glm-5.3-flash,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+glm-5.3-flash,memory,"Rounds, 2015 N=24",18.5 (24/24),24,False,15.0,24.0
+glm-5.3-flash,memory,"Rounds, 2015 N=48",17 (24/24),24,False,16.0,21.0
+glm-5.3-flash,memory,"Rounds, 2015 N=96",21.5 (24/24),24,False,21.0,22.0
+glm-5.3-flash,memory,"Rounds, 2018 N=24",14 (24/24),24,False,14.0,15.0
+glm-5.3-flash,memory,"Rounds, 2018 N=48",24.5 (12/12),12,False,22.0,27.5
+glm-5.3-flash,memory,"Rounds, 2018 N=96",27 (12/12),12,False,25.0,32.0
+glm-5.3-flash,memory,"Critical mass, paper design (N=24)",0.25 (16),16,False,0.23636171845893605,0.2615077584724694
+glm-5.3-flash,memory,"Critical mass, 2018 design (18 learners + k)","0.25 [0.24, 0.26] (12)",12,False,0.2419,0.262
+glm-5.3-flash,history,"Next choice (Fig. 3A, M=12)",0.715,,,,
+glm-5.3-flash,history,"Next choice, rounds 13+, rows where TP predicts",0.862,,,,
+glm-5.3-flash,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+glm-5.3-flash,history,"Rounds, 2015 N=24",32 (24/24),24,False,18.0,41.0
+glm-5.3-flash,history,"Rounds, 2015 N=48",23 (24/24),24,False,21.0,34.0
+glm-5.3-flash,history,"Rounds, 2015 N=96",35.5 (24/24),24,False,34.0,39.0
+glm-5.3-flash,history,"Rounds, 2018 N=24",20 (24/24),24,False,15.0,20.0
+glm-5.3-flash,history,"Rounds, 2018 N=48",44 (12/12),12,False,40.0,54.0
+glm-5.3-flash,history,"Rounds, 2018 N=96",47.5 (11/12),12,False,43.5,54.5
+glm-5.3-flash,history,"Critical mass, paper design (N=24)",0.39 (16),16,False,0.37583255624483886,0.4092480164609463
+glm-5.3-flash,history,"Critical mass, 2018 design (18 learners + k)",0.39 (12),12,False,,
+gpt-6-luna,memory,"Next choice (Fig. 3A, M=12)",0.635,,,,
+gpt-6-luna,memory,"Next choice, rounds 13+, rows where TP predicts",0.881,,,,
+gpt-6-luna,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gpt-6-luna,memory,"Rounds, 2015 N=24",18.5 (24/24),24,False,15.0,24.0
+gpt-6-luna,memory,"Rounds, 2015 N=48",17 (24/24),24,False,17.0,21.0
+gpt-6-luna,memory,"Rounds, 2015 N=96",20 (24/24),24,False,19.0,20.0
+gpt-6-luna,memory,"Rounds, 2018 N=24",14 (24/24),24,False,13.5,15.0
+gpt-6-luna,memory,"Rounds, 2018 N=48",23 (12/12),12,False,21.0,25.5
+gpt-6-luna,memory,"Rounds, 2018 N=96",26 (12/12),12,False,23.5,28.5
+gpt-6-luna,memory,"Critical mass, paper design (N=24)",0.24 (16),16,False,0.22289780283012717,0.2527536188931289
+gpt-6-luna,memory,"Critical mass, 2018 design (18 learners + k)","0.24 [0.23, 0.25] (12)",12,False,0.2337,0.2453
+gpt-6-luna,history,"Next choice (Fig. 3A, M=12)",0.796,,,,
+gpt-6-luna,history,"Next choice, rounds 13+, rows where TP predicts",0.905,,,,
+gpt-6-luna,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gpt-6-luna,history,"Rounds, 2015 N=24",25.5 (24/24),24,False,16.0,31.0
+gpt-6-luna,history,"Rounds, 2015 N=48",23 (24/24),24,False,20.0,28.0
+gpt-6-luna,history,"Rounds, 2015 N=96",25 (24/24),24,False,24.0,26.0
+gpt-6-luna,history,"Rounds, 2018 N=24",14 (24/24),24,False,13.0,15.0
+gpt-6-luna,history,"Rounds, 2018 N=48",38 (12/12),12,False,29.5,40.0
+gpt-6-luna,history,"Rounds, 2018 N=96",35.5 (12/12),12,False,31.5,41.0
+gpt-6-luna,history,"Critical mass, paper design (N=24)",0.37 (16),16,False,0.29051696901898866,0.4078137300624347
+gpt-6-luna,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
+gpt-6-luna-reason,memory,"Next choice (Fig. 3A, M=12)",-,,,,
+gpt-6-luna-reason,memory,"Next choice, rounds 13+, rows where TP predicts",-,,,,
+gpt-6-luna-reason,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gpt-6-luna-reason,memory,"Rounds, 2015 N=24",19 (24/24),24,False,15.0,25.0
+gpt-6-luna-reason,memory,"Rounds, 2015 N=48",18 (24/24),24,False,17.0,21.0
+gpt-6-luna-reason,memory,"Rounds, 2015 N=96",21 (24/24),24,False,21.0,22.0
+gpt-6-luna-reason,memory,"Rounds, 2018 N=24",14.5 (24/24),24,False,14.0,15.0
+gpt-6-luna-reason,memory,"Rounds, 2018 N=48",24 (12/12),12,False,22.5,28.0
+gpt-6-luna-reason,memory,"Rounds, 2018 N=96",27 (12/12),12,False,24.5,30.0
+gpt-6-luna-reason,memory,"Critical mass, paper design (N=24)",0.26 (16),16,False,0.24304394992959508,0.2649704210417725
+gpt-6-luna-reason,memory,"Critical mass, 2018 design (18 learners + k)","0.25 [0.24, 0.26] (12)",12,False,0.2419,0.262
+gpt-6-luna-reason,history,"Next choice (Fig. 3A, M=12)",-,,,,
+gpt-6-luna-reason,history,"Next choice, rounds 13+, rows where TP predicts",-,,,,
+gpt-6-luna-reason,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gpt-6-luna-reason,history,"Rounds, 2015 N=24",22.5 (24/24),24,False,15.0,27.0
+gpt-6-luna-reason,history,"Rounds, 2015 N=48",18 (24/24),24,False,16.0,23.0
+gpt-6-luna-reason,history,"Rounds, 2015 N=96",22 (24/24),24,False,22.0,23.0
+gpt-6-luna-reason,history,"Rounds, 2018 N=24",13 (24/24),24,False,13.0,13.0
+gpt-6-luna-reason,history,"Rounds, 2018 N=48",27 (12/12),12,False,23.0,31.0
+gpt-6-luna-reason,history,"Rounds, 2018 N=96",27.5 (12/12),12,False,26.0,30.5
+gpt-6-luna-reason,history,"Critical mass, paper design (N=24)",0.25 (16),16,False,0.23781952766787062,0.26478344065416515
+gpt-6-luna-reason,history,"Critical mass, 2018 design (18 learners + k)","0.26 [0.24, 0.27] (12)",12,False,0.2435,0.2725
+sonnet-5-5,memory,"Next choice (Fig. 3A, M=12)",0.625,,,,
+sonnet-5-5,memory,"Next choice, rounds 13+, rows where TP predicts",0.882,,,,
+sonnet-5-5,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+sonnet-5-5,memory,"Rounds, 2015 N=24",26.5 (8/8),8,False,15.0,28.0
+sonnet-5-5,memory,"Rounds, 2015 N=48",17 (8/8),8,False,17.0,19.0
+sonnet-5-5,memory,"Rounds, 2015 N=96",29.5 (8/8),8,False,28.0,31.0
+sonnet-5-5,memory,"Rounds, 2018 N=24",14 (8/8),8,False,14.0,15.0
+sonnet-5-5,memory,"Rounds, 2018 N=48",27 (4/4),4,True,25.0,33.0
+sonnet-5-5,memory,"Rounds, 2018 N=96",27.5 (4/4),4,True,24.0,33.0
+sonnet-5-5,memory,"Critical mass, paper design (N=24)",0.24 (8),8,False,0.232401845193705,0.2640453494771602
+sonnet-5-5,memory,"Critical mass, 2018 design (18 learners + k)","0.22 [0.20, 0.23] (4)",4,True,0.1996,0.2337
+sonnet-5-5,history,"Next choice (Fig. 3A, M=12)",0.745,,,,
+sonnet-5-5,history,"Next choice, rounds 13+, rows where TP predicts",0.884,,,,
+sonnet-5-5,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+sonnet-5-5,history,"Rounds, 2015 N=24",27 (2/2),2,True,15.0,39.0
+sonnet-5-5,history,"Rounds, 2015 N=48",15.5 (2/2),2,True,14.0,17.0
+sonnet-5-5,history,"Rounds, 2015 N=96",27 (2/2),2,True,25.0,29.0
+sonnet-5-5,history,"Rounds, 2018 N=24",13 (2/2),2,True,13.0,13.0
+sonnet-5-5,history,"Rounds, 2018 N=48",24 (1/1),1,True,24.0,24.0
+sonnet-5-5,history,"Rounds, 2018 N=96",28 (1/1),1,True,28.0,28.0
+sonnet-5-5,history,"Critical mass, paper design (N=24)",0.26 (8),8,False,0.2301423076923077,0.277570380330388
+sonnet-5-5,history,"Critical mass, 2018 design (18 learners + k)","0.23 [0.23, 0.23] (1)",1,True,0.2337,0.2337
+gemini-3.5-flash-lite,memory,"Next choice (Fig. 3A, M=12)",0.626,,,,
+gemini-3.5-flash-lite,memory,"Next choice, rounds 13+, rows where TP predicts",0.877,,,,
+gemini-3.5-flash-lite,memory,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gemini-3.5-flash-lite,memory,"Rounds, 2015 N=24",18.5 (24/24),24,False,14.5,27.0
+gemini-3.5-flash-lite,memory,"Rounds, 2015 N=48",17 (24/24),24,False,16.0,25.0
+gemini-3.5-flash-lite,memory,"Rounds, 2015 N=96",19 (24/24),24,False,19.0,20.0
+gemini-3.5-flash-lite,memory,"Rounds, 2018 N=24",14 (24/24),24,False,14.0,14.5
+gemini-3.5-flash-lite,memory,"Rounds, 2018 N=48",26 (12/12),12,False,23.0,31.0
+gemini-3.5-flash-lite,memory,"Rounds, 2018 N=96",28 (12/12),12,False,26.0,32.0
+gemini-3.5-flash-lite,memory,"Critical mass, paper design (N=24)",0.27 (16),16,False,0.25121737170033553,0.283951687910978
+gemini-3.5-flash-lite,memory,"Critical mass, 2018 design (18 learners + k)","0.26 [0.24, 0.28] (12)",12,False,0.2391,0.28
+gemini-3.5-flash-lite,history,"Next choice (Fig. 3A, M=12)",0.787,,,,
+gemini-3.5-flash-lite,history,"Next choice, rounds 13+, rows where TP predicts",0.916,,,,
+gemini-3.5-flash-lite,history,P(top name) at 5 / 6 / 7 of 12 slots,-,,,,
+gemini-3.5-flash-lite,history,"Rounds, 2015 N=24",36.5 (21/24),24,False,20.0,49.0
+gemini-3.5-flash-lite,history,"Rounds, 2015 N=48",21 (24/24),24,False,20.0,30.5
+gemini-3.5-flash-lite,history,"Rounds, 2015 N=96",43.5 (24/24),24,False,40.0,48.0
+gemini-3.5-flash-lite,history,"Rounds, 2018 N=24",19 (24/24),24,False,14.5,21.0
+gemini-3.5-flash-lite,history,"Rounds, 2018 N=48",52.5 (11/12),12,False,45.5,63.5
+gemini-3.5-flash-lite,history,"Rounds, 2018 N=96",63.5 (11/12),12,False,60.5,72.5
+gemini-3.5-flash-lite,history,"Critical mass, paper design (N=24)",>0.42 (16),16,False,,
+gemini-3.5-flash-lite,history,"Critical mass, 2018 design (18 learners + k)",>0.40 (12),12,False,,
