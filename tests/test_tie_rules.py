@@ -1,6 +1,6 @@
 """Tie rules of the optimizing agent, written from the rule text.
 
-See README, "Licence and provenance".
+See SOURCES.md, "Tie rules and licence".
 
 Memories are listed newest first.
 """
@@ -62,3 +62,14 @@ def test_released_code_rule_is_isolated_and_flagged():
     agents = (SRC / "agents.py").read_text()
     assert "items[1][1]" not in agents
     assert "newest_two_names_rule" in agents
+
+
+def test_default_optimizing_agent_breaks_ties_at_random():
+    """Yang, 25 Nov 2026: "When it's a tie, we just sample one randomly"."""
+    from namegame.agents import make_agent
+
+    agent = make_agent("optimize", 12, ["b", "a", "a", "b"])
+    assert agent.tie_break == "random"
+    rng = random.Random(3)
+    assert {agent.choose(rng) for _ in range(200)} == {"a", "b"}
+    assert make_agent("optimize_recent_tie", 12, ["b", "a", "a", "b"]).tie_break == "recent"

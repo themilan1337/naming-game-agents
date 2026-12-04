@@ -1,6 +1,5 @@
 results/llm/*.checkpoint.jsonl
-.venv/
-data/cache/
-__pycache__/
-.pytest_cache/
-.ruff_cache/
+logs/
+results/workers_ai/replay/*.answers.jsonl
+results/workers_ai_pilot/replay/*.answers.jsonl
+results/workers_ai*/llm/*.checkpoint.jsonl

@@ -1,0 +1,17 @@
+{
+ "client": "perplexity:openai/gpt-6-luna",
+ "label": "gpt-6-luna-paraphrase",
+ "mode": "history",
+ "variant": "paraphrase",
+ "names": "real",
+ "temperature": 0,
+ "sample": 2000,
+ "answered": 2000,
+ "fallbacks": 0,
+ "replies_outside_token_set": null,
+ "real_name_replies": null,
+ "rate_limited_429": 0,
+ "wall_seconds": 667.1,
+ "stopped_reason": "",
+ "sample_seed": "robustness-replay-2000"
+}

@@ -134,7 +134,7 @@ def cmd_empirical(a: argparse.Namespace) -> None:
         ("threshold", 0.879, "published n = 8,893"),
         ("imitate", 0.811, ""),
         ("optimize", 0.752, "unique plurality, ties at random (paper text)"),
-        ("optimize_recent_tie", 0.752, "newest-name ties, looser determinism test (see README)"),
+        ("optimize_recent_tie", 0.752, "emulates the released code (see README)"),
         ("two_thirds", "", ""),
     ):
         for label, min_round in (("all rounds", 0), ("rounds > 12", 12)):
@@ -286,7 +286,21 @@ def _setup_client(a: argparse.Namespace):
     if a.dry_run:
         print_plan(a)
         return None, None
-    inner = make_client(a.client, a.temperature, a.max_tokens, a.token_param)
+    cf = None
+    if a.client.startswith(("cloudflare:", "perplexity:")):
+        cf = {
+            "ledger": Path(a.ledger),
+            "label": a.label,
+            "spend_cap": a.spend_cap,
+            "rpm": a.rpm,
+            "seed": a.api_seed,
+            "hedge_after": a.hedge,
+        }
+    inner = make_client(a.client, a.temperature, a.max_tokens, a.token_param, cf)
+    if hasattr(inner, "flush"):
+        import atexit
+
+        atexit.register(inner.flush)  # the last partial batch goes into the ledger
     if hasattr(inner, "raw_log"):  # claude-cli: keep every raw reply next to the results
         stem = f"{_label(a.client, a.label)}_{a.cmd.removeprefix('llm-')}.raw.jsonl"
         inner.raw_log = RESULTS / LLM_DIR / "raw" / stem
@@ -762,10 +776,26 @@ def build_parser() -> argparse.ArgumentParser:
         sp.add_argument(
             "--client",
             required=True,
-            help="stub | anthropic:<model> | openai:<model> | claude-cli:<model>",
+            help="stub | anthropic: | openai: | claude-cli: | cloudflare: plus <model>",
         )
         sp.add_argument(
             "--temperature", type=float, default=None, help="omit to use the provider default"
+        )
+        sp.add_argument(
+            "--ledger", default="results/cf_ledger.csv", help="cloudflare: spend ledger (CSV)"
+        )
+        sp.add_argument(
+            "--spend-cap", type=float, default=0.0, help="cloudflare: stop at this ledger USD"
+        )
+        sp.add_argument("--rpm", type=int, default=300, help="cloudflare: request starts / minute")
+        sp.add_argument(
+            "--api-seed", type=int, default=None, help="cloudflare: sampling seed sent to the API"
+        )
+        sp.add_argument(
+            "--hedge",
+            type=float,
+            default=0.0,
+            help="cloudflare: resend a call that takes longer than this many seconds (0 = off)",
         )
         sp.add_argument("--mode", choices=["memory", "history"], default="memory")
         sp.add_argument("--seed", type=int, default=2026)

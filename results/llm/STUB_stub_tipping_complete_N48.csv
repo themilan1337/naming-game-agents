@@ -1,0 +1,7 @@
+agent,is_stub,topology,N,n_confed,fraction,n_sims,rounds,mean_final_new_share
+"STUB (rule-based stand-in, not a language model)",1,complete,48,4,0.0833,3,75,0.0
+"STUB (rule-based stand-in, not a language model)",1,complete,48,8,0.1667,3,75,0.025
+"STUB (rule-based stand-in, not a language model)",1,complete,48,10,0.2083,3,75,0.0526
+"STUB (rule-based stand-in, not a language model)",1,complete,48,12,0.25,3,75,1.0
+"STUB (rule-based stand-in, not a language model)",1,complete,48,14,0.2917,3,75,1.0
+"STUB (rule-based stand-in, not a language model)",1,complete,48,18,0.375,3,75,1.0

@@ -1,0 +1,15 @@
+{
+  "client": "STUB (rule-based stand-in, not a language model)",
+  "is_stub": true,
+  "date": "2026-10-16T22:19:58+00:00",
+  "calls": 8640,
+  "retries": 0,
+  "fallbacks": 0,
+  "command": "python -m namegame.cli llm-game --client stub --n 48 --games 3 --rounds 60 --workers 2",
+  "games": 3,
+  "rounds": 60,
+  "N": 48,
+  "topology": "complete",
+  "mode": "memory",
+  "temperature": null
+}

@@ -35,7 +35,7 @@ def test_max_calls_stops_at_the_cap():
     assert inner.calls == 5
 
 
-def test_cost_cap_uses_given_prices():
+def test_cost_cap_uses_owner_prices():
     # 1,000 input tokens at 3.0 and 10 output tokens at 15.0 USD per million = 0.00315 USD
     inner = Usage(1000, 10)
     budget = CallBudget(max_cost_usd=0.003, price_in=3.0, price_out=15.0)

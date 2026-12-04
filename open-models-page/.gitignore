@@ -1,0 +1,5 @@
+node_modules
+*.log
+*.local
+.DS_Store
+# dist/ is committed on purpose: the owner opens it without installing anything.

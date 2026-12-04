@@ -101,8 +101,9 @@ class OptimizingAgent(Agent):
 
     ``tie_break="random"`` follows the paper's text ("randomly when faced with ties", Models).
     ``tie_break="recent"`` picks, among tied names, the one that entered memory most recently.
-    Newest-name ties are justified by the fit to SI Table S8 (published convergence rounds), see
-    README, Results 1.
+    The choice rule was suggested by reading the authors' released code and is justified by the
+    fit to SI Table S8 (published convergence rounds), see README, Results 1, and SOURCES.md,
+    "Tie rules and licence".
     """
 
     kind = "optimize"

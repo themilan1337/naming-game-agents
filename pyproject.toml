@@ -1,8 +1,7 @@
 [project]
-name = "naming-game-agents"
+name = "yang-naming-game"
 version = "0.1.0"
 description = "Naming-game simulator after Guilbeault, Caplan and Yang (PNAS 2026): threshold, imitating and optimizing agents, plus LLM agents on the same networks."
-license = "GPL-3.0-only"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [

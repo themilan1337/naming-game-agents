@@ -1,0 +1,12 @@
+\usepackage{etoolbox}
+\usepackage{pdflscape}
+\usepackage{booktabs}
+\usepackage{needspace}
+\AtBeginEnvironment{longtable}{\scriptsize\setlength{\tabcolsep}{3.5pt}}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.1}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\AtBeginEnvironment{verbatim}{\needspace{11\baselineskip}\footnotesize}
+\usepackage[font=small,labelfont=bf]{caption}
+\AtBeginEnvironment{CSLReferences}{\footnotesize}

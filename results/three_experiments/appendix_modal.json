@@ -1,0 +1,60 @@
+{
+  "note": "Modal runs, outside the main table. converged = games whose converged_round is set.",
+  "runs": [
+    {
+      "label": "glm-4.7-flash-modal",
+      "name": "GLM 4.7 Flash (no thinking), history prompt",
+      "conv": [
+        {
+          "set": "2015",
+          "n": 48,
+          "games": 12,
+          "converged": 0
+        },
+        {
+          "set": "2015",
+          "n": 96,
+          "games": 12,
+          "converged": 0
+        },
+        {
+          "set": "2018",
+          "n": 24,
+          "games": 12,
+          "converged": 0
+        },
+        {
+          "set": "2018",
+          "n": 48,
+          "games": 6,
+          "converged": 0
+        },
+        {
+          "set": "2018",
+          "n": 96,
+          "games": 12,
+          "converged": 0
+        }
+      ],
+      "critical_mass_games": 12,
+      "critical_mass_runs": 108,
+      "critical_mass_flipped": 0
+    },
+    {
+      "label": "llama-3.1-8b-fp8-modal",
+      "name": "Llama 3.1 8B fp8, history prompt",
+      "conv": [
+        {
+          "set": "2018",
+          "n": 96,
+          "games": 12,
+          "converged": 0
+        }
+      ],
+      "critical_mass_games": 0,
+      "critical_mass_runs": 0,
+      "critical_mass_flipped": 0
+    }
+  ],
+  "deepseek_v4_1_flash_history": "not run"
+}

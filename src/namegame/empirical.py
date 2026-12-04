@@ -69,6 +69,10 @@ class Observation:
     predicted: dict[str, str | None]
     # ... and the probability the model gives to the observed name (for sampling models)
     p_observed: dict[str, float]
+    # what the player remembered (newest first) and the last rounds as (own, heard), newest first;
+    # filled by ``replay`` so that a language model can be shown exactly the same input
+    memory: tuple[str, ...] = ()
+    history: tuple[tuple[str, str], ...] = ()
 
 
 def replay(
@@ -83,6 +87,7 @@ def replay(
     for exp_id, rows in experiments.items():
         agents: dict[str, dict[str, Agent]] = {}
         played: Counter[str] = Counter()
+        hist: dict[str, list[tuple[str, str]]] = defaultdict(list)
         for row in rows:
             for me, my_round, my_name, my_confed, other_name in (
                 (row.a_id, row.a_round, row.a_name, row.a_confed, row.b_name),
@@ -105,10 +110,13 @@ def replay(
                             p_observed={
                                 k: mem[k].memory.count(my_name) / len(mem[k].memory) for k in kinds
                             },
+                            memory=tuple(next(iter(mem.values())).memory),
+                            history=tuple(hist[me][:m]),
                         )
                     )
                 for agent in mem.values():
                     agent.update(my_name, other_name)
+                hist[me].insert(0, (my_name, other_name))
                 played[me] += 1
     return observations
 

@@ -5,8 +5,8 @@ imitate,all rounds,11767,15405,0.7638,,
 imitate,rounds > 12,10195,12575,0.8107,0.811,
 optimize,all rounds,13227,19496,0.6784,,"unique plurality, ties at random (paper text)"
 optimize,rounds > 12,11752,15716,0.7478,0.752,"unique plurality, ties at random (paper text)"
-optimize_recent_tie,all rounds,13445,19504,0.6893,,"newest-name ties, looser determinism test (see README)"
-optimize_recent_tie,rounds > 12,11908,15843,0.7516,0.752,"newest-name ties, looser determinism test (see README)"
+optimize_recent_tie,all rounds,13445,19504,0.6893,,emulates the released code (see README)
+optimize_recent_tie,rounds > 12,11908,15843,0.7516,0.752,emulates the released code (see README)
 two_thirds,all rounds,7815,8893,0.8788,,
 two_thirds,rounds > 12,7792,8868,0.8787,,
 luce,all rounds,10699.3,23852,0.4486,,expected value

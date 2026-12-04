@@ -1,0 +1,12 @@
+{
+  "client": "STUB (rule-based stand-in, not a language model)",
+  "is_stub": true,
+  "date": "2026-10-16T22:19:57+00:00",
+  "calls": 130,
+  "retries": 0,
+  "fallbacks": 0,
+  "command": "python -m namegame.cli llm-probe --client stub --reps 10",
+  "reps": 10,
+  "mode": "memory",
+  "temperature": null
+}

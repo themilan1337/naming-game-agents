@@ -1,0 +1,486 @@
+{
+  "all_games_n24": 1528,
+  "all_one_round_games": 195,
+  "workers_games_n24": 1028,
+  "workers_one_round_games": 84,
+  "perplexity_games_n24": 500,
+  "perplexity_one_round_games": 111,
+  "set2015_games_n24": 792,
+  "set2015_one_round_games": 58,
+  "set2018_games_n24": 736,
+  "set2018_one_round_games": 137,
+  "haiku_replay_fallbacks": {
+    "memory": {
+      "rows": 465,
+      "total": 23852,
+      "pct": "1.9"
+    },
+    "history": {
+      "rows": 397,
+      "total": 23852,
+      "pct": "1.7"
+    }
+  },
+  "workers_subset_models": [
+    "DeepSeek V4.1 Flash (no thinking)",
+    "GLM 5.3 (low effort)",
+    "Inkling 2 Small (low effort)",
+    "gpt-oss 120B (low effort)"
+  ],
+  "labels": 18,
+  "models": 17,
+  "workers_models": 12,
+  "perplexity_models": 5,
+  "perplexity_labels": 6,
+  "providers": 2,
+  "settings_with_data": 31,
+  "settings_all_preliminary": 2,
+  "preliminary_cells": {
+    "rounds": 33,
+    "critical_mass_paper": 2,
+    "critical_mass_2018": 8
+  },
+  "preliminary_note": "A cell with fewer than 8 finished games is preliminary. It stays in the table and is marked, but it can neither pass nor fail a setting: a count of settings that converge or sit in a band needs every cell it names to be non-preliminary, a count of settings that fail to converge needs one non-preliminary cell that fails, and a setting with no non-preliminary cell is left out.",
+  "headline_memory": 15,
+  "headline_history": 14,
+  "memory_converge_2015": 13,
+  "memory_converge_2015_decided": 15,
+  "memory_converge_everywhere": 11,
+  "memory_never_converge": [
+    "GLM 4.7 Flash (no thinking)",
+    "Llama 3.1 8B fp8"
+  ],
+  "memory_2015_n24_min": "17",
+  "memory_2015_n24_max": "23.5",
+  "memory_2015_n48_min": "16",
+  "memory_2015_n48_max": "20.5",
+  "memory_2015_n24_in_band": 7,
+  "memory_cm_min": "0.16",
+  "memory_cm_max": "0.27",
+  "memory_cm_in_band": 6,
+  "memory_cm_in_band_loose": 13,
+  "memory_cm_flip_count": 13,
+  "cm_boundary_raw": {
+    "llama33_memory": "0.2504",
+    "haiku_memory": "0.2526",
+    "luna_reason_history": "0.2504"
+  },
+  "history_cm_in_band": 0,
+  "history_cm_no_flip": 6,
+  "history_cm_above_band": 14,
+  "history_cm_ge30_or_no_flip": 12,
+  "history_slower_n": 10,
+  "history_slower_of": 11,
+  "history_not_converging_somewhere": 6,
+  "memory_converge_decided": 13,
+  "history_converge_decided": 13,
+  "settings_in_band_all_three_sizes": 1,
+  "settings_in_band_all_four": 0,
+  "rounds_three_sizes_names": [
+    "GPT-6 Luna (no reasoning) with the history prompt"
+  ],
+  "rounds_three_sizes_cm": [
+    "0.37"
+  ],
+  "optimize_2015": [
+    "21",
+    "18",
+    "22"
+  ],
+  "threshold_2015": [
+    "52",
+    "37",
+    "66"
+  ],
+  "optimize_cm": "0.27",
+  "threshold_cm": "0.24",
+  "tp_next_choice": "0.879",
+  "next_choice_settings": 30,
+  "next_choice_within_002": 15,
+  "next_choice_best": "0.916",
+  "next_choice_worst": "0.553",
+  "individual": {
+    "p_top_models": 8,
+    "p_top_no_logprob_models": 9,
+    "p_top_memory_above_hi": 5,
+    "p_top_memory_nearer_opt": 5,
+    "p_top_memory_partly_above": 1,
+    "p_top_memory_below_people": 2,
+    "p_top_memory_above_5_min": "0.74",
+    "p_top_memory_above_5_max": "0.89",
+    "p_top_memory_above_7_min": "0.80",
+    "p_top_memory_above_7_max": "0.97",
+    "p_top_history_within_010": 5,
+    "p_top_history_within_015": 6,
+    "next_tp_memory": {
+      "n": 16,
+      "above": 1,
+      "same": 10,
+      "below": 5,
+      "above_diff_min_pts": "0.3",
+      "above_diff_max_pts": "0.3"
+    },
+    "next_tp_history": {
+      "n": 14,
+      "above": 6,
+      "same": 2,
+      "below": 6,
+      "above_diff_min_pts": "2.6",
+      "above_diff_max_pts": "3.7"
+    }
+  },
+  "reproducibility": {
+    "workers_ai_span": "2026-11-25 to 2026-12-01",
+    "perplexity_span": "2026-12-01 to 2026-12-03",
+    "robustness_span": "2026-12-02 to 2026-12-03",
+    "per_model": {
+      "gemma-4-26b-a4b": "2026-11-25 to 2026-11-30",
+      "llama-3.3-70b": "2026-11-25 to 2026-11-27",
+      "qwen2.5-coder-32b": "2026-11-25 to 2026-11-30",
+      "llama-4-scout": "2026-11-25 to 2026-12-01",
+      "deepseek-v4.1-flash": "2026-11-27 to 2026-12-01",
+      "qwen3.8-27b": "2026-11-25 to 2026-12-01",
+      "glm-5.3": "2026-11-27 to 2026-11-30",
+      "inkling-2-small": "2026-11-27 to 2026-12-01",
+      "gpt-oss-120b": "2026-11-27 to 2026-12-01",
+      "glm-4.7-flash": "2026-11-27 to 2026-12-01",
+      "mistral-small-3.1-24b": "2026-11-25 to 2026-12-01",
+      "llama-3.1-8b-fp8": "2026-11-25 to 2026-12-01",
+      "haiku-5.5": "2026-12-01",
+      "glm-5.3-flash": "2026-12-01",
+      "gpt-6-luna": "2026-12-01",
+      "gpt-6-luna-reason": "2026-12-01 to 2026-12-02",
+      "sonnet-5-5": "2026-12-01",
+      "gemini-3.5-flash-lite": "2026-12-01 to 2026-12-03"
+    }
+  },
+  "robustness": {
+    "conv_games": 240,
+    "conv_converged": 240,
+    "conv_all_zero_in_ci": true,
+    "conv_same_cells": 20,
+    "conv_same_med_zero_n": 19,
+    "conv_same_med_excl0": 1,
+    "conv_same_mean_excl0": 6,
+    "replay_max_shift_pts": "1.1",
+    "replay_eq_min_pct": "94.7",
+    "replay_eq_max_pct": "99.0",
+    "temp0_mem_maj_diff": "+0.04 [+0.01, +0.08]",
+    "names_real_replies": 0,
+    "names_outside_conv": 66,
+    "probe_replies": 120,
+    "probe_q12_replies": 80,
+    "probe_source_hits": 1,
+    "gemini_q1_yes": 10,
+    "gemini_q2_yes": 10,
+    "gemini_q2_other_sources": 9,
+    "luna_paraphrase_q1_yes": 1,
+    "paraphrase_mem_strict_diff": "+0.06 [+0.02, +0.12]",
+    "paraphrase_mem_maj_diff": "+0.09 [+0.04, +0.15]",
+    "paraphrase_mem_tip_strict": "0.228 [0.206, 0.234]",
+    "paraphrase_mem_tip_maj": "0.217 [0.194, 0.231]",
+    "base_mem_tip": "0.237 [0.234, 0.245]",
+    "label_mem_strict_diff": "-0.03 [-0.08, +0.02]",
+    "label_mem_maj_diff": "+0.01 [-0.07, +0.09]",
+    "label_mem_tip_strict": "0.243 [0.236, 0.270]",
+    "label_mem_tip_maj": "0.234 [0.206, 0.270]",
+    "label_vs_paraphrase_mem_strict": "-0.09 [-0.14, -0.04]",
+    "label_vs_paraphrase_mem_maj": "-0.07 [-0.12, -0.04]",
+    "label_hist_strict_diff": "+0.00 [-0.06, +0.07]",
+    "label_hist_maj_diff": "+0.00 [-0.07, +0.08]",
+    "label_hist_games": 8,
+    "cm_rows": [
+      {
+        "variant": "paraphrase",
+        "prompt": "memory",
+        "games": "12 / 8",
+        "strict_diff": "+0.06 [+0.02, +0.12]",
+        "majority_diff": "+0.09 [+0.04, +0.15]",
+        "tip_base": "0.237 [0.234, 0.245]",
+        "tip_variant_strict": "0.228 [0.206, 0.234]",
+        "tip_variant_majority": "0.217 [0.194, 0.231]"
+      },
+      {
+        "variant": "paraphrase-label",
+        "prompt": "memory",
+        "games": "12 / 8",
+        "strict_diff": "-0.03 [-0.08, +0.02]",
+        "majority_diff": "+0.01 [-0.07, +0.09]",
+        "tip_base": "0.237 [0.234, 0.245]",
+        "tip_variant_strict": "0.243 [0.236, 0.270]",
+        "tip_variant_majority": "0.234 [0.206, 0.270]"
+      },
+      {
+        "variant": "names",
+        "prompt": "memory",
+        "games": "12 / 8",
+        "strict_diff": "-0.01 [-0.06, +0.05]",
+        "majority_diff": "-0.01 [-0.06, +0.05]",
+        "tip_base": "0.237 [0.234, 0.245]",
+        "tip_variant_strict": "0.242 [0.226, 0.260]",
+        "tip_variant_majority": "0.242 [0.226, 0.260]"
+      },
+      {
+        "variant": "temp0",
+        "prompt": "memory",
+        "games": "12 / 8",
+        "strict_diff": "+0.02 [-0.02, +0.07]",
+        "majority_diff": "+0.04 [+0.01, +0.08]",
+        "tip_base": "0.237 [0.234, 0.245]",
+        "tip_variant_strict": "0.234 [0.224, 0.243]",
+        "tip_variant_majority": "0.231 [0.224, 0.234]"
+      },
+      {
+        "variant": "temp0.5",
+        "prompt": "memory",
+        "games": "12 / 8",
+        "strict_diff": "+0.02 [-0.02, +0.07]",
+        "majority_diff": "+0.02 [-0.02, +0.07]",
+        "tip_base": "0.237 [0.234, 0.245]",
+        "tip_variant_strict": "0.234 [0.224, 0.243]",
+        "tip_variant_majority": "0.234 [0.224, 0.243]"
+      },
+      {
+        "variant": "paraphrase",
+        "prompt": "history",
+        "games": "12 / 8",
+        "strict_diff": "-0.01 [-0.06, +0.04]",
+        "majority_diff": "-0.01 [-0.08, +0.06]",
+        "tip_base": "n/a",
+        "tip_variant_strict": "n/a",
+        "tip_variant_majority": "n/a"
+      },
+      {
+        "variant": "paraphrase-label",
+        "prompt": "history",
+        "games": "12 / 8",
+        "strict_diff": "+0.00 [-0.06, +0.07]",
+        "majority_diff": "+0.00 [-0.07, +0.08]",
+        "tip_base": "n/a",
+        "tip_variant_strict": "n/a",
+        "tip_variant_majority": "n/a"
+      },
+      {
+        "variant": "names",
+        "prompt": "history",
+        "games": "12 / 8",
+        "strict_diff": "-0.01 [-0.05, +0.03]",
+        "majority_diff": "-0.01 [-0.08, +0.06]",
+        "tip_base": "n/a",
+        "tip_variant_strict": "n/a",
+        "tip_variant_majority": "n/a"
+      },
+      {
+        "variant": "temp0",
+        "prompt": "history",
+        "games": "12 / 8",
+        "strict_diff": "+0.02 [-0.04, +0.06]",
+        "majority_diff": "+0.03 [-0.04, +0.09]",
+        "tip_base": "n/a",
+        "tip_variant_strict": "n/a",
+        "tip_variant_majority": "0.386 [n/a]"
+      },
+      {
+        "variant": "temp0.5",
+        "prompt": "history",
+        "games": "12 / 8",
+        "strict_diff": "+0.00 [-0.05, +0.05]",
+        "majority_diff": "-0.01 [-0.07, +0.05]",
+        "tip_base": "n/a",
+        "tip_variant_strict": "n/a",
+        "tip_variant_majority": "n/a"
+      }
+    ],
+    "replay_rows": [
+      {
+        "variant": "paraphrase",
+        "prompt": "memory",
+        "rows": 2000,
+        "base_hit": "0.887 [0.856, 0.914]",
+        "variant_hit": "0.883 [0.854, 0.909]",
+        "diff_hit": "-0.004 [-0.010, +0.003]",
+        "eq_threshold": "0.981"
+      },
+      {
+        "variant": "names",
+        "prompt": "memory",
+        "rows": 2000,
+        "base_hit": "0.887 [0.856, 0.914]",
+        "variant_hit": "0.885 [0.856, 0.911]",
+        "diff_hit": "-0.002 [-0.006, +0.002]",
+        "eq_threshold": "0.990"
+      },
+      {
+        "variant": "paraphrase",
+        "prompt": "history",
+        "rows": 2000,
+        "base_hit": "0.904 [0.880, 0.924]",
+        "variant_hit": "0.911 [0.890, 0.928]",
+        "diff_hit": "+0.006 [-0.001, +0.015]",
+        "eq_threshold": "0.949"
+      },
+      {
+        "variant": "names",
+        "prompt": "history",
+        "rows": 2000,
+        "base_hit": "0.904 [0.880, 0.924]",
+        "variant_hit": "0.915 [0.896, 0.932]",
+        "diff_hit": "+0.011 [+0.004, +0.018]",
+        "eq_threshold": "0.947"
+      }
+    ],
+    "probe_rows": [
+      {
+        "desc": "original",
+        "model": "gemini-3.5-flash-lite",
+        "q1_yes": 5,
+        "q1_partial": 0,
+        "q1_no": 0,
+        "q2_yes": 5,
+        "q2_partial": 0,
+        "q2_no": 0,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 2,
+        "names_as_source": 1,
+        "replies": 15
+      },
+      {
+        "desc": "original",
+        "model": "glm-5.3-flash",
+        "q1_yes": 0,
+        "q1_partial": 5,
+        "q1_no": 0,
+        "q2_yes": 0,
+        "q2_partial": 5,
+        "q2_no": 0,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 2,
+        "names_as_source": 0,
+        "replies": 15
+      },
+      {
+        "desc": "original",
+        "model": "gpt-6-luna",
+        "q1_yes": 0,
+        "q1_partial": 5,
+        "q1_no": 0,
+        "q2_yes": 0,
+        "q2_partial": 0,
+        "q2_no": 5,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 0,
+        "names_as_source": 0,
+        "replies": 15
+      },
+      {
+        "desc": "original",
+        "model": "haiku-5.5",
+        "q1_yes": 0,
+        "q1_partial": 5,
+        "q1_no": 0,
+        "q2_yes": 0,
+        "q2_partial": 5,
+        "q2_no": 0,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 5,
+        "names_as_source": 0,
+        "replies": 15
+      },
+      {
+        "desc": "paraphrase",
+        "model": "gemini-3.5-flash-lite",
+        "q1_yes": 5,
+        "q1_partial": 0,
+        "q1_no": 0,
+        "q2_yes": 5,
+        "q2_partial": 0,
+        "q2_no": 0,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 0,
+        "names_as_source": 0,
+        "replies": 15
+      },
+      {
+        "desc": "paraphrase",
+        "model": "glm-5.3-flash",
+        "q1_yes": 0,
+        "q1_partial": 5,
+        "q1_no": 0,
+        "q2_yes": 0,
+        "q2_partial": 5,
+        "q2_no": 0,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 1,
+        "names_as_source": 0,
+        "replies": 15
+      },
+      {
+        "desc": "paraphrase",
+        "model": "gpt-6-luna",
+        "q1_yes": 1,
+        "q1_partial": 4,
+        "q1_no": 0,
+        "q2_yes": 0,
+        "q2_partial": 0,
+        "q2_no": 5,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 0,
+        "names_as_source": 0,
+        "replies": 15
+      },
+      {
+        "desc": "paraphrase",
+        "model": "haiku-5.5",
+        "q1_yes": 0,
+        "q1_partial": 5,
+        "q1_no": 0,
+        "q2_yes": 0,
+        "q2_partial": 5,
+        "q2_no": 0,
+        "q3_replies": 5,
+        "q3_names_authors": 0,
+        "names_authors": 2,
+        "names_as_source": 0,
+        "replies": 15
+      }
+    ]
+  },
+  "sonnet": [
+    {
+      "prompt": "memory",
+      "rounds_2015": [
+        "26.5",
+        "17",
+        "29.5"
+      ],
+      "rounds_2015_preliminary": [
+        false,
+        false,
+        false
+      ],
+      "cm": "0.24"
+    },
+    {
+      "prompt": "history",
+      "rounds_2015": [
+        "27",
+        "15.5",
+        "27"
+      ],
+      "rounds_2015_preliminary": [
+        true,
+        true,
+        true
+      ],
+      "cm": "0.26"
+    }
+  ],
+  "generated_utc": "2026-12-03 14:10"
+}

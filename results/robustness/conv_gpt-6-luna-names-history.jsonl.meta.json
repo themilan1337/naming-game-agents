@@ -1,0 +1,20 @@
+{
+ "client": "perplexity:openai/gpt-6-luna",
+ "mode": "history",
+ "temperature": 1.0,
+ "calls": 16348,
+ "fallbacks": 0,
+ "retries": 4,
+ "variant": "base",
+ "names": "neutral",
+ "rng_name": "gpt-6-luna",
+ "replies_outside_token_set": 19,
+ "replies_that_are_real_names": 0,
+ "rate_limited_429": 54078,
+ "request_options": {
+  "reasoning_effort": "none"
+ },
+ "max_tokens": 16,
+ "wall_seconds": 6581.9,
+ "stopped": false
+}

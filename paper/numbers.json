@@ -1,0 +1,6524 @@
+{
+ "calibration": {
+  "cells_n": 12,
+  "max_abs_gap": 0.02729999999999999,
+  "max_rows": 4255,
+  "min_observed": 0.4089,
+  "min_rows": 4255
+ },
+ "cell_order": [
+  "gemma-4-26b-a4b/memory",
+  "gemma-4-26b-a4b/history",
+  "llama-3.3-70b/memory",
+  "llama-3.3-70b/history",
+  "qwen2.5-coder-32b/memory",
+  "qwen2.5-coder-32b/history",
+  "llama-4-scout/memory",
+  "llama-4-scout/history",
+  "deepseek-v4.1-flash/memory",
+  "deepseek-v4.1-flash/history",
+  "qwen3.8-27b/memory",
+  "qwen3.8-27b/history",
+  "glm-5.3/memory",
+  "inkling-2-small/memory",
+  "gpt-oss-120b/memory",
+  "gpt-oss-120b/history",
+  "glm-4.7-flash/memory",
+  "glm-4.7-flash/history",
+  "mistral-small-3.1-24b/memory",
+  "mistral-small-3.1-24b/history",
+  "llama-3.1-8b-fp8/memory",
+  "llama-3.1-8b-fp8/history",
+  "haiku-5.5/memory",
+  "haiku-5.5/history",
+  "glm-5.3-flash/memory",
+  "glm-5.3-flash/history",
+  "gpt-6-luna/memory",
+  "gpt-6-luna/history",
+  "gpt-6-luna-reason/memory",
+  "gpt-6-luna-reason/history",
+  "sonnet-5-5/memory",
+  "sonnet-5-5/history",
+  "gemini-3.5-flash-lite/memory",
+  "gemini-3.5-flash-lite/history"
+ ],
+ "cells": {
+  "deepseek-v4.1-flash/history": {
+   "cm_2018": null,
+   "cm_paper": null,
+   "fallback_share_by_file": {},
+   "label": "deepseek-v4.1-flash",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": null,
+     "t3": null
+    },
+    "strict": {
+     "t1": null,
+     "t2": null,
+     "t3": null
+    }
+   },
+   "name": "DeepSeek V4.1 Flash (no thinking)",
+   "next_all": 0.772111,
+   "next_tp": 0.905575,
+   "next_tp_diff": 0.036665,
+   "next_tp_diff_hi": 0.060691,
+   "next_tp_diff_lo": 0.01864,
+   "next_tp_rows": 1991,
+   "next_tp_rule": 0.86891,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 5314
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 4103,
+    "rows": 5314,
+    "tp_rows": 1991
+   },
+   "rounds_2015_24": null,
+   "rounds_2015_48": null,
+   "rounds_2015_96": null,
+   "rounds_2018_24": null,
+   "rounds_2018_48": null,
+   "rounds_2018_96": null
+  },
+  "deepseek-v4.1-flash/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 4,
+    "hi": 0.23,
+    "lo": 0.23,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.2337,
+    "value": 0.23
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 8,
+    "hi": 0.259838695944432,
+    "lo": 0.22032752322955595,
+    "preliminary": false,
+    "raw_value": 0.23913823042998897,
+    "value": 0.24
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "deepseek-v4.1-flash",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "DeepSeek V4.1 Flash (no thinking)",
+   "next_all": 0.565466,
+   "next_tp": 0.867489,
+   "next_tp_diff": 0.002682,
+   "next_tp_diff_hi": 0.005196,
+   "next_tp_diff_lo": 0.000844,
+   "next_tp_rows": 1864,
+   "next_tp_rule": 0.864807,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 1,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 6110
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 3455,
+    "rows": 6110,
+    "tp_rows": 1864
+   },
+   "rounds_2015_24": {
+    "converged": 8,
+    "games": 8,
+    "hi": 28.0,
+    "lo": 15.0,
+    "median": 23.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.5,
+    "q75": 26.5
+   },
+   "rounds_2015_48": {
+    "converged": 8,
+    "games": 8,
+    "hi": 22.0,
+    "lo": 16.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 21.25
+   },
+   "rounds_2015_96": {
+    "converged": 8,
+    "games": 8,
+    "hi": 23.5,
+    "lo": 22.0,
+    "median": 23.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 22.0,
+    "q75": 23.25
+   },
+   "rounds_2018_24": {
+    "converged": 8,
+    "games": 8,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 15.0
+   },
+   "rounds_2018_48": {
+    "converged": 4,
+    "games": 4,
+    "hi": 33.0,
+    "lo": 22.0,
+    "median": 25.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 24.25,
+    "q75": 27.75
+   },
+   "rounds_2018_96": {
+    "converged": 4,
+    "games": 4,
+    "hi": 41.0,
+    "lo": 29.0,
+    "median": 36.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 32.0,
+    "q75": 40.25
+   }
+  },
+  "gemini-3.5-flash-lite/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gemini-3.5-flash-lite",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Gemini 3.5 Flash Lite",
+   "next_all": 0.787481,
+   "next_tp": 0.915765,
+   "next_tp_diff": 0.0371,
+   "next_tp_diff_hi": 0.056596,
+   "next_tp_diff_lo": 0.021289,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 18783,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 21,
+    "games": 24,
+    "hi": 49.0,
+    "lo": 20.0,
+    "median": 36.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 19.0,
+    "q75": 64.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 30.5,
+    "lo": 20.0,
+    "median": 21.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 20.0,
+    "q75": 32.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 48.0,
+    "lo": 40.0,
+    "median": 43.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 39.0,
+    "q75": 48.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 21.0,
+    "lo": 14.5,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 8,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 21.25
+   },
+   "rounds_2018_48": {
+    "converged": 11,
+    "games": 12,
+    "hi": 63.5,
+    "lo": 45.5,
+    "median": 52.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 45.75,
+    "q75": 60.75
+   },
+   "rounds_2018_96": {
+    "converged": 11,
+    "games": 12,
+    "hi": 72.5,
+    "lo": 60.5,
+    "median": 63.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 60.75,
+    "q75": 72.25
+   }
+  },
+  "gemini-3.5-flash-lite/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.28,
+    "lo": 0.24,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2575,
+    "value": 0.26
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.283951687910978,
+    "lo": 0.25121737170033553,
+    "preliminary": false,
+    "raw_value": 0.26882016254539165,
+    "value": 0.27
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gemini-3.5-flash-lite",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Gemini 3.5 Flash Lite",
+   "next_all": 0.625692,
+   "next_tp": 0.877312,
+   "next_tp_diff": -0.001353,
+   "next_tp_diff_hi": 0.00075,
+   "next_tp_diff_lo": -0.003852,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 2,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 2,
+    "hits": 14924,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 27.0,
+    "lo": 14.5,
+    "median": 18.5,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 13.75,
+    "q75": 27.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 25.0,
+    "lo": 16.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 26.25
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 20.0,
+    "lo": 19.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 19.0,
+    "q75": 20.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 14.5,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 13.75,
+    "q75": 15.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 31.0,
+    "lo": 23.0,
+    "median": 26.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.0,
+    "q75": 30.5
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 32.0,
+    "lo": 26.0,
+    "median": 28.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 26.0,
+    "q75": 31.5
+   }
+  },
+  "gemma-4-26b-a4b/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 20,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 32,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gemma-4-26b-a4b",
+   "match": {
+    "loose": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Gemma 4 26B A4B",
+   "next_all": 0.77025,
+   "next_tp": 0.907758,
+   "next_tp_diff": 0.029093,
+   "next_tp_diff_hi": 0.045575,
+   "next_tp_diff_lo": 0.015523,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.530253,
+    0.656369,
+    0.744463
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 18372,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 10,
+    "games": 40,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 72.25,
+    "q75": 76.0
+   },
+   "rounds_2015_48": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 14,
+    "games": 32,
+    "hi": 76.0,
+    "lo": 35.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 76.0
+   },
+   "rounds_2018_48": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_96": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   }
+  },
+  "gemma-4-26b-a4b/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 28,
+    "hi": 0.28,
+    "lo": 0.27,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.272,
+    "value": 0.27
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 32,
+    "hi": 0.2645060555682552,
+    "lo": 0.2473742652282929,
+    "preliminary": false,
+    "raw_value": 0.2573372261745439,
+    "value": 0.26
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gemma-4-26b-a4b",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Gemma 4 26B A4B",
+   "next_all": 0.618229,
+   "next_tp": 0.876184,
+   "next_tp_diff": -0.002481,
+   "next_tp_diff_hi": -0.000173,
+   "next_tp_diff_lo": -0.007333,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.891218,
+    0.942552,
+    0.97272
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 14746,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 24.5,
+    "lo": 17.0,
+    "median": 21.0,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 15.0,
+    "q75": 26.25
+   },
+   "rounds_2015_48": {
+    "converged": 40,
+    "games": 40,
+    "hi": 18.0,
+    "lo": 16.5,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 22.0
+   },
+   "rounds_2015_96": {
+    "converged": 40,
+    "games": 40,
+    "hi": 21.0,
+    "lo": 20.0,
+    "median": 21.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 20.0,
+    "q75": 22.0
+   },
+   "rounds_2018_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 11,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 16.0
+   },
+   "rounds_2018_48": {
+    "converged": 28,
+    "games": 28,
+    "hi": 25.0,
+    "lo": 22.0,
+    "median": 24.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 21.75,
+    "q75": 25.25
+   },
+   "rounds_2018_96": {
+    "converged": 28,
+    "games": 28,
+    "hi": 29.0,
+    "lo": 24.5,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 24.0,
+    "q75": 29.25
+   }
+  },
+  "glm-4.7-flash/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 6,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": true,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "glm-4.7-flash",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "GLM 4.7 Flash (no thinking)",
+   "next_all": 0.568254,
+   "next_tp": 0.7712,
+   "next_tp_diff": -0.107465,
+   "next_tp_diff_hi": -0.081716,
+   "next_tp_diff_lo": -0.136939,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.258666,
+    0.326624,
+    0.435825
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 2,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 2,
+    "hits": 13554,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_48": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_48": {
+    "converged": 0,
+    "games": 6,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_96": {
+    "converged": 0,
+    "games": 6,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 76.0,
+    "q75": 76.0
+   }
+  },
+  "glm-4.7-flash/memory": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "glm-4.7-flash",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "GLM 4.7 Flash (no thinking)",
+   "next_all": 0.462393,
+   "next_tp": 0.757555,
+   "next_tp_diff": -0.12111,
+   "next_tp_diff_hi": -0.07976,
+   "next_tp_diff_lo": -0.181636,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.193676,
+    0.229052,
+    0.292123
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 10,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 4,
+    "fallback_rows": 10,
+    "hits": 11029,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_48": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_48": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_96": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   }
+  },
+  "glm-5.3-flash/history": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.583,
+    "preliminary": false,
+    "raw_value": 0.3929,
+    "value": 0.39
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.4092480164609463,
+    "lo": 0.37583255624483886,
+    "preliminary": false,
+    "raw_value": 0.39040313033579965,
+    "value": 0.39
+   },
+   "fallback_share_by_file": {
+    "cm": 1.1574743908791018e-05,
+    "conv": 1.5740099477428697e-05,
+    "tip": 0.0
+   },
+   "label": "glm-5.3-flash",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "GLM 5.3 Flash (no thinking)",
+   "next_all": 0.715412,
+   "next_tp": 0.862201,
+   "next_tp_diff": -0.016464,
+   "next_tp_diff_hi": -0.008025,
+   "next_tp_diff_lo": -0.02528,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 19,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 7,
+    "fallback_rows": 19,
+    "hits": 17064,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 41.0,
+    "lo": 18.0,
+    "median": 32.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.75,
+    "q75": 41.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 34.0,
+    "lo": 21.0,
+    "median": 23.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 21.0,
+    "q75": 34.25
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 39.0,
+    "lo": 34.0,
+    "median": 35.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 34.0,
+    "q75": 39.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 20.0,
+    "lo": 15.0,
+    "median": 20.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 14.75,
+    "q75": 21.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 54.0,
+    "lo": 40.0,
+    "median": 44.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 40.5,
+    "q75": 53.0
+   },
+   "rounds_2018_96": {
+    "converged": 11,
+    "games": 12,
+    "hi": 54.5,
+    "lo": 43.5,
+    "median": 47.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 43.75,
+    "q75": 53.25
+   }
+  },
+  "glm-5.3-flash/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.26,
+    "lo": 0.24,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2543,
+    "value": 0.25
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.2615077584724694,
+    "lo": 0.23636171845893605,
+    "preliminary": false,
+    "raw_value": 0.24824942822750526,
+    "value": 0.25
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "glm-5.3-flash",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "GLM 5.3 Flash (no thinking)",
+   "next_all": 0.62804,
+   "next_tp": 0.879116,
+   "next_tp_diff": 0.000451,
+   "next_tp_diff_hi": 0.002561,
+   "next_tp_diff_lo": -0.001679,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 2,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 2,
+    "hits": 14980,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 24.0,
+    "lo": 15.0,
+    "median": 18.5,
+    "never": false,
+    "one_round_games": 5,
+    "preliminary": false,
+    "q25": 14.75,
+    "q75": 24.5
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 21.0,
+    "lo": 16.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 21.25
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 22.0,
+    "lo": 21.0,
+    "median": 21.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 20.0,
+    "q75": 22.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 7,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 15.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 27.5,
+    "lo": 22.0,
+    "median": 24.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 22.0,
+    "q75": 27.25
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 32.0,
+    "lo": 25.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 25.0,
+    "q75": 31.0
+   }
+  },
+  "glm-5.3/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 2,
+    "hi": 0.23,
+    "lo": 0.2,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.2174,
+    "value": 0.22
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 4,
+    "hi": 0.23515950985615344,
+    "lo": 0.22197564196625091,
+    "preliminary": true,
+    "raw_value": 0.2262714870954527,
+    "value": 0.23
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "glm-5.3",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": null,
+     "t3": null
+    },
+    "strict": {
+     "t1": null,
+     "t2": null,
+     "t3": null
+    }
+   },
+   "name": "GLM 5.3 (low effort)",
+   "next_all": 0.602305,
+   "next_tp": 0.884756,
+   "next_tp_diff": -0.005106,
+   "next_tp_diff_hi": 0.002073,
+   "next_tp_diff_lo": -0.011812,
+   "next_tp_rows": 1371,
+   "next_tp_rule": 0.889861,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 3905
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 2352,
+    "rows": 3905,
+    "tp_rows": 1371
+   },
+   "rounds_2015_24": {
+    "converged": 4,
+    "games": 4,
+    "hi": 25.0,
+    "lo": 15.0,
+    "median": 20.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 15.75,
+    "q75": 25.0
+   },
+   "rounds_2015_48": {
+    "converged": 4,
+    "games": 4,
+    "hi": 22.0,
+    "lo": 18.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 18.0,
+    "q75": 20.5
+   },
+   "rounds_2015_96": {
+    "converged": 4,
+    "games": 4,
+    "hi": 24.0,
+    "lo": 22.0,
+    "median": 22.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 22.0,
+    "q75": 22.5
+   },
+   "rounds_2018_24": {
+    "converged": 4,
+    "games": 4,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 14.0,
+    "q75": 14.25
+   },
+   "rounds_2018_48": {
+    "converged": 2,
+    "games": 2,
+    "hi": 34.0,
+    "lo": 24.0,
+    "median": 29.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 26.5,
+    "q75": 31.5
+   },
+   "rounds_2018_96": {
+    "converged": 2,
+    "games": 2,
+    "hi": 30.0,
+    "lo": 27.0,
+    "median": 28.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 27.75,
+    "q75": 29.25
+   }
+  },
+  "gpt-6-luna-reason/history": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.27,
+    "lo": 0.24,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.26,
+    "value": 0.26
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.26478344065416515,
+    "lo": 0.23781952766787062,
+    "preliminary": false,
+    "raw_value": 0.2504035483870968,
+    "value": 0.25
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gpt-6-luna-reason",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "GPT-6 Luna (low reasoning)",
+   "next_all": null,
+   "next_tp": null,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Perplexity",
+   "replay_counts": null,
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 27.0,
+    "lo": 15.0,
+    "median": 22.5,
+    "never": false,
+    "one_round_games": 4,
+    "preliminary": false,
+    "q25": 14.75,
+    "q75": 29.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 23.0,
+    "lo": 16.0,
+    "median": 18.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 15.0,
+    "q75": 23.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 23.0,
+    "lo": 22.0,
+    "median": 22.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 22.0,
+    "q75": 23.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 13.0,
+    "lo": 13.0,
+    "median": 13.0,
+    "never": false,
+    "one_round_games": 18,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 13.25
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 31.0,
+    "lo": 23.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.0,
+    "q75": 31.0
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 30.5,
+    "lo": 26.0,
+    "median": 27.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 26.5,
+    "q75": 30.25
+   }
+  },
+  "gpt-6-luna-reason/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.26,
+    "lo": 0.24,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2543,
+    "value": 0.25
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.2649704210417725,
+    "lo": 0.24304394992959508,
+    "preliminary": false,
+    "raw_value": 0.25678811393584455,
+    "value": 0.26
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gpt-6-luna-reason",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "GPT-6 Luna (low reasoning)",
+   "next_all": null,
+   "next_tp": null,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Perplexity",
+   "replay_counts": null,
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 25.0,
+    "lo": 15.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 3,
+    "preliminary": false,
+    "q25": 14.75,
+    "q75": 27.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 21.0,
+    "lo": 17.0,
+    "median": 18.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 22.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 22.0,
+    "lo": 21.0,
+    "median": 21.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 21.0,
+    "q75": 22.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.5,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 13.75,
+    "q75": 15.25
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 28.0,
+    "lo": 22.5,
+    "median": 24.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 22.75,
+    "q75": 27.0
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 30.0,
+    "lo": 24.5,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 24.75,
+    "q75": 29.5
+   }
+  },
+  "gpt-6-luna/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.417,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.4078137300624347,
+    "lo": 0.29051696901898866,
+    "preliminary": false,
+    "raw_value": 0.374253452685422,
+    "value": 0.37
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gpt-6-luna",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": false
+    },
+    "strict": {
+     "t1": null,
+     "t2": true,
+     "t3": false
+    }
+   },
+   "name": "GPT-6 Luna (no reasoning)",
+   "next_all": 0.796285,
+   "next_tp": 0.905052,
+   "next_tp_diff": 0.026387,
+   "next_tp_diff_hi": 0.041382,
+   "next_tp_diff_lo": 0.013808,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 18993,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 31.0,
+    "lo": 16.0,
+    "median": 25.5,
+    "never": false,
+    "one_round_games": 2,
+    "preliminary": false,
+    "q25": 15.0,
+    "q75": 32.5
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 28.0,
+    "lo": 20.0,
+    "median": 23.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 28.25
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 26.0,
+    "lo": 24.0,
+    "median": 25.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 24.0,
+    "q75": 26.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 15.0,
+    "lo": 13.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 11,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 16.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 40.0,
+    "lo": 29.5,
+    "median": 38.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 30.25,
+    "q75": 39.5
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 41.0,
+    "lo": 31.5,
+    "median": 35.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 31.75,
+    "q75": 41.0
+   }
+  },
+  "gpt-6-luna/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.25,
+    "lo": 0.23,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.237,
+    "value": 0.24
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.2527536188931289,
+    "lo": 0.22289780283012717,
+    "preliminary": false,
+    "raw_value": 0.23624159592529712,
+    "value": 0.24
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gpt-6-luna",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "GPT-6 Luna (no reasoning)",
+   "next_all": 0.63546,
+   "next_tp": 0.880695,
+   "next_tp_diff": 0.00203,
+   "next_tp_diff_hi": 0.005327,
+   "next_tp_diff_lo": -0.001226,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 15157,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 24.0,
+    "lo": 15.0,
+    "median": 18.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 26.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 21.0,
+    "lo": 17.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.75,
+    "q75": 21.25
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 20.0,
+    "lo": 19.0,
+    "median": 20.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 19.0,
+    "q75": 20.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 15.0,
+    "lo": 13.5,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 7,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 15.25
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 25.5,
+    "lo": 21.0,
+    "median": 23.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 21.0,
+    "q75": 25.25
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 28.5,
+    "lo": 23.5,
+    "median": 26.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.75,
+    "q75": 27.75
+   }
+  },
+  "gpt-oss-120b/history": {
+   "cm_2018": {
+    "above": null,
+    "games": 1,
+    "hi": 0.29,
+    "lo": 0.29,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.2939,
+    "value": 0.29
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 8,
+    "hi": 0.3144535834847205,
+    "lo": 0.28587005554501377,
+    "preliminary": false,
+    "raw_value": 0.3047497022876841,
+    "value": 0.3
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gpt-oss-120b",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": null,
+     "t3": false
+    },
+    "strict": {
+     "t1": null,
+     "t2": null,
+     "t3": false
+    }
+   },
+   "name": "gpt-oss 120B (low effort)",
+   "next_all": 0.668423,
+   "next_tp": 0.840281,
+   "next_tp_diff": -0.028629,
+   "next_tp_diff_hi": -0.01507,
+   "next_tp_diff_lo": -0.041753,
+   "next_tp_rows": 1991,
+   "next_tp_rule": 0.86891,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 1,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 5314
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 3552,
+    "rows": 5314,
+    "tp_rows": 1991
+   },
+   "rounds_2015_24": {
+    "converged": 2,
+    "games": 2,
+    "hi": 33.0,
+    "lo": 18.0,
+    "median": 25.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 21.75,
+    "q75": 29.25
+   },
+   "rounds_2015_48": {
+    "converged": 2,
+    "games": 2,
+    "hi": 21.0,
+    "lo": 19.0,
+    "median": 20.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 19.5,
+    "q75": 20.5
+   },
+   "rounds_2015_96": {
+    "converged": 2,
+    "games": 2,
+    "hi": 43.0,
+    "lo": 39.0,
+    "median": 41.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 40.0,
+    "q75": 42.0
+   },
+   "rounds_2018_24": {
+    "converged": 2,
+    "games": 2,
+    "hi": 16.0,
+    "lo": 14.0,
+    "median": 15.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 14.5,
+    "q75": 15.5
+   },
+   "rounds_2018_48": {
+    "converged": 1,
+    "games": 1,
+    "hi": 43.0,
+    "lo": 43.0,
+    "median": 43.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 43.0,
+    "q75": 43.0
+   },
+   "rounds_2018_96": {
+    "converged": 1,
+    "games": 1,
+    "hi": 45.0,
+    "lo": 45.0,
+    "median": 45.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 45.0,
+    "q75": 45.0
+   }
+  },
+  "gpt-oss-120b/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 4,
+    "hi": 0.23,
+    "lo": 0.17,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.1996,
+    "value": 0.2
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 8,
+    "hi": 0.22953215297546192,
+    "lo": 0.2208370322178284,
+    "preliminary": false,
+    "raw_value": 0.2251366947852761,
+    "value": 0.23
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "gpt-oss-120b",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "gpt-oss 120B (low effort)",
+   "next_all": 0.593296,
+   "next_tp": 0.849974,
+   "next_tp_diff": -0.029054,
+   "next_tp_diff_hi": -0.016374,
+   "next_tp_diff_lo": -0.041413,
+   "next_tp_rows": 1893,
+   "next_tp_rule": 0.879028,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 1,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 5579
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 3310,
+    "rows": 5579,
+    "tp_rows": 1893
+   },
+   "rounds_2015_24": {
+    "converged": 12,
+    "games": 12,
+    "hi": 33.5,
+    "lo": 13.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 5,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 32.75
+   },
+   "rounds_2015_48": {
+    "converged": 8,
+    "games": 8,
+    "hi": 25.0,
+    "lo": 19.0,
+    "median": 20.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 19.75,
+    "q75": 24.5
+   },
+   "rounds_2015_96": {
+    "converged": 8,
+    "games": 8,
+    "hi": 26.0,
+    "lo": 24.0,
+    "median": 25.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 24.0,
+    "q75": 26.0
+   },
+   "rounds_2018_24": {
+    "converged": 8,
+    "games": 8,
+    "hi": 17.0,
+    "lo": 13.0,
+    "median": 15.5,
+    "never": false,
+    "one_round_games": 3,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 16.25
+   },
+   "rounds_2018_48": {
+    "converged": 4,
+    "games": 4,
+    "hi": 37.0,
+    "lo": 25.0,
+    "median": 28.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 25.75,
+    "q75": 31.75
+   },
+   "rounds_2018_96": {
+    "converged": 4,
+    "games": 4,
+    "hi": 43.0,
+    "lo": 30.0,
+    "median": 37.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 33.75,
+    "q75": 40.0
+   }
+  },
+  "haiku-5.5/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.083,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": 0.395403001429252,
+    "value": 0.4
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0001973050452060677,
+    "conv": 0.0,
+    "tip": 0.00015136798819329693
+   },
+   "label": "haiku-5.5",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Claude Haiku 5.5 (no thinking)",
+   "next_all": 0.77939,
+   "next_tp": 0.905165,
+   "next_tp_diff": 0.0265,
+   "next_tp_diff_hi": 0.041077,
+   "next_tp_diff_lo": 0.014084,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 397,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 92,
+    "fallback_rows": 397,
+    "hits": 18590,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 35.0,
+    "lo": 15.0,
+    "median": 28.0,
+    "never": false,
+    "one_round_games": 2,
+    "preliminary": false,
+    "q25": 15.0,
+    "q75": 43.5
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 25.0,
+    "lo": 22.0,
+    "median": 23.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.75,
+    "q75": 26.0
+   },
+   "rounds_2015_96": {
+    "converged": 23,
+    "games": 24,
+    "hi": 45.0,
+    "lo": 39.0,
+    "median": 42.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 37.75,
+    "q75": 49.5
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 16.0,
+    "lo": 13.0,
+    "median": 15.0,
+    "never": false,
+    "one_round_games": 11,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 16.25
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 52.0,
+    "lo": 31.0,
+    "median": 37.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 32.0,
+    "q75": 51.5
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 41.5,
+    "lo": 34.5,
+    "median": 37.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 34.75,
+    "q75": 40.25
+   }
+  },
+  "haiku-5.5/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.27,
+    "lo": 0.24,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.256,
+    "value": 0.26
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.26549863210809027,
+    "lo": 0.23810195023675476,
+    "preliminary": false,
+    "raw_value": 0.2525580395256917,
+    "value": 0.25
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "haiku-5.5",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Claude Haiku 5.5 (no thinking)",
+   "next_all": 0.629423,
+   "next_tp": 0.87968,
+   "next_tp_diff": 0.001015,
+   "next_tp_diff_hi": 0.002617,
+   "next_tp_diff_lo": -2e-06,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 465,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 84,
+    "fallback_rows": 465,
+    "hits": 15013,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 22.0,
+    "lo": 15.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 5,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 24.0
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 20.0,
+    "lo": 16.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 21.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 25.0,
+    "lo": 23.5,
+    "median": 24.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.0,
+    "q75": 25.25
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 13.75,
+    "q75": 15.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 27.5,
+    "lo": 21.5,
+    "median": 23.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 21.75,
+    "q75": 26.75
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 30.0,
+    "lo": 25.5,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 25.75,
+    "q75": 29.5
+   }
+  },
+  "inkling-2-small/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 2,
+    "hi": 0.27,
+    "lo": 0.27,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.265,
+    "value": 0.27
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 4,
+    "hi": 0.2646131018153118,
+    "lo": 0.23364653401797175,
+    "preliminary": true,
+    "raw_value": 0.24634056752496059,
+    "value": 0.25
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "inkling-2-small",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": null,
+     "t3": null
+    },
+    "strict": {
+     "t1": null,
+     "t2": null,
+     "t3": null
+    }
+   },
+   "name": "Inkling 2 Small (low effort)",
+   "next_all": 0.605178,
+   "next_tp": 0.885317,
+   "next_tp_diff": 0.003475,
+   "next_tp_diff_hi": 0.010935,
+   "next_tp_diff_lo": -0.002078,
+   "next_tp_rows": 1151,
+   "next_tp_rule": 0.881842,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 1,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 3399
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 2057,
+    "rows": 3399,
+    "tp_rows": 1151
+   },
+   "rounds_2015_24": {
+    "converged": 4,
+    "games": 4,
+    "hi": 30.0,
+    "lo": 15.0,
+    "median": 21.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 15.0,
+    "q75": 28.5
+   },
+   "rounds_2015_48": {
+    "converged": 4,
+    "games": 4,
+    "hi": 21.0,
+    "lo": 17.0,
+    "median": 18.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 17.0,
+    "q75": 20.25
+   },
+   "rounds_2015_96": {
+    "converged": 4,
+    "games": 4,
+    "hi": 22.0,
+    "lo": 22.0,
+    "median": 22.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 22.0,
+    "q75": 22.0
+   },
+   "rounds_2018_24": {
+    "converged": 4,
+    "games": 4,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 14.0,
+    "q75": 15.0
+   },
+   "rounds_2018_48": {
+    "converged": 2,
+    "games": 2,
+    "hi": 30.0,
+    "lo": 24.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 25.5,
+    "q75": 28.5
+   },
+   "rounds_2018_96": {
+    "converged": 2,
+    "games": 2,
+    "hi": 35.0,
+    "lo": 25.0,
+    "median": 30.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 27.5,
+    "q75": 32.5
+   }
+  },
+  "llama-3.1-8b-fp8/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0003121318606079523,
+    "conv": 2.747554676338059e-05,
+    "tip": 0.0
+   },
+   "label": "llama-3.1-8b-fp8",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Llama 3.1 8B fp8",
+   "next_all": 0.457194,
+   "next_tp": 0.647835,
+   "next_tp_diff": -0.23083,
+   "next_tp_diff_hi": -0.117975,
+   "next_tp_diff_lo": -0.341359,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.214697,
+    0.259181,
+    0.30191
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 1,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 1,
+    "fallback_rows": 1,
+    "hits": 10905,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 6,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 67.75,
+    "q75": 76.0
+   },
+   "rounds_2015_48": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_48": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_96": {
+    "converged": 0,
+    "games": 6,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 76.0,
+    "q75": 76.0
+   }
+  },
+  "llama-3.1-8b-fp8/memory": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.083,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 3.6739380022962116e-05,
+    "tip": 0.0
+   },
+   "label": "llama-3.1-8b-fp8",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Llama 3.1 8B fp8",
+   "next_all": 0.33058,
+   "next_tp": 0.553451,
+   "next_tp_diff": -0.325214,
+   "next_tp_diff_hi": -0.18631,
+   "next_tp_diff_lo": -0.462211,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.219962,
+    0.268727,
+    0.334483
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 1,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 1,
+    "fallback_rows": 1,
+    "hits": 7885,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_48": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 0,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_48": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   },
+   "rounds_2018_96": {
+    "converged": 0,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   }
+  },
+  "llama-3.3-70b/history": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.36,
+    "lo": 0.28,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2985,
+    "value": 0.3
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.3518056668525658,
+    "lo": 0.1965510475651189,
+    "preliminary": false,
+    "raw_value": 0.30434864864864863,
+    "value": 0.3
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "llama-3.3-70b",
+   "match": {
+    "loose": {
+     "t1": true,
+     "t2": true,
+     "t3": false
+    },
+    "strict": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Llama 3.3 70B fp8",
+   "next_all": 0.743627,
+   "next_tp": 0.878439,
+   "next_tp_diff": -0.000226,
+   "next_tp_diff_hi": 0.014068,
+   "next_tp_diff_lo": -0.014007,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.630293,
+    0.735305,
+    0.759413
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 17737,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 37.5,
+    "lo": 21.5,
+    "median": 30.5,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 18.75,
+    "q75": 41.0
+   },
+   "rounds_2015_48": {
+    "converged": 40,
+    "games": 40,
+    "hi": 24.0,
+    "lo": 19.5,
+    "median": 22.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 32.0
+   },
+   "rounds_2015_96": {
+    "converged": 37,
+    "games": 37,
+    "hi": 25.0,
+    "lo": 24.0,
+    "median": 24.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.0,
+    "q75": 25.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 17.0,
+    "lo": 13.5,
+    "median": 16.0,
+    "never": false,
+    "one_round_games": 8,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 17.25
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 37.0,
+    "lo": 27.5,
+    "median": 31.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 28.25,
+    "q75": 35.5
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 44.5,
+    "lo": 34.5,
+    "median": 37.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 34.75,
+    "q75": 42.25
+   }
+  },
+  "llama-3.3-70b/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 20,
+    "hi": 0.27,
+    "lo": 0.26,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2638,
+    "value": 0.26
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.26656645860605854,
+    "lo": 0.23623434843151242,
+    "preliminary": false,
+    "raw_value": 0.2504153386454183,
+    "value": 0.25
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "llama-3.3-70b",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": false,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Llama 3.3 70B fp8",
+   "next_all": 0.63676,
+   "next_tp": 0.879229,
+   "next_tp_diff": 0.000564,
+   "next_tp_diff_hi": 0.003021,
+   "next_tp_diff_lo": -0.00207,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.766585,
+    0.861037,
+    0.907893
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 15188,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 25.5,
+    "lo": 17.0,
+    "median": 22.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 15.0,
+    "q75": 27.0
+   },
+   "rounds_2015_48": {
+    "converged": 40,
+    "games": 40,
+    "hi": 18.0,
+    "lo": 16.0,
+    "median": 16.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 23.25
+   },
+   "rounds_2015_96": {
+    "converged": 40,
+    "games": 40,
+    "hi": 19.0,
+    "lo": 19.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 18.0,
+    "q75": 19.0
+   },
+   "rounds_2018_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 16.0,
+    "lo": 13.0,
+    "median": 14.5,
+    "never": false,
+    "one_round_games": 15,
+    "preliminary": false,
+    "q25": 13.0,
+    "q75": 17.0
+   },
+   "rounds_2018_48": {
+    "converged": 20,
+    "games": 20,
+    "hi": 26.0,
+    "lo": 21.0,
+    "median": 23.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 20.75,
+    "q75": 27.25
+   },
+   "rounds_2018_96": {
+    "converged": 20,
+    "games": 20,
+    "hi": 30.0,
+    "lo": 23.0,
+    "median": 26.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 22.5,
+    "q75": 31.25
+   }
+  },
+  "llama-4-scout/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 20,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.2,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 32,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "llama-4-scout",
+   "match": {
+    "loose": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Llama 4 Scout 17B",
+   "next_all": 0.685435,
+   "next_tp": 0.850699,
+   "next_tp_diff": -0.027966,
+   "next_tp_diff_hi": -0.013879,
+   "next_tp_diff_lo": -0.040106,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.489182,
+    0.606174,
+    0.702289
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 16349,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 34,
+    "games": 40,
+    "hi": 54.0,
+    "lo": 35.0,
+    "median": 47.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.75,
+    "q75": 62.75
+   },
+   "rounds_2015_48": {
+    "converged": 15,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 58.0,
+    "median": 64.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 39.75,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 18,
+    "games": 24,
+    "hi": 72.0,
+    "lo": 62.0,
+    "median": 68.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 59.0,
+    "q75": 73.0
+   },
+   "rounds_2018_24": {
+    "converged": 30,
+    "games": 32,
+    "hi": 36.5,
+    "lo": 18.0,
+    "median": 32.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.75,
+    "q75": 39.0
+   },
+   "rounds_2018_48": {
+    "converged": 15,
+    "games": 20,
+    "hi": 68.5,
+    "lo": 48.0,
+    "median": 53.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 47.75,
+    "q75": 70.75
+   },
+   "rounds_2018_96": {
+    "converged": 9,
+    "games": 20,
+    "hi": 76.0,
+    "lo": 63.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 56.5,
+    "q75": 76.0
+   }
+  },
+  "llama-4-scout/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 28,
+    "hi": 0.3,
+    "lo": 0.29,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2958,
+    "value": 0.3
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 32,
+    "hi": 0.29173295900753904,
+    "lo": 0.2402939963627133,
+    "preliminary": false,
+    "raw_value": 0.26634864554260385,
+    "value": 0.27
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 6.351222610352493e-05,
+    "tip": 0.0
+   },
+   "label": "llama-4-scout",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Llama 4 Scout 17B",
+   "next_all": 0.602088,
+   "next_tp": 0.877312,
+   "next_tp_diff": -0.001353,
+   "next_tp_diff_hi": 0.00065,
+   "next_tp_diff_lo": -0.00411,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.847341,
+    0.88057,
+    0.90115
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 14361,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 24.0,
+    "lo": 16.0,
+    "median": 20.5,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 14.75,
+    "q75": 26.25
+   },
+   "rounds_2015_48": {
+    "converged": 40,
+    "games": 40,
+    "hi": 18.5,
+    "lo": 17.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 23.0
+   },
+   "rounds_2015_96": {
+    "converged": 40,
+    "games": 40,
+    "hi": 19.5,
+    "lo": 19.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 19.0,
+    "q75": 20.0
+   },
+   "rounds_2018_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 16.0,
+    "lo": 15.0,
+    "median": 15.5,
+    "never": false,
+    "one_round_games": 5,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 17.0
+   },
+   "rounds_2018_48": {
+    "converged": 28,
+    "games": 28,
+    "hi": 24.5,
+    "lo": 22.0,
+    "median": 23.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 21.0,
+    "q75": 26.5
+   },
+   "rounds_2018_96": {
+    "converged": 28,
+    "games": 28,
+    "hi": 30.0,
+    "lo": 24.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.0,
+    "q75": 30.5
+   }
+  },
+  "mistral-small-3.1-24b/history": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.38,
+    "lo": 0.31,
+    "p_flip_at_max": 0.833,
+    "preliminary": false,
+    "raw_value": 0.3447,
+    "value": 0.34
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.38310997794893703,
+    "lo": 0.20723019867528866,
+    "preliminary": false,
+    "raw_value": 0.2783764106050306,
+    "value": 0.28
+   },
+   "fallback_share_by_file": {
+    "cm": 4.589050525446285e-05,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "mistral-small-3.1-24b",
+   "match": {
+    "loose": {
+     "t1": true,
+     "t2": false,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Mistral Small 3.1 24B",
+   "next_all": 0.668455,
+   "next_tp": 0.846189,
+   "next_tp_diff": -0.032476,
+   "next_tp_diff_hi": -0.014141,
+   "next_tp_diff_lo": -0.053126,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.491949,
+    0.5613,
+    0.60125
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 15944,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 43.0,
+    "lo": 22.5,
+    "median": 38.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.75,
+    "q75": 44.25
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 52.5,
+    "lo": 39.0,
+    "median": 49.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 38.0,
+    "q75": 54.5
+   },
+   "rounds_2015_96": {
+    "converged": 6,
+    "games": 24,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 75.25,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 24.0,
+    "lo": 19.0,
+    "median": 22.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 26.75
+   },
+   "rounds_2018_48": {
+    "converged": 11,
+    "games": 12,
+    "hi": 70.5,
+    "lo": 46.5,
+    "median": 61.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 47.75,
+    "q75": 69.25
+   },
+   "rounds_2018_96": {
+    "converged": 8,
+    "games": 12,
+    "hi": 76.0,
+    "lo": 52.5,
+    "median": 60.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 53.25,
+    "q75": 76.0
+   }
+  },
+  "mistral-small-3.1-24b/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.25,
+    "lo": 0.23,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.236,
+    "value": 0.24
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.22934220792951315,
+    "lo": 0.18556889103960103,
+    "preliminary": false,
+    "raw_value": 0.2030679713888337,
+    "value": 0.2
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "mistral-small-3.1-24b",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "Mistral Small 3.1 24B",
+   "next_all": 0.612485,
+   "next_tp": 0.879116,
+   "next_tp_diff": 0.000451,
+   "next_tp_diff_hi": 0.00169,
+   "next_tp_diff_lo": -0.000542,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.83873,
+    0.848295,
+    0.822235
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 14609,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 28.0,
+    "lo": 16.0,
+    "median": 20.5,
+    "never": false,
+    "one_round_games": 5,
+    "preliminary": false,
+    "q25": 15.75,
+    "q75": 29.0
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 25.5,
+    "lo": 18.0,
+    "median": 19.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 18.0,
+    "q75": 27.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 26.0,
+    "lo": 24.0,
+    "median": 25.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.75,
+    "q75": 26.25
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 15.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 15.25
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 28.5,
+    "lo": 24.5,
+    "median": 26.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 24.75,
+    "q75": 28.25
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 35.0,
+    "lo": 29.0,
+    "median": 30.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 29.0,
+    "q75": 34.0
+   }
+  },
+  "qwen2.5-coder-32b/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 20,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": 0.42,
+    "games": 32,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "qwen2.5-coder-32b",
+   "match": {
+    "loose": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    },
+    "strict": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Qwen2.5 Coder 32B",
+   "next_all": 0.731218,
+   "next_tp": 0.875846,
+   "next_tp_diff": -0.002819,
+   "next_tp_diff_hi": 0.010233,
+   "next_tp_diff_lo": -0.014287,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.52173,
+    0.639707,
+    0.71379
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 20,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 17441,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 23,
+    "games": 40,
+    "hi": 76.0,
+    "lo": 41.0,
+    "median": 62.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 27.0,
+    "q75": 76.0
+   },
+   "rounds_2015_48": {
+    "converged": 17,
+    "games": 24,
+    "hi": 70.0,
+    "lo": 30.0,
+    "median": 36.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 30.0,
+    "q75": 76.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 67.0,
+    "lo": 65.0,
+    "median": 66.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 65.0,
+    "q75": 68.25
+   },
+   "rounds_2018_24": {
+    "converged": 25,
+    "games": 32,
+    "hi": 37.5,
+    "lo": 18.0,
+    "median": 26.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 14.75,
+    "q75": 47.25
+   },
+   "rounds_2018_48": {
+    "converged": 6,
+    "games": 20,
+    "hi": 76.0,
+    "lo": 75.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 74.75,
+    "q75": 76.0
+   },
+   "rounds_2018_96": {
+    "converged": 3,
+    "games": 20,
+    "hi": 76.0,
+    "lo": 76.0,
+    "median": 76,
+    "never": true,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 76.0,
+    "q75": 76.0
+   }
+  },
+  "qwen2.5-coder-32b/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 28,
+    "hi": 0.27,
+    "lo": 0.21,
+    "p_flip_at_max": 0.857,
+    "preliminary": false,
+    "raw_value": 0.2533,
+    "value": 0.25
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 32,
+    "hi": 0.21176613406945727,
+    "lo": 0.125,
+    "preliminary": false,
+    "raw_value": 0.15546918933476972,
+    "value": 0.16
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 3.506680225830207e-05,
+    "tip": 0.0
+   },
+   "label": "qwen2.5-coder-32b",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": false,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Qwen2.5 Coder 32B",
+   "next_all": 0.570979,
+   "next_tp": 0.826455,
+   "next_tp_diff": -0.05221,
+   "next_tp_diff_hi": -0.03371,
+   "next_tp_diff_lo": -0.072814,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.786921,
+    0.801665,
+    0.760594
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": false,
+    "mc_samples": 20,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 13619,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 27.0,
+    "lo": 18.0,
+    "median": 22.5,
+    "never": false,
+    "one_round_games": 6,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 31.0
+   },
+   "rounds_2015_48": {
+    "converged": 40,
+    "games": 40,
+    "hi": 23.0,
+    "lo": 18.0,
+    "median": 18.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 18.0,
+    "q75": 27.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 40,
+    "hi": 76.0,
+    "lo": 32.5,
+    "median": 60.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 22.75,
+    "q75": 76.0
+   },
+   "rounds_2018_24": {
+    "converged": 40,
+    "games": 40,
+    "hi": 16.0,
+    "lo": 15.0,
+    "median": 15.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 17.0
+   },
+   "rounds_2018_48": {
+    "converged": 25,
+    "games": 28,
+    "hi": 33.5,
+    "lo": 24.5,
+    "median": 29.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.75,
+    "q75": 35.25
+   },
+   "rounds_2018_96": {
+    "converged": 24,
+    "games": 28,
+    "hi": 51.5,
+    "lo": 31.0,
+    "median": 35.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 30.0,
+    "q75": 58.75
+   }
+  },
+  "qwen3.8-27b/history": {
+   "cm_2018": {
+    "above": 0.4,
+    "games": 12,
+    "hi": null,
+    "lo": null,
+    "p_flip_at_max": 0.0,
+    "preliminary": false,
+    "raw_value": null,
+    "value": null
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": null,
+    "lo": null,
+    "preliminary": false,
+    "raw_value": 0.39195942773294207,
+    "value": 0.39
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "qwen3.8-27b",
+   "match": {
+    "loose": {
+     "t1": true,
+     "t2": true,
+     "t3": false
+    },
+    "strict": {
+     "t1": true,
+     "t2": false,
+     "t3": false
+    }
+   },
+   "name": "Qwen3.8 27B (no thinking)",
+   "next_all": 0.792428,
+   "next_tp": 0.915539,
+   "next_tp_diff": 0.036874,
+   "next_tp_diff_hi": 0.057654,
+   "next_tp_diff_lo": 0.020204,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.558123,
+    0.673986,
+    0.739003
+   ],
+   "prompt": "history",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 2,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 2,
+    "hits": 18901,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 34.0,
+    "lo": 17.0,
+    "median": 31.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 16.0,
+    "q75": 36.75
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 45.0,
+    "lo": 20.0,
+    "median": 26.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 49.25
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 28.0,
+    "lo": 26.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 26.0,
+    "q75": 28.0
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 18.0,
+    "lo": 15.0,
+    "median": 16.0,
+    "never": false,
+    "one_round_games": 3,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 19.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 49.5,
+    "lo": 34.0,
+    "median": 45.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 34.0,
+    "q75": 49.25
+   },
+   "rounds_2018_96": {
+    "converged": 10,
+    "games": 12,
+    "hi": 64.0,
+    "lo": 44.0,
+    "median": 49.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 45.5,
+    "q75": 59.5
+   }
+  },
+  "qwen3.8-27b/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 12,
+    "hi": 0.25,
+    "lo": 0.21,
+    "p_flip_at_max": 1.0,
+    "preliminary": false,
+    "raw_value": 0.2256,
+    "value": 0.23
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 16,
+    "hi": 0.22659845352351124,
+    "lo": 0.18968276481924468,
+    "preliminary": false,
+    "raw_value": 0.20991241023752533,
+    "value": 0.21
+   },
+   "fallback_share_by_file": {
+    "cm": 0.0,
+    "conv": 0.0,
+    "tip": 0.0
+   },
+   "label": "qwen3.8-27b",
+   "match": {
+    "loose": {
+     "t1": false,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": false,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "Qwen3.8 27B (no thinking)",
+   "next_all": 0.638479,
+   "next_tp": 0.875733,
+   "next_tp_diff": -0.002932,
+   "next_tp_diff_hi": 0.002805,
+   "next_tp_diff_lo": -0.008064,
+   "next_tp_rows": 8868,
+   "next_tp_rule": 0.878665,
+   "p_top": [
+    0.741221,
+    0.804327,
+    0.795067
+   ],
+   "prompt": "memory",
+   "provider": "Workers AI",
+   "replay": {
+    "fallbacks": 0,
+    "logprobs": true,
+    "mc_samples": 0,
+    "observations": 23852
+   },
+   "replay_counts": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 15229,
+    "rows": 23852,
+    "tp_rows": 8868
+   },
+   "rounds_2015_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 26.5,
+    "lo": 16.0,
+    "median": 20.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 15.5,
+    "q75": 27.0
+   },
+   "rounds_2015_48": {
+    "converged": 24,
+    "games": 24,
+    "hi": 24.0,
+    "lo": 17.0,
+    "median": 18.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 25.0
+   },
+   "rounds_2015_96": {
+    "converged": 24,
+    "games": 24,
+    "hi": 20.0,
+    "lo": 20.0,
+    "median": 20.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 20.0,
+    "q75": 20.25
+   },
+   "rounds_2018_24": {
+    "converged": 24,
+    "games": 24,
+    "hi": 14.5,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 3,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 15.0
+   },
+   "rounds_2018_48": {
+    "converged": 12,
+    "games": 12,
+    "hi": 32.0,
+    "lo": 23.5,
+    "median": 26.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 23.75,
+    "q75": 31.5
+   },
+   "rounds_2018_96": {
+    "converged": 12,
+    "games": 12,
+    "hi": 36.5,
+    "lo": 28.5,
+    "median": 31.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 28.75,
+    "q75": 36.25
+   }
+  },
+  "sonnet-5-5/history": {
+   "cm_2018": {
+    "above": null,
+    "games": 1,
+    "hi": 0.23,
+    "lo": 0.23,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.2337,
+    "value": 0.23
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 8,
+    "hi": 0.277570380330388,
+    "lo": 0.2301423076923077,
+    "preliminary": false,
+    "raw_value": 0.25811682064351704,
+    "value": 0.26
+   },
+   "fallback_share_by_file": {
+    "cm": 0.053312893885198435,
+    "conv": 0.09453781512605042,
+    "tip": 0.060797204453920874
+   },
+   "label": "sonnet-5-5",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": null,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": null,
+     "t3": false
+    }
+   },
+   "name": "Claude Sonnet 5.5 (no thinking)",
+   "next_all": 0.744825,
+   "next_tp": 0.883978,
+   "next_tp_diff": 0.015068,
+   "next_tp_diff_hi": 0.030222,
+   "next_tp_diff_lo": 0.003551,
+   "next_tp_rows": 1991,
+   "next_tp_rule": 0.86891,
+   "p_top": null,
+   "prompt": "history",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 689,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 5314
+   },
+   "replay_counts": {
+    "fallback_hits": 171,
+    "fallback_rows": 689,
+    "hits": 3958,
+    "rows": 5314,
+    "tp_rows": 1991
+   },
+   "rounds_2015_24": {
+    "converged": 2,
+    "games": 2,
+    "hi": 39.0,
+    "lo": 15.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 21.0,
+    "q75": 33.0
+   },
+   "rounds_2015_48": {
+    "converged": 2,
+    "games": 2,
+    "hi": 17.0,
+    "lo": 14.0,
+    "median": 15.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 14.75,
+    "q75": 16.25
+   },
+   "rounds_2015_96": {
+    "converged": 2,
+    "games": 2,
+    "hi": 29.0,
+    "lo": 25.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 26.0,
+    "q75": 28.0
+   },
+   "rounds_2018_24": {
+    "converged": 2,
+    "games": 2,
+    "hi": 13.0,
+    "lo": 13.0,
+    "median": 13.0,
+    "never": false,
+    "one_round_games": 2,
+    "preliminary": true,
+    "q25": 13.0,
+    "q75": 13.0
+   },
+   "rounds_2018_48": {
+    "converged": 1,
+    "games": 1,
+    "hi": 24.0,
+    "lo": 24.0,
+    "median": 24.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 24.0,
+    "q75": 24.0
+   },
+   "rounds_2018_96": {
+    "converged": 1,
+    "games": 1,
+    "hi": 28.0,
+    "lo": 28.0,
+    "median": 28.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 28.0,
+    "q75": 28.0
+   }
+  },
+  "sonnet-5-5/memory": {
+   "cm_2018": {
+    "above": null,
+    "games": 4,
+    "hi": 0.23,
+    "lo": 0.2,
+    "p_flip_at_max": 1.0,
+    "preliminary": true,
+    "raw_value": 0.2174,
+    "value": 0.22
+   },
+   "cm_paper": {
+    "above": null,
+    "games": 8,
+    "hi": 0.2640453494771602,
+    "lo": 0.232401845193705,
+    "preliminary": false,
+    "raw_value": 0.24426184798807749,
+    "value": 0.24
+   },
+   "fallback_share_by_file": {
+    "cm": 0.029181399095913708,
+    "conv": 0.030148423005565864,
+    "tip": 0.0267891088819349
+   },
+   "label": "sonnet-5-5",
+   "match": {
+    "loose": {
+     "t1": null,
+     "t2": true,
+     "t3": true
+    },
+    "strict": {
+     "t1": null,
+     "t2": false,
+     "t3": true
+    }
+   },
+   "name": "Claude Sonnet 5.5 (no thinking)",
+   "next_all": 0.624664,
+   "next_tp": 0.882198,
+   "next_tp_diff": 0.00317,
+   "next_tp_diff_hi": 0.011369,
+   "next_tp_diff_lo": -0.00372,
+   "next_tp_rows": 1893,
+   "next_tp_rule": 0.879028,
+   "p_top": null,
+   "prompt": "memory",
+   "provider": "Perplexity",
+   "replay": {
+    "fallbacks": 216,
+    "logprobs": false,
+    "mc_samples": 0,
+    "observations": 5579
+   },
+   "replay_counts": {
+    "fallback_hits": 77,
+    "fallback_rows": 216,
+    "hits": 3485,
+    "rows": 5579,
+    "tp_rows": 1893
+   },
+   "rounds_2015_24": {
+    "converged": 8,
+    "games": 8,
+    "hi": 28.0,
+    "lo": 15.0,
+    "median": 26.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 15.0,
+    "q75": 28.0
+   },
+   "rounds_2015_48": {
+    "converged": 8,
+    "games": 8,
+    "hi": 19.0,
+    "lo": 17.0,
+    "median": 17.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 17.0,
+    "q75": 19.0
+   },
+   "rounds_2015_96": {
+    "converged": 8,
+    "games": 8,
+    "hi": 31.0,
+    "lo": 28.0,
+    "median": 29.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": false,
+    "q25": 28.0,
+    "q75": 30.25
+   },
+   "rounds_2018_24": {
+    "converged": 8,
+    "games": 8,
+    "hi": 15.0,
+    "lo": 14.0,
+    "median": 14.0,
+    "never": false,
+    "one_round_games": 1,
+    "preliminary": false,
+    "q25": 14.0,
+    "q75": 14.25
+   },
+   "rounds_2018_48": {
+    "converged": 4,
+    "games": 4,
+    "hi": 33.0,
+    "lo": 25.0,
+    "median": 27.0,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 25.0,
+    "q75": 30.0
+   },
+   "rounds_2018_96": {
+    "converged": 4,
+    "games": 4,
+    "hi": 33.0,
+    "lo": 24.0,
+    "median": 27.5,
+    "never": false,
+    "one_round_games": 0,
+    "preliminary": true,
+    "q25": 24.75,
+    "q75": 30.75
+   }
+  }
+ },
+ "derived": {
+  "cells_with_games_n": 29,
+  "cm_history_2018_above_quarter_n": 12,
+  "cm_history_2018_cells_n": 12,
+  "cm_history_2018_ge30_or_never_n": 10,
+  "cm_history_2018_max": 0.3929,
+  "cm_history_2018_min": 0.26,
+  "cm_history_2018_never_n": 8,
+  "cm_history_2018_reached_n": 4,
+  "cm_history_2018_thick_ge30_or_never_n": 10,
+  "cm_history_2018_thick_max": 0.3929,
+  "cm_history_2018_thick_min": 0.26,
+  "cm_history_2018_thick_n": 12,
+  "cm_history_2018_thick_never_n": 8,
+  "cm_history_2018_thick_reached_n": 4,
+  "cm_history_2018_thin": [],
+  "cm_history_2018_thin_n": 0,
+  "cm_history_cells_n": 14,
+  "cm_history_paper_25_near_n": 1,
+  "cm_history_paper_above_quarter_n": 14,
+  "cm_history_paper_ge30_or_never_n": 12,
+  "cm_history_paper_in_band_loose": [
+   "gpt-6-luna-reason",
+   "mistral-small-3.1-24b"
+  ],
+  "cm_history_paper_in_band_loose_n": 2,
+  "cm_history_paper_in_band_strict": [],
+  "cm_history_paper_in_band_strict_n": 0,
+  "cm_history_paper_max": 0.395403001429252,
+  "cm_history_paper_median": 0.3395015774865531,
+  "cm_history_paper_min": 0.2504035483870968,
+  "cm_history_paper_never": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "qwen2.5-coder-32b"
+  ],
+  "cm_history_paper_never_n": 6,
+  "cm_history_paper_reached_n": 8,
+  "cm_memory_2018_above_quarter_n": 10,
+  "cm_memory_2018_cells_n": 13,
+  "cm_memory_2018_ge30_or_never_n": 2,
+  "cm_memory_2018_max": 0.2958,
+  "cm_memory_2018_min": 0.2256,
+  "cm_memory_2018_never_n": 2,
+  "cm_memory_2018_reached_n": 11,
+  "cm_memory_2018_thick_ge30_or_never_n": 2,
+  "cm_memory_2018_thick_max": 0.2958,
+  "cm_memory_2018_thick_min": 0.2256,
+  "cm_memory_2018_thick_n": 13,
+  "cm_memory_2018_thick_never_n": 2,
+  "cm_memory_2018_thick_reached_n": 11,
+  "cm_memory_2018_thin": [],
+  "cm_memory_2018_thin_n": 0,
+  "cm_memory_cells_n": 15,
+  "cm_memory_paper_above_quarter_n": 8,
+  "cm_memory_paper_ge30_or_never_n": 2,
+  "cm_memory_paper_in_band_loose": [
+   "deepseek-v4.1-flash",
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-6-luna-reason",
+   "gpt-oss-120b",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "cm_memory_paper_in_band_loose_n": 13,
+  "cm_memory_paper_in_band_strict": [
+   "deepseek-v4.1-flash",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-oss-120b",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "cm_memory_paper_in_band_strict_n": 6,
+  "cm_memory_paper_max": 0.26882016254539165,
+  "cm_memory_paper_median": 0.24824942822750526,
+  "cm_memory_paper_min": 0.15546918933476972,
+  "cm_memory_paper_never": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "cm_memory_paper_never_n": 2,
+  "cm_memory_paper_reached_n": 13,
+  "cm_memory_paper_span_rules": [
+   0.24,
+   0.27
+  ],
+  "cm_paper_rules_gap": 0.030000000000000027,
+  "conv_history_2015_24_max": 76,
+  "conv_history_2015_24_median": 32.0,
+  "conv_history_2015_24_min": 22.5,
+  "conv_history_2015_48_max": 76,
+  "conv_history_2015_48_median": 23.5,
+  "conv_history_2015_48_min": 18.0,
+  "conv_history_2015_96_max": 76,
+  "conv_history_2015_96_median": 42.0,
+  "conv_history_2015_96_min": 22.0,
+  "conv_history_2015_converged": 740,
+  "conv_history_2015_games": 885,
+  "conv_history_2018_24_max": 76,
+  "conv_history_2018_24_median": 19.0,
+  "conv_history_2018_24_min": 13.0,
+  "conv_history_2018_48_max": 76,
+  "conv_history_2018_48_median": 45.0,
+  "conv_history_2018_48_min": 27.0,
+  "conv_history_2018_96_max": 76,
+  "conv_history_2018_96_median": 49.0,
+  "conv_history_2018_96_min": 27.5,
+  "conv_history_all6_converging_n": 7,
+  "conv_history_all6_decided_n": 13,
+  "conv_history_all6_failing_n": 6,
+  "conv_history_converging_n": 11,
+  "conv_history_n_cells": 13,
+  "conv_history_nonconverging": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "conv_history_nonconverging_n": 2,
+  "conv_history_nonconverging_shares": {
+   "glm-4.7-flash": [
+    0,
+    60
+   ],
+   "llama-3.1-8b-fp8": [
+    6,
+    108
+   ]
+  },
+  "conv_history_within10_of_optimize": [
+   "gpt-6-luna-reason",
+   "llama-3.3-70b"
+  ],
+  "conv_history_within10_of_optimize_n": 2,
+  "conv_memory_2015_24_max": 23.5,
+  "conv_memory_2015_24_median": 20.0,
+  "conv_memory_2015_24_min": 17.0,
+  "conv_memory_2015_48_max": 20.5,
+  "conv_memory_2015_48_median": 17.0,
+  "conv_memory_2015_48_min": 16.0,
+  "conv_memory_2015_96_max": 60.0,
+  "conv_memory_2015_96_max_label": "qwen2.5-coder-32b",
+  "conv_memory_2015_96_median": 21.0,
+  "conv_memory_2015_96_min": 19.0,
+  "conv_memory_2015_converged": 1020,
+  "conv_memory_2015_games": 1036,
+  "conv_memory_2018_24_max": 15.5,
+  "conv_memory_2018_24_median": 14.0,
+  "conv_memory_2018_24_min": 14.0,
+  "conv_memory_2018_48_max": 29.5,
+  "conv_memory_2018_48_median": 24.0,
+  "conv_memory_2018_48_min": 23.0,
+  "conv_memory_2018_96_max": 35.0,
+  "conv_memory_2018_96_median": 27.0,
+  "conv_memory_2018_96_min": 26.0,
+  "conv_memory_all6_converging_n": 11,
+  "conv_memory_all6_decided_n": 13,
+  "conv_memory_all6_failing_n": 2,
+  "conv_memory_converging_n": 13,
+  "conv_memory_n_cells": 15,
+  "conv_memory_nonconverging": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "conv_memory_nonconverging_n": 2,
+  "conv_memory_nonconverging_shares": {
+   "glm-4.7-flash": [
+    0,
+    120
+   ],
+   "llama-3.1-8b-fp8": [
+    0,
+    120
+   ]
+  },
+  "conv_memory_within10_of_optimize": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-6-luna-reason",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "conv_memory_within10_of_optimize_n": 10,
+  "history_2015_24_cells_n": 13,
+  "history_2015_24_never_n": 3,
+  "history_2015_48_cells_n": 13,
+  "history_2015_48_never_n": 3,
+  "history_2015_96_cells_n": 13,
+  "history_2015_96_never_n": 4,
+  "history_2018_24_cells_n": 13,
+  "history_2018_24_never_n": 3,
+  "history_2018_48_cells_n": 12,
+  "history_2018_48_never_n": 3,
+  "history_2018_96_cells_n": 11,
+  "history_2018_96_never_n": 3,
+  "history_cells_with_games_n": 13,
+  "history_converging_models": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-6-luna-reason",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "history_converging_n": 11,
+  "history_not_slower_models": [
+   "gpt-6-luna-reason"
+  ],
+  "history_slower_models": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "history_slower_n": 10,
+  "history_slower_of_n": 11,
+  "match": {
+   "loose_all3": [],
+   "loose_all3_n": 0,
+   "loose_cells_with_all_three_tests": 16,
+   "loose_cells_with_t2_t3": 28,
+   "loose_t1": [
+    "gemma-4-26b-a4b/history",
+    "llama-3.3-70b/history",
+    "llama-4-scout/history",
+    "mistral-small-3.1-24b/history",
+    "qwen2.5-coder-32b/history",
+    "qwen3.8-27b/history"
+   ],
+   "loose_t1_n": 6,
+   "loose_t2": [
+    "deepseek-v4.1-flash/memory",
+    "gemini-3.5-flash-lite/memory",
+    "gemma-4-26b-a4b/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna-reason/history",
+    "gpt-6-luna-reason/memory",
+    "gpt-6-luna/history",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "haiku-5.5/memory",
+    "llama-3.3-70b/history",
+    "llama-4-scout/memory",
+    "mistral-small-3.1-24b/memory",
+    "qwen3.8-27b/history",
+    "qwen3.8-27b/memory"
+   ],
+   "loose_t2_n": 15,
+   "loose_t2_t3": [
+    "deepseek-v4.1-flash/memory",
+    "gemini-3.5-flash-lite/memory",
+    "gemma-4-26b-a4b/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna-reason/history",
+    "gpt-6-luna-reason/memory",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "haiku-5.5/memory",
+    "llama-4-scout/memory",
+    "mistral-small-3.1-24b/memory",
+    "qwen3.8-27b/memory"
+   ],
+   "loose_t2_t3_n": 12,
+   "loose_t2_t3_pplx_history_n": 1,
+   "loose_t3": [
+    "deepseek-v4.1-flash/memory",
+    "gemini-3.5-flash-lite/memory",
+    "gemma-4-26b-a4b/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna-reason/history",
+    "gpt-6-luna-reason/memory",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "haiku-5.5/memory",
+    "llama-3.3-70b/memory",
+    "llama-4-scout/memory",
+    "mistral-small-3.1-24b/history",
+    "mistral-small-3.1-24b/memory",
+    "qwen2.5-coder-32b/memory",
+    "qwen3.8-27b/memory"
+   ],
+   "loose_t3_n": 15,
+   "strict_all3": [],
+   "strict_all3_n": 0,
+   "strict_cells_with_all_three_tests": 16,
+   "strict_cells_with_t2_t3": 28,
+   "strict_t1": [
+    "gemma-4-26b-a4b/history",
+    "llama-3.3-70b/history",
+    "llama-4-scout/history",
+    "qwen2.5-coder-32b/history",
+    "qwen3.8-27b/history"
+   ],
+   "strict_t1_n": 5,
+   "strict_t2": [
+    "gpt-6-luna/history"
+   ],
+   "strict_t2_n": 1,
+   "strict_t2_t3": [],
+   "strict_t2_t3_n": 0,
+   "strict_t2_t3_pplx_history_n": 0,
+   "strict_t3": [
+    "deepseek-v4.1-flash/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "mistral-small-3.1-24b/memory",
+    "qwen3.8-27b/memory"
+   ],
+   "strict_t3_n": 6
+  },
+  "next_all_memory_full_rows_n": 10,
+  "next_all_memory_full_rows_total_n": 12,
+  "next_all_memory_max": 0.638479,
+  "next_all_memory_min_excl_weak": 0.570979,
+  "next_all_weak_max": 0.462393,
+  "next_all_weak_min": 0.33058,
+  "next_tp_history_above": [
+   "deepseek-v4.1-flash",
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "qwen3.8-27b"
+  ],
+  "next_tp_history_above_max": 0.915765,
+  "next_tp_history_above_min": 0.905052,
+  "next_tp_history_above_n": 6,
+  "next_tp_history_above_subset": [
+   "deepseek-v4.1-flash"
+  ],
+  "next_tp_history_above_subset_n": 1,
+  "next_tp_history_below": [
+   "glm-4.7-flash",
+   "glm-5.3-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "mistral-small-3.1-24b"
+  ],
+  "next_tp_history_below_big": [
+   "glm-4.7-flash",
+   "glm-5.3-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "mistral-small-3.1-24b"
+  ],
+  "next_tp_history_below_big_max": 0.23083,
+  "next_tp_history_below_big_min": 0.016464,
+  "next_tp_history_below_big_n": 6,
+  "next_tp_history_below_n": 6,
+  "next_tp_history_below_small": [],
+  "next_tp_history_below_small_max": null,
+  "next_tp_history_below_small_n": 0,
+  "next_tp_history_diff_max": 0.0371,
+  "next_tp_history_diff_min": 0.026387,
+  "next_tp_history_max": 0.915765,
+  "next_tp_history_median": 0.8771424999999999,
+  "next_tp_history_min": 0.647835,
+  "next_tp_history_n": 14,
+  "next_tp_history_same": [
+   "llama-3.3-70b",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_history_same_n": 2,
+  "next_tp_history_within_half_pt": [
+   "llama-3.3-70b",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_history_within_half_pt_n": 2,
+  "next_tp_memory_above": [
+   "deepseek-v4.1-flash"
+  ],
+  "next_tp_memory_above_max": 0.867489,
+  "next_tp_memory_above_min": 0.867489,
+  "next_tp_memory_above_n": 1,
+  "next_tp_memory_above_subset": [
+   "deepseek-v4.1-flash"
+  ],
+  "next_tp_memory_above_subset_n": 1,
+  "next_tp_memory_below": [
+   "gemma-4-26b-a4b",
+   "glm-4.7-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_memory_below_big": [
+   "glm-4.7-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_memory_below_big_max": 0.325214,
+  "next_tp_memory_below_big_min": 0.029054,
+  "next_tp_memory_below_big_n": 4,
+  "next_tp_memory_below_n": 5,
+  "next_tp_memory_below_small": [
+   "gemma-4-26b-a4b"
+  ],
+  "next_tp_memory_below_small_max": 0.002481,
+  "next_tp_memory_below_small_n": 1,
+  "next_tp_memory_diff_max": 0.002682,
+  "next_tp_memory_diff_min": 0.002682,
+  "next_tp_memory_max": 0.885317,
+  "next_tp_memory_median": 0.877312,
+  "next_tp_memory_min": 0.553451,
+  "next_tp_memory_n": 16,
+  "next_tp_memory_same": [
+   "gemini-3.5-flash-lite",
+   "glm-5.3",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "inkling-2-small",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "next_tp_memory_same_n": 10,
+  "next_tp_memory_within_half_pt": [
+   "deepseek-v4.1-flash",
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "inkling-2-small",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "next_tp_memory_within_half_pt_n": 11,
+  "next_tp_weak_max": 0.7712,
+  "next_tp_weak_min": 0.553451,
+  "p_top_history_above_group_max_5": 0.630293,
+  "p_top_history_above_group_max_6": 0.735305,
+  "p_top_history_above_group_max_7": 0.759413,
+  "p_top_history_above_group_min_5": 0.558123,
+  "p_top_history_above_group_min_6": 0.673986,
+  "p_top_history_above_group_min_7": 0.739003,
+  "p_top_history_above_hi_all3": [],
+  "p_top_history_above_hi_all3_n": 0,
+  "p_top_history_above_hi_max_5": null,
+  "p_top_history_above_hi_max_6": null,
+  "p_top_history_above_hi_max_7": null,
+  "p_top_history_above_hi_min_5": null,
+  "p_top_history_above_hi_min_6": null,
+  "p_top_history_above_hi_min_7": null,
+  "p_top_history_above_hi_nearer_opt_5_n": 0,
+  "p_top_history_above_hi_nearer_opt_6_n": 0,
+  "p_top_history_above_hi_nearer_opt_7_n": 0,
+  "p_top_history_above_people_all3": [
+   "llama-3.3-70b",
+   "qwen3.8-27b"
+  ],
+  "p_top_history_above_people_all3_n": 2,
+  "p_top_history_below_people_all3": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b"
+  ],
+  "p_top_history_below_people_all3_n": 5,
+  "p_top_history_max_5": 0.630293,
+  "p_top_history_max_6": 0.735305,
+  "p_top_history_max_7": 0.759413,
+  "p_top_history_mean_gap_to_people": -0.09667958333333332,
+  "p_top_history_median_5": 0.5068395,
+  "p_top_history_median_6": 0.6229405,
+  "p_top_history_median_7": 0.7080395,
+  "p_top_history_min_5": 0.214697,
+  "p_top_history_min_6": 0.259181,
+  "p_top_history_min_7": 0.30191,
+  "p_top_history_n": 8,
+  "p_top_history_outside_strict": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8",
+   "mistral-small-3.1-24b"
+  ],
+  "p_top_history_partly_above_hi": [],
+  "p_top_history_within_loose": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_history_within_loose_n": 6,
+  "p_top_history_within_strict": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_history_within_strict_n": 5,
+  "p_top_memory_above_group_max_5": 0.891218,
+  "p_top_memory_above_group_max_6": 0.942552,
+  "p_top_memory_above_group_max_7": 0.97272,
+  "p_top_memory_above_group_min_5": 0.741221,
+  "p_top_memory_above_group_min_6": 0.801665,
+  "p_top_memory_above_group_min_7": 0.760594,
+  "p_top_memory_above_hi_all3": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "p_top_memory_above_hi_all3_n": 5,
+  "p_top_memory_above_hi_max_5": 0.891218,
+  "p_top_memory_above_hi_max_6": 0.942552,
+  "p_top_memory_above_hi_max_7": 0.97272,
+  "p_top_memory_above_hi_min_5": 0.741221,
+  "p_top_memory_above_hi_min_6": 0.804327,
+  "p_top_memory_above_hi_min_7": 0.795067,
+  "p_top_memory_above_hi_nearer_opt_5_n": 5,
+  "p_top_memory_above_hi_nearer_opt_6_n": 5,
+  "p_top_memory_above_hi_nearer_opt_7_n": 5,
+  "p_top_memory_above_people_all3": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_memory_above_people_all3_n": 6,
+  "p_top_memory_below_max": 0.334483,
+  "p_top_memory_below_min": 0.193676,
+  "p_top_memory_below_people_all3": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "p_top_memory_below_people_all3_n": 2,
+  "p_top_memory_dip67": [
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_memory_dip67_n": 3,
+  "p_top_memory_max_5": 0.891218,
+  "p_top_memory_max_6": 0.942552,
+  "p_top_memory_max_7": 0.97272,
+  "p_top_memory_mean_gap_to_people": 0.05151466666666667,
+  "p_top_memory_median_5": 0.776753,
+  "p_top_memory_median_6": 0.826311,
+  "p_top_memory_median_7": 0.808651,
+  "p_top_memory_min_5": 0.193676,
+  "p_top_memory_min_6": 0.229052,
+  "p_top_memory_min_7": 0.292123,
+  "p_top_memory_n": 8,
+  "p_top_memory_partly_above_hi": [
+   "qwen2.5-coder-32b"
+  ],
+  "p_top_memory_within_loose": [],
+  "p_top_memory_within_loose_n": 0,
+  "p_top_memory_within_strict": [],
+  "p_top_memory_within_strict_n": 0,
+  "weak_models": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ]
+ },
+ "derived_with_sonnet": {
+  "cells_with_games_n": 31,
+  "cm_history_2018_above_quarter_n": 12,
+  "cm_history_2018_cells_n": 12,
+  "cm_history_2018_ge30_or_never_n": 10,
+  "cm_history_2018_max": 0.3929,
+  "cm_history_2018_min": 0.26,
+  "cm_history_2018_never_n": 8,
+  "cm_history_2018_reached_n": 4,
+  "cm_history_2018_thick_ge30_or_never_n": 10,
+  "cm_history_2018_thick_max": 0.3929,
+  "cm_history_2018_thick_min": 0.26,
+  "cm_history_2018_thick_n": 12,
+  "cm_history_2018_thick_never_n": 8,
+  "cm_history_2018_thick_reached_n": 4,
+  "cm_history_2018_thin": [],
+  "cm_history_2018_thin_n": 0,
+  "cm_history_cells_n": 15,
+  "cm_history_paper_25_near_n": 1,
+  "cm_history_paper_above_quarter_n": 15,
+  "cm_history_paper_ge30_or_never_n": 12,
+  "cm_history_paper_in_band_loose": [
+   "gpt-6-luna-reason",
+   "mistral-small-3.1-24b",
+   "sonnet-5-5"
+  ],
+  "cm_history_paper_in_band_loose_n": 3,
+  "cm_history_paper_in_band_strict": [],
+  "cm_history_paper_in_band_strict_n": 0,
+  "cm_history_paper_max": 0.395403001429252,
+  "cm_history_paper_median": 0.3047497022876841,
+  "cm_history_paper_min": 0.2504035483870968,
+  "cm_history_paper_never": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "qwen2.5-coder-32b"
+  ],
+  "cm_history_paper_never_n": 6,
+  "cm_history_paper_reached_n": 9,
+  "cm_memory_2018_above_quarter_n": 10,
+  "cm_memory_2018_cells_n": 13,
+  "cm_memory_2018_ge30_or_never_n": 2,
+  "cm_memory_2018_max": 0.2958,
+  "cm_memory_2018_min": 0.2256,
+  "cm_memory_2018_never_n": 2,
+  "cm_memory_2018_reached_n": 11,
+  "cm_memory_2018_thick_ge30_or_never_n": 2,
+  "cm_memory_2018_thick_max": 0.2958,
+  "cm_memory_2018_thick_min": 0.2256,
+  "cm_memory_2018_thick_n": 13,
+  "cm_memory_2018_thick_never_n": 2,
+  "cm_memory_2018_thick_reached_n": 11,
+  "cm_memory_2018_thin": [],
+  "cm_memory_2018_thin_n": 0,
+  "cm_memory_cells_n": 16,
+  "cm_memory_paper_above_quarter_n": 8,
+  "cm_memory_paper_ge30_or_never_n": 2,
+  "cm_memory_paper_in_band_loose": [
+   "deepseek-v4.1-flash",
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-6-luna-reason",
+   "gpt-oss-120b",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b",
+   "sonnet-5-5"
+  ],
+  "cm_memory_paper_in_band_loose_n": 14,
+  "cm_memory_paper_in_band_strict": [
+   "deepseek-v4.1-flash",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-oss-120b",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b",
+   "sonnet-5-5"
+  ],
+  "cm_memory_paper_in_band_strict_n": 7,
+  "cm_memory_paper_max": 0.26882016254539165,
+  "cm_memory_paper_median": 0.24625563810779139,
+  "cm_memory_paper_min": 0.15546918933476972,
+  "cm_memory_paper_never": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "cm_memory_paper_never_n": 2,
+  "cm_memory_paper_reached_n": 14,
+  "cm_memory_paper_span_rules": [
+   0.24,
+   0.27
+  ],
+  "cm_paper_rules_gap": 0.030000000000000027,
+  "conv_history_2015_24_max": 76,
+  "conv_history_2015_24_median": 32.0,
+  "conv_history_2015_24_min": 22.5,
+  "conv_history_2015_48_max": 76,
+  "conv_history_2015_48_median": 23.5,
+  "conv_history_2015_48_min": 18.0,
+  "conv_history_2015_96_max": 76,
+  "conv_history_2015_96_median": 42.0,
+  "conv_history_2015_96_min": 22.0,
+  "conv_history_2015_converged": 740,
+  "conv_history_2015_games": 885,
+  "conv_history_2018_24_max": 76,
+  "conv_history_2018_24_median": 19.0,
+  "conv_history_2018_24_min": 13.0,
+  "conv_history_2018_48_max": 76,
+  "conv_history_2018_48_median": 45.0,
+  "conv_history_2018_48_min": 27.0,
+  "conv_history_2018_96_max": 76,
+  "conv_history_2018_96_median": 49.0,
+  "conv_history_2018_96_min": 27.5,
+  "conv_history_all6_converging_n": 7,
+  "conv_history_all6_decided_n": 13,
+  "conv_history_all6_failing_n": 6,
+  "conv_history_converging_n": 11,
+  "conv_history_n_cells": 13,
+  "conv_history_nonconverging": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "conv_history_nonconverging_n": 2,
+  "conv_history_nonconverging_shares": {
+   "glm-4.7-flash": [
+    0,
+    60
+   ],
+   "llama-3.1-8b-fp8": [
+    6,
+    108
+   ]
+  },
+  "conv_history_within10_of_optimize": [
+   "gpt-6-luna-reason",
+   "llama-3.3-70b"
+  ],
+  "conv_history_within10_of_optimize_n": 2,
+  "conv_memory_2015_24_max": 26.5,
+  "conv_memory_2015_24_median": 20.25,
+  "conv_memory_2015_24_min": 17.0,
+  "conv_memory_2015_48_max": 20.5,
+  "conv_memory_2015_48_median": 17.0,
+  "conv_memory_2015_48_min": 16.0,
+  "conv_memory_2015_96_max": 60.0,
+  "conv_memory_2015_96_max_label": "qwen2.5-coder-32b",
+  "conv_memory_2015_96_median": 21.25,
+  "conv_memory_2015_96_min": 19.0,
+  "conv_memory_2015_converged": 1044,
+  "conv_memory_2015_games": 1060,
+  "conv_memory_2018_24_max": 15.5,
+  "conv_memory_2018_24_median": 14.0,
+  "conv_memory_2018_24_min": 14.0,
+  "conv_memory_2018_48_max": 29.5,
+  "conv_memory_2018_48_median": 24.0,
+  "conv_memory_2018_48_min": 23.0,
+  "conv_memory_2018_96_max": 35.0,
+  "conv_memory_2018_96_median": 27.0,
+  "conv_memory_2018_96_min": 26.0,
+  "conv_memory_all6_converging_n": 11,
+  "conv_memory_all6_decided_n": 13,
+  "conv_memory_all6_failing_n": 2,
+  "conv_memory_converging_n": 14,
+  "conv_memory_n_cells": 16,
+  "conv_memory_nonconverging": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "conv_memory_nonconverging_n": 2,
+  "conv_memory_nonconverging_shares": {
+   "glm-4.7-flash": [
+    0,
+    120
+   ],
+   "llama-3.1-8b-fp8": [
+    0,
+    120
+   ]
+  },
+  "conv_memory_within10_of_optimize": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-6-luna-reason",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "conv_memory_within10_of_optimize_n": 10,
+  "history_2015_24_cells_n": 13,
+  "history_2015_24_never_n": 3,
+  "history_2015_48_cells_n": 13,
+  "history_2015_48_never_n": 3,
+  "history_2015_96_cells_n": 13,
+  "history_2015_96_never_n": 4,
+  "history_2018_24_cells_n": 13,
+  "history_2018_24_never_n": 3,
+  "history_2018_48_cells_n": 12,
+  "history_2018_48_never_n": 3,
+  "history_2018_96_cells_n": 11,
+  "history_2018_96_never_n": 3,
+  "history_cells_with_games_n": 13,
+  "history_converging_models": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "gpt-6-luna-reason",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "history_converging_n": 11,
+  "history_not_slower_models": [
+   "gpt-6-luna-reason"
+  ],
+  "history_slower_models": [
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "history_slower_n": 10,
+  "history_slower_of_n": 11,
+  "match": {
+   "loose_all3": [],
+   "loose_all3_n": 0,
+   "loose_cells_with_all_three_tests": 16,
+   "loose_cells_with_t2_t3": 29,
+   "loose_t1": [
+    "gemma-4-26b-a4b/history",
+    "llama-3.3-70b/history",
+    "llama-4-scout/history",
+    "mistral-small-3.1-24b/history",
+    "qwen2.5-coder-32b/history",
+    "qwen3.8-27b/history"
+   ],
+   "loose_t1_n": 6,
+   "loose_t2": [
+    "deepseek-v4.1-flash/memory",
+    "gemini-3.5-flash-lite/memory",
+    "gemma-4-26b-a4b/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna-reason/history",
+    "gpt-6-luna-reason/memory",
+    "gpt-6-luna/history",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "haiku-5.5/memory",
+    "llama-3.3-70b/history",
+    "llama-4-scout/memory",
+    "mistral-small-3.1-24b/memory",
+    "qwen3.8-27b/history",
+    "qwen3.8-27b/memory",
+    "sonnet-5-5/memory"
+   ],
+   "loose_t2_n": 16,
+   "loose_t2_t3": [
+    "deepseek-v4.1-flash/memory",
+    "gemini-3.5-flash-lite/memory",
+    "gemma-4-26b-a4b/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna-reason/history",
+    "gpt-6-luna-reason/memory",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "haiku-5.5/memory",
+    "llama-4-scout/memory",
+    "mistral-small-3.1-24b/memory",
+    "qwen3.8-27b/memory",
+    "sonnet-5-5/memory"
+   ],
+   "loose_t2_t3_n": 13,
+   "loose_t2_t3_pplx_history_n": 1,
+   "loose_t3": [
+    "deepseek-v4.1-flash/memory",
+    "gemini-3.5-flash-lite/memory",
+    "gemma-4-26b-a4b/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna-reason/history",
+    "gpt-6-luna-reason/memory",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "haiku-5.5/memory",
+    "llama-3.3-70b/memory",
+    "llama-4-scout/memory",
+    "mistral-small-3.1-24b/history",
+    "mistral-small-3.1-24b/memory",
+    "qwen2.5-coder-32b/memory",
+    "qwen3.8-27b/memory",
+    "sonnet-5-5/history",
+    "sonnet-5-5/memory"
+   ],
+   "loose_t3_n": 17,
+   "strict_all3": [],
+   "strict_all3_n": 0,
+   "strict_cells_with_all_three_tests": 16,
+   "strict_cells_with_t2_t3": 29,
+   "strict_t1": [
+    "gemma-4-26b-a4b/history",
+    "llama-3.3-70b/history",
+    "llama-4-scout/history",
+    "qwen2.5-coder-32b/history",
+    "qwen3.8-27b/history"
+   ],
+   "strict_t1_n": 5,
+   "strict_t2": [
+    "gpt-6-luna/history"
+   ],
+   "strict_t2_n": 1,
+   "strict_t2_t3": [],
+   "strict_t2_t3_n": 0,
+   "strict_t2_t3_pplx_history_n": 0,
+   "strict_t3": [
+    "deepseek-v4.1-flash/memory",
+    "glm-5.3-flash/memory",
+    "gpt-6-luna/memory",
+    "gpt-oss-120b/memory",
+    "mistral-small-3.1-24b/memory",
+    "qwen3.8-27b/memory",
+    "sonnet-5-5/memory"
+   ],
+   "strict_t3_n": 7
+  },
+  "next_all_memory_full_rows_n": 10,
+  "next_all_memory_full_rows_total_n": 12,
+  "next_all_memory_max": 0.638479,
+  "next_all_memory_min_excl_weak": 0.570979,
+  "next_all_weak_max": 0.462393,
+  "next_all_weak_min": 0.33058,
+  "next_tp_history_above": [
+   "deepseek-v4.1-flash",
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "qwen3.8-27b",
+   "sonnet-5-5"
+  ],
+  "next_tp_history_above_max": 0.915765,
+  "next_tp_history_above_min": 0.883978,
+  "next_tp_history_above_n": 7,
+  "next_tp_history_above_subset": [
+   "deepseek-v4.1-flash",
+   "sonnet-5-5"
+  ],
+  "next_tp_history_above_subset_n": 2,
+  "next_tp_history_below": [
+   "glm-4.7-flash",
+   "glm-5.3-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "mistral-small-3.1-24b"
+  ],
+  "next_tp_history_below_big": [
+   "glm-4.7-flash",
+   "glm-5.3-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "mistral-small-3.1-24b"
+  ],
+  "next_tp_history_below_big_max": 0.23083,
+  "next_tp_history_below_big_min": 0.016464,
+  "next_tp_history_below_big_n": 6,
+  "next_tp_history_below_n": 6,
+  "next_tp_history_below_small": [],
+  "next_tp_history_below_small_max": null,
+  "next_tp_history_below_small_n": 0,
+  "next_tp_history_diff_max": 0.0371,
+  "next_tp_history_diff_min": 0.015068,
+  "next_tp_history_max": 0.915765,
+  "next_tp_history_median": 0.878439,
+  "next_tp_history_min": 0.647835,
+  "next_tp_history_n": 15,
+  "next_tp_history_same": [
+   "llama-3.3-70b",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_history_same_n": 2,
+  "next_tp_history_within_half_pt": [
+   "llama-3.3-70b",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_history_within_half_pt_n": 2,
+  "next_tp_memory_above": [
+   "deepseek-v4.1-flash"
+  ],
+  "next_tp_memory_above_max": 0.867489,
+  "next_tp_memory_above_min": 0.867489,
+  "next_tp_memory_above_n": 1,
+  "next_tp_memory_above_subset": [
+   "deepseek-v4.1-flash"
+  ],
+  "next_tp_memory_above_subset_n": 1,
+  "next_tp_memory_below": [
+   "gemma-4-26b-a4b",
+   "glm-4.7-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_memory_below_big": [
+   "glm-4.7-flash",
+   "gpt-oss-120b",
+   "llama-3.1-8b-fp8",
+   "qwen2.5-coder-32b"
+  ],
+  "next_tp_memory_below_big_max": 0.325214,
+  "next_tp_memory_below_big_min": 0.029054,
+  "next_tp_memory_below_big_n": 4,
+  "next_tp_memory_below_n": 5,
+  "next_tp_memory_below_small": [
+   "gemma-4-26b-a4b"
+  ],
+  "next_tp_memory_below_small_max": 0.002481,
+  "next_tp_memory_below_small_n": 1,
+  "next_tp_memory_diff_max": 0.002682,
+  "next_tp_memory_diff_min": 0.002682,
+  "next_tp_memory_max": 0.885317,
+  "next_tp_memory_median": 0.877312,
+  "next_tp_memory_min": 0.553451,
+  "next_tp_memory_n": 17,
+  "next_tp_memory_same": [
+   "gemini-3.5-flash-lite",
+   "glm-5.3",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "inkling-2-small",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b",
+   "sonnet-5-5"
+  ],
+  "next_tp_memory_same_n": 11,
+  "next_tp_memory_within_half_pt": [
+   "deepseek-v4.1-flash",
+   "gemini-3.5-flash-lite",
+   "gemma-4-26b-a4b",
+   "glm-5.3-flash",
+   "gpt-6-luna",
+   "haiku-5.5",
+   "inkling-2-small",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b",
+   "sonnet-5-5"
+  ],
+  "next_tp_memory_within_half_pt_n": 12,
+  "next_tp_weak_max": 0.7712,
+  "next_tp_weak_min": 0.553451,
+  "p_top_history_above_group_max_5": 0.630293,
+  "p_top_history_above_group_max_6": 0.735305,
+  "p_top_history_above_group_max_7": 0.759413,
+  "p_top_history_above_group_min_5": 0.558123,
+  "p_top_history_above_group_min_6": 0.673986,
+  "p_top_history_above_group_min_7": 0.739003,
+  "p_top_history_above_hi_all3": [],
+  "p_top_history_above_hi_all3_n": 0,
+  "p_top_history_above_hi_max_5": null,
+  "p_top_history_above_hi_max_6": null,
+  "p_top_history_above_hi_max_7": null,
+  "p_top_history_above_hi_min_5": null,
+  "p_top_history_above_hi_min_6": null,
+  "p_top_history_above_hi_min_7": null,
+  "p_top_history_above_hi_nearer_opt_5_n": 0,
+  "p_top_history_above_hi_nearer_opt_6_n": 0,
+  "p_top_history_above_hi_nearer_opt_7_n": 0,
+  "p_top_history_above_people_all3": [
+   "llama-3.3-70b",
+   "qwen3.8-27b"
+  ],
+  "p_top_history_above_people_all3_n": 2,
+  "p_top_history_below_people_all3": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b"
+  ],
+  "p_top_history_below_people_all3_n": 5,
+  "p_top_history_max_5": 0.630293,
+  "p_top_history_max_6": 0.735305,
+  "p_top_history_max_7": 0.759413,
+  "p_top_history_mean_gap_to_people": -0.09667958333333332,
+  "p_top_history_median_5": 0.5068395,
+  "p_top_history_median_6": 0.6229405,
+  "p_top_history_median_7": 0.7080395,
+  "p_top_history_min_5": 0.214697,
+  "p_top_history_min_6": 0.259181,
+  "p_top_history_min_7": 0.30191,
+  "p_top_history_n": 8,
+  "p_top_history_outside_strict": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8",
+   "mistral-small-3.1-24b"
+  ],
+  "p_top_history_partly_above_hi": [],
+  "p_top_history_within_loose": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_history_within_loose_n": 6,
+  "p_top_history_within_strict": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_history_within_strict_n": 5,
+  "p_top_memory_above_group_max_5": 0.891218,
+  "p_top_memory_above_group_max_6": 0.942552,
+  "p_top_memory_above_group_max_7": 0.97272,
+  "p_top_memory_above_group_min_5": 0.741221,
+  "p_top_memory_above_group_min_6": 0.801665,
+  "p_top_memory_above_group_min_7": 0.760594,
+  "p_top_memory_above_hi_all3": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen3.8-27b"
+  ],
+  "p_top_memory_above_hi_all3_n": 5,
+  "p_top_memory_above_hi_max_5": 0.891218,
+  "p_top_memory_above_hi_max_6": 0.942552,
+  "p_top_memory_above_hi_max_7": 0.97272,
+  "p_top_memory_above_hi_min_5": 0.741221,
+  "p_top_memory_above_hi_min_6": 0.804327,
+  "p_top_memory_above_hi_min_7": 0.795067,
+  "p_top_memory_above_hi_nearer_opt_5_n": 5,
+  "p_top_memory_above_hi_nearer_opt_6_n": 5,
+  "p_top_memory_above_hi_nearer_opt_7_n": 5,
+  "p_top_memory_above_people_all3": [
+   "gemma-4-26b-a4b",
+   "llama-3.3-70b",
+   "llama-4-scout",
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_memory_above_people_all3_n": 6,
+  "p_top_memory_below_max": 0.334483,
+  "p_top_memory_below_min": 0.193676,
+  "p_top_memory_below_people_all3": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ],
+  "p_top_memory_below_people_all3_n": 2,
+  "p_top_memory_dip67": [
+   "mistral-small-3.1-24b",
+   "qwen2.5-coder-32b",
+   "qwen3.8-27b"
+  ],
+  "p_top_memory_dip67_n": 3,
+  "p_top_memory_max_5": 0.891218,
+  "p_top_memory_max_6": 0.942552,
+  "p_top_memory_max_7": 0.97272,
+  "p_top_memory_mean_gap_to_people": 0.05151466666666667,
+  "p_top_memory_median_5": 0.776753,
+  "p_top_memory_median_6": 0.826311,
+  "p_top_memory_median_7": 0.808651,
+  "p_top_memory_min_5": 0.193676,
+  "p_top_memory_min_6": 0.229052,
+  "p_top_memory_min_7": 0.292123,
+  "p_top_memory_n": 8,
+  "p_top_memory_partly_above_hi": [
+   "qwen2.5-coder-32b"
+  ],
+  "p_top_memory_within_loose": [],
+  "p_top_memory_within_loose_n": 0,
+  "p_top_memory_within_strict": [],
+  "p_top_memory_within_strict_n": 0,
+  "weak_models": [
+   "glm-4.7-flash",
+   "llama-3.1-8b-fp8"
+  ]
+ },
+ "design": {
+  "conv_cells_games_max": 40,
+  "conv_cells_games_min": 1,
+  "conv_cells_n": 198,
+  "conv_cells_under10_n": 44,
+  "conv_cells_under5_n": 30,
+  "conv_games_total": 3767,
+  "conv_n24_one_round_cells_n": 15,
+  "exact_logprob_models_n": 7,
+  "labels_n": 18,
+  "logprob_cells_n": 16,
+  "logprob_models_n": 8,
+  "mc_prob_models_n": 1,
+  "model_prompt_cells_n": 34,
+  "models_n": 17,
+  "n24_games_2015": 792,
+  "n24_games_2018": 736,
+  "n24_games_all": 1528,
+  "n24_games_workers": 1028,
+  "n24_one_round_2015": 58,
+  "n24_one_round_2018": 137,
+  "n24_one_round_cells_all": 39,
+  "n24_one_round_cells_pplx": 19,
+  "n24_one_round_cells_workers": 20,
+  "n24_one_round_games_all": 195,
+  "n24_one_round_games_workers": 84,
+  "no_exact_logprob_labels_n": 11,
+  "no_exact_logprob_models_n": 10,
+  "no_logprob_labels_n": 10,
+  "no_logprob_models_n": 9,
+  "pplx_labels_n": 6,
+  "pplx_n24_games": 500,
+  "pplx_n24_one_round_games": 111,
+  "replay_games": 21,
+  "replay_rounds13_rows": 17366,
+  "replay_rows": 23852,
+  "replay_subset_cells": {
+   "deepseek-v4.1-flash/history": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 4103,
+    "rows": 5314,
+    "tp_rows": 1991
+   },
+   "deepseek-v4.1-flash/memory": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 3455,
+    "rows": 6110,
+    "tp_rows": 1864
+   },
+   "glm-5.3/memory": {
+    "fallback_hits": 0,
+    "fallback_rows": 0,
+    "hits": 2352,
+    "rows": 3905,
+    "tp_rows": 1371
+   },
+   "gpt-oss-120b/history": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 3552,
+    "rows": 5314,
+    "tp_rows": 1991
+   },
+   "gpt-oss-120b/memory": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 3310,
+    "rows": 5579,
+    "tp_rows": 1893
+   },
+   "inkling-2-small/memory": {
+    "fallback_hits": 0,
+    "fallback_rows": 1,
+    "hits": 2057,
+    "rows": 3399,
+    "tp_rows": 1151
+   },
+   "sonnet-5-5/history": {
+    "fallback_hits": 171,
+    "fallback_rows": 689,
+    "hits": 3958,
+    "rows": 5314,
+    "tp_rows": 1991
+   },
+   "sonnet-5-5/memory": {
+    "fallback_hits": 77,
+    "fallback_rows": 216,
+    "hits": 3485,
+    "rows": 5579,
+    "tp_rows": 1893
+   }
+  },
+  "replay_subset_models": [
+   "deepseek-v4.1-flash",
+   "glm-5.3",
+   "gpt-oss-120b",
+   "inkling-2-small",
+   "sonnet-5-5"
+  ],
+  "replay_subset_models_n": 5,
+  "replay_subset_rows_max": 6110,
+  "replay_subset_rows_min": 3399,
+  "replay_subset_tp_rows_max": 1991,
+  "replay_subset_tp_rows_min": 1151,
+  "replay_tp_rows": 8868,
+  "workers_labels_n": 12,
+  "workers_no_exact_logprob": [
+   "deepseek-v4.1-flash",
+   "glm-5.3",
+   "gpt-oss-120b",
+   "inkling-2-small",
+   "qwen2.5-coder-32b"
+  ],
+  "workers_no_logprob": [
+   "deepseek-v4.1-flash",
+   "glm-5.3",
+   "gpt-oss-120b",
+   "inkling-2-small"
+  ]
+ },
+ "generated_from": "results/three_experiments (summary_table.json, item*.csv, llm/*.jsonl, replay_t0/*.rows.csv), results/QA_2026-12-02.md",
+ "people": {
+  "band_cm_hi": 0.25,
+  "band_cm_lo": 0.2,
+  "band_rounds_hi": 30.0,
+  "band_rounds_lo": 20.0,
+  "p_top5": 0.546322,
+  "p_top5_hi": 0.642724,
+  "p_top5_lo": 0.478908,
+  "p_top6": 0.652876,
+  "p_top6_hi": 0.74161,
+  "p_top6_lo": 0.574782,
+  "p_top7": 0.734776,
+  "p_top7_hi": 0.787792,
+  "p_top7_lo": 0.689909,
+  "recorded_2015_converged": 5,
+  "recorded_2015_games": 11,
+  "recorded_2015_max_converged_round": 44,
+  "recorded_2015_median_converged_round": 20.0,
+  "recorded_2015_min_converged_round": 16,
+  "recorded_2015_players_max": 96,
+  "recorded_2015_players_min": 23,
+  "recorded_2015_rounds_max": 44,
+  "recorded_2015_rounds_min": 26,
+  "recorded_2018_converged": 10,
+  "recorded_2018_games": 10,
+  "recorded_2018_max_converged_round": 23,
+  "recorded_2018_median_converged_round": 17.5,
+  "recorded_2018_min_converged_round": 11,
+  "recorded_2018_players_max": 30,
+  "recorded_2018_players_min": 18,
+  "recorded_2018_rounds_max": 76,
+  "recorded_2018_rounds_min": 43
+ },
+ "preliminary": {
+  "cells": [
+   "deepseek-v4.1-flash/memory/Critical mass, 2018 design (18 learners + k)",
+   "deepseek-v4.1-flash/memory/Rounds, 2018 N=48",
+   "deepseek-v4.1-flash/memory/Rounds, 2018 N=96",
+   "glm-4.7-flash/history/Critical mass, 2018 design (18 learners + k)",
+   "glm-4.7-flash/history/Rounds, 2018 N=48",
+   "glm-4.7-flash/history/Rounds, 2018 N=96",
+   "glm-5.3/memory/Critical mass, 2018 design (18 learners + k)",
+   "glm-5.3/memory/Critical mass, paper design (N=24)",
+   "glm-5.3/memory/Rounds, 2015 N=24",
+   "glm-5.3/memory/Rounds, 2015 N=48",
+   "glm-5.3/memory/Rounds, 2015 N=96",
+   "glm-5.3/memory/Rounds, 2018 N=24",
+   "glm-5.3/memory/Rounds, 2018 N=48",
+   "glm-5.3/memory/Rounds, 2018 N=96",
+   "gpt-oss-120b/history/Critical mass, 2018 design (18 learners + k)",
+   "gpt-oss-120b/history/Rounds, 2015 N=24",
+   "gpt-oss-120b/history/Rounds, 2015 N=48",
+   "gpt-oss-120b/history/Rounds, 2015 N=96",
+   "gpt-oss-120b/history/Rounds, 2018 N=24",
+   "gpt-oss-120b/history/Rounds, 2018 N=48",
+   "gpt-oss-120b/history/Rounds, 2018 N=96",
+   "gpt-oss-120b/memory/Critical mass, 2018 design (18 learners + k)",
+   "gpt-oss-120b/memory/Rounds, 2018 N=48",
+   "gpt-oss-120b/memory/Rounds, 2018 N=96",
+   "inkling-2-small/memory/Critical mass, 2018 design (18 learners + k)",
+   "inkling-2-small/memory/Critical mass, paper design (N=24)",
+   "inkling-2-small/memory/Rounds, 2015 N=24",
+   "inkling-2-small/memory/Rounds, 2015 N=48",
+   "inkling-2-small/memory/Rounds, 2015 N=96",
+   "inkling-2-small/memory/Rounds, 2018 N=24",
+   "inkling-2-small/memory/Rounds, 2018 N=48",
+   "inkling-2-small/memory/Rounds, 2018 N=96",
+   "llama-3.1-8b-fp8/history/Rounds, 2018 N=96",
+   "sonnet-5-5/history/Critical mass, 2018 design (18 learners + k)",
+   "sonnet-5-5/history/Rounds, 2015 N=24",
+   "sonnet-5-5/history/Rounds, 2015 N=48",
+   "sonnet-5-5/history/Rounds, 2015 N=96",
+   "sonnet-5-5/history/Rounds, 2018 N=24",
+   "sonnet-5-5/history/Rounds, 2018 N=48",
+   "sonnet-5-5/history/Rounds, 2018 N=96",
+   "sonnet-5-5/memory/Critical mass, 2018 design (18 learners + k)",
+   "sonnet-5-5/memory/Rounds, 2018 N=48",
+   "sonnet-5-5/memory/Rounds, 2018 N=96"
+  ],
+  "cm_2018_cells_n": 8,
+  "cm_paper_cells_n": 2,
+  "min_games": 8,
+  "note": "A cell with fewer than 8 finished games is preliminary. It stays in the table and is marked, but it can neither pass nor fail a setting: a count of settings that meet a claim needs every cell the claim names to be non-preliminary, a count of settings that fail needs one non-preliminary cell that fails, and a setting with no non-preliminary cell is left out of the denominators.",
+  "rounds_cells_n": 33
+ },
+ "qa": {
+  "cf_meta_fallback_max_pct": 0.03121318606079523,
+  "cf_open_fallback_max_pct": 0.031,
+  "haiku_replay_history_fallback_hit_pct": 23.173803526448363,
+  "haiku_replay_history_fallback_pct": 1.6644306557102129,
+  "haiku_replay_history_fallback_rows": 397,
+  "haiku_replay_history_hit_pct": 77.93895690088881,
+  "haiku_replay_history_rows": 23852,
+  "haiku_replay_memory_fallback_hit_pct": 18.06451612903226,
+  "haiku_replay_memory_fallback_pct": 1.9495220526580581,
+  "haiku_replay_memory_fallback_rows": 465,
+  "haiku_replay_memory_hit_pct": 62.942310917323496,
+  "haiku_replay_memory_rows": 23852,
+  "ledger_first_utc": "2026-11-25T07:43:15Z",
+  "ledger_last_utc": "2026-12-03T03:49:22Z",
+  "llama33_history_conv_distinct_units": 165,
+  "llama33_history_conv_lines": 202,
+  "llama33_history_conv_repeated_games": 37,
+  "other_pplx_meta_fallback_max_pct": 0.01973050452060677,
+  "pplx_other_fallback_max_pct": 0.02,
+  "s8": {
+   "cells_n": 12,
+   "max_abs_diff_rounds": 0.502,
+   "max_abs_diff_rounds_up": 0.51,
+   "published_optimize_24": 14.44,
+   "published_optimize_max": 15.2,
+   "published_optimize_min": 14.44,
+   "published_threshold_24": 21.83,
+   "random_ties_diff_max": -1.356,
+   "random_ties_diff_min": -1.742,
+   "random_ties_faster_max": 1.742,
+   "random_ties_faster_min": 1.356
+  },
+  "sonnet_fallback_history_cm_pct": 6.01,
+  "sonnet_fallback_history_conv_pct": 14.24,
+  "sonnet_fallback_history_tip_pct": 7.01,
+  "sonnet_fallback_memory_cm_pct": 3.14,
+  "sonnet_fallback_memory_conv_pct": 1.27,
+  "sonnet_fallback_memory_tip_pct": 2.89,
+  "sonnet_meta_fallback_max_pct": 9.453781512605042,
+  "sonnet_meta_fallback_min_pct": 2.67891088819349,
+  "sonnet_meta_history": {
+   "cm": 0.053312893885198435,
+   "conv": 0.09453781512605042,
+   "tip": 0.060797204453920874
+  },
+  "sonnet_meta_memory": {
+   "cm": 0.029181399095913708,
+   "conv": 0.030148423005565864,
+   "tip": 0.0267891088819349
+  },
+  "sonnet_replay_history_fallback_rows": 689,
+  "sonnet_replay_history_rows": 5314
+ },
+ "reproducibility": {
+  "models": [
+   {
+    "api_id": "@cf/google/gemma-4-26b-a4b-it",
+    "dates_utc": "2026-11-25 to 2026-11-30",
+    "label": "gemma-4-26b-a4b",
+    "name": "Gemma 4 26B A4B",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "dates_utc": "2026-11-25 to 2026-11-27",
+    "label": "llama-3.3-70b",
+    "name": "Llama 3.3 70B fp8",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "dates_utc": "2026-11-25 to 2026-11-30",
+    "label": "qwen2.5-coder-32b",
+    "name": "Qwen2.5 Coder 32B",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "dates_utc": "2026-11-25 to 2026-12-01",
+    "label": "llama-4-scout",
+    "name": "Llama 4 Scout 17B",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+    "dates_utc": "2026-11-27 to 2026-12-01",
+    "label": "deepseek-v4.1-flash",
+    "name": "DeepSeek V4.1 Flash (no thinking)",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/qwen/qwen3.8-27b",
+    "dates_utc": "2026-11-25 to 2026-12-01",
+    "label": "qwen3.8-27b",
+    "name": "Qwen3.8 27B (no thinking)",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/zai-org/glm-5.3",
+    "dates_utc": "2026-11-27 to 2026-11-30",
+    "label": "glm-5.3",
+    "name": "GLM 5.3 (low effort)",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/thinkingmachines/inkling-2-small",
+    "dates_utc": "2026-11-27 to 2026-12-01",
+    "label": "inkling-2-small",
+    "name": "Inkling 2 Small (low effort)",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/openai/gpt-oss-120b",
+    "dates_utc": "2026-11-27 to 2026-12-01",
+    "label": "gpt-oss-120b",
+    "name": "gpt-oss 120B (low effort)",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/zai-org/glm-4.7-flash",
+    "dates_utc": "2026-11-27 to 2026-12-01",
+    "label": "glm-4.7-flash",
+    "name": "GLM 4.7 Flash (no thinking)",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "dates_utc": "2026-11-25 to 2026-12-01",
+    "label": "mistral-small-3.1-24b",
+    "name": "Mistral Small 3.1 24B",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+    "dates_utc": "2026-11-25 to 2026-12-01",
+    "label": "llama-3.1-8b-fp8",
+    "name": "Llama 3.1 8B fp8",
+    "provider": "Workers AI"
+   },
+   {
+    "api_id": "anthropic/claude-haiku-5-5",
+    "dates_utc": "2026-12-01",
+    "label": "haiku-5.5",
+    "name": "Claude Haiku 5.5 (no thinking)",
+    "provider": "Perplexity"
+   },
+   {
+    "api_id": "perplexity/glm-5.3-flash",
+    "dates_utc": "2026-12-01",
+    "label": "glm-5.3-flash",
+    "name": "GLM 5.3 Flash (no thinking)",
+    "provider": "Perplexity"
+   },
+   {
+    "api_id": "openai/gpt-6-luna",
+    "dates_utc": "2026-12-01",
+    "label": "gpt-6-luna",
+    "name": "GPT-6 Luna (no reasoning)",
+    "provider": "Perplexity"
+   },
+   {
+    "api_id": "openai/gpt-6-luna",
+    "dates_utc": "2026-12-01 to 2026-12-02",
+    "label": "gpt-6-luna-reason",
+    "name": "GPT-6 Luna (low reasoning)",
+    "provider": "Perplexity"
+   },
+   {
+    "api_id": "anthropic/claude-sonnet-5-5",
+    "dates_utc": "2026-12-01",
+    "label": "sonnet-5-5",
+    "name": "Claude Sonnet 5.5 (no thinking)",
+    "provider": "Perplexity"
+   },
+   {
+    "api_id": "google/gemini-3.5-flash-lite",
+    "dates_utc": "2026-12-01 to 2026-12-03",
+    "label": "gemini-3.5-flash-lite",
+    "name": "Gemini 3.5 Flash Lite",
+    "provider": "Perplexity"
+   }
+  ],
+  "perplexity_first_date": "2026-12-01",
+  "perplexity_last_date": "2026-12-03",
+  "robustness_first_date": "2026-12-02",
+  "robustness_last_date": "2026-12-03",
+  "workers_ai_first_date": "2026-11-25",
+  "workers_ai_last_date": "2026-12-01"
+ },
+ "robustness": {
+  "base_mem_tip": "0.237 [0.234, 0.245]",
+  "cm_rows": [
+   {
+    "games": "12/8",
+    "maj_diff": "+0.09 [+0.04,+0.15]",
+    "prompt": "memory",
+    "strict_diff": "+0.06 [+0.02,+0.12]",
+    "tip_maj": "0.217 [0.194,0.231]",
+    "tip_strict": "0.228 [0.206,0.234]",
+    "variant": "paraphrase"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "+0.01 [-0.07,+0.09]",
+    "prompt": "memory",
+    "strict_diff": "-0.03 [-0.08,+0.02]",
+    "tip_maj": "0.234 [0.206,0.270]",
+    "tip_strict": "0.243 [0.236,0.270]",
+    "variant": "paraphrase-label"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "-0.01 [-0.06,+0.05]",
+    "prompt": "memory",
+    "strict_diff": "-0.01 [-0.06,+0.05]",
+    "tip_maj": "0.242 [0.226,0.260]",
+    "tip_strict": "0.242 [0.226,0.260]",
+    "variant": "names"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "+0.04 [+0.01,+0.08]",
+    "prompt": "memory",
+    "strict_diff": "+0.02 [-0.02,+0.07]",
+    "tip_maj": "0.231 [0.224,0.234]",
+    "tip_strict": "0.234 [0.224,0.243]",
+    "variant": "temp0"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "+0.02 [-0.02,+0.07]",
+    "prompt": "memory",
+    "strict_diff": "+0.02 [-0.02,+0.07]",
+    "tip_maj": "0.234 [0.224,0.243]",
+    "tip_strict": "0.234 [0.224,0.243]",
+    "variant": "temp0.5"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "-0.01 [-0.08,+0.06]",
+    "prompt": "history",
+    "strict_diff": "-0.01 [-0.06,+0.04]",
+    "tip_maj": "n/a",
+    "tip_strict": "n/a",
+    "variant": "paraphrase"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "+0.00 [-0.07,+0.08]",
+    "prompt": "history",
+    "strict_diff": "+0.00 [-0.06,+0.07]",
+    "tip_maj": "n/a",
+    "tip_strict": "n/a",
+    "variant": "paraphrase-label"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "-0.01 [-0.08,+0.06]",
+    "prompt": "history",
+    "strict_diff": "-0.01 [-0.05,+0.03]",
+    "tip_maj": "n/a",
+    "tip_strict": "n/a",
+    "variant": "names"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "+0.03 [-0.04,+0.09]",
+    "prompt": "history",
+    "strict_diff": "+0.02 [-0.04,+0.06]",
+    "tip_maj": "0.386 [n/a]",
+    "tip_strict": "n/a",
+    "variant": "temp0"
+   },
+   {
+    "games": "12/8",
+    "maj_diff": "-0.01 [-0.07,+0.05]",
+    "prompt": "history",
+    "strict_diff": "+0.00 [-0.05,+0.05]",
+    "tip_maj": "n/a",
+    "tip_strict": "n/a",
+    "variant": "temp0.5"
+   }
+  ],
+  "conv_converged": 240,
+  "conv_games": 240,
+  "conv_same_cells": 20,
+  "conv_same_mean_excl0_n": 6,
+  "conv_same_med_excl0_n": 1,
+  "conv_zero_in_all_ci": true,
+  "gemini_q1_yes": 10,
+  "gemini_q2_other": 9,
+  "gemini_q2_yes": 10,
+  "label_hist_maj_diff": "+0.00 [-0.07, +0.08]",
+  "label_hist_strict_diff": "+0.00 [-0.06, +0.07]",
+  "label_mem_maj_diff": "+0.01 [-0.07, +0.09]",
+  "label_mem_maj_diff_same": "+0.01 [-0.06, +0.09]",
+  "label_mem_strict_diff": "-0.03 [-0.08, +0.02]",
+  "label_mem_strict_diff_same": "-0.02 [-0.07, +0.02]",
+  "label_mem_tip_maj": "0.234 [0.206, 0.270]",
+  "label_mem_tip_strict": "0.243 [0.236, 0.270]",
+  "label_vs_paraphrase_mem_maj": "-0.07 [-0.12, -0.04]",
+  "label_vs_paraphrase_mem_strict": "-0.09 [-0.14, -0.04]",
+  "luna_paraphrase_q1_yes": 1,
+  "names_outside_conv": 66,
+  "names_real_replies": 0,
+  "paraphrase_mem_maj_diff": "+0.09 [+0.04, +0.15]",
+  "paraphrase_mem_maj_diff_same": "+0.09 [+0.04, +0.14]",
+  "paraphrase_mem_strict_diff": "+0.06 [+0.02, +0.12]",
+  "paraphrase_mem_strict_diff_same": "+0.06 [+0.02, +0.11]",
+  "paraphrase_mem_tip_maj": "0.217 [0.194, 0.231]",
+  "paraphrase_mem_tip_strict": "0.228 [0.206, 0.234]",
+  "probe_q12_replies": 80,
+  "probe_q3_author_mentions": 0,
+  "probe_q3_replies": 40,
+  "probe_replies": 120,
+  "probe_source_hits": 1,
+  "replay_eq_max_pct": 99.0,
+  "replay_eq_min_pct": 94.65,
+  "replay_max_shift_pts": 1.05,
+  "replay_names_hist_diff": "+0.011 [+0.004, +0.018]",
+  "replay_rows": 2000,
+  "temp0_mem_maj_diff": "+0.04 [+0.01, +0.08]"
+ },
+ "rules": {
+  "imitate": {
+   "cm_2018": 0.0806,
+   "cm_2018_hi": 0.0819,
+   "cm_2018_lo": 0.0795,
+   "cm_paper": 0.12,
+   "next_13plus": 0.8107,
+   "next_13plus_published": 0.811,
+   "next_all": 0.763843,
+   "p_top": null,
+   "rounds_2015_24": {
+    "converged": 1999,
+    "games": 2000,
+    "median": 25.0,
+    "never": false
+   },
+   "rounds_2015_48": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 20.0,
+    "never": false
+   },
+   "rounds_2015_96": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 26.0,
+    "never": false
+   },
+   "rounds_2018_24": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 14.0,
+    "never": false
+   },
+   "rounds_2018_48": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 28.0,
+    "never": false
+   },
+   "rounds_2018_96": {
+    "converged": 1999,
+    "games": 2000,
+    "median": 31.0,
+    "never": false
+   }
+  },
+  "luce": {
+   "cm_2018": 0.1527,
+   "cm_2018_hi": 0.1555,
+   "cm_2018_lo": 0.1497,
+   "cm_paper": 0.15,
+   "next_all": 0.448571,
+   "p_top": [
+    0.42,
+    0.5,
+    0.58
+   ],
+   "rounds_2015_24": {
+    "converged": 974,
+    "games": 2000,
+    "median": 76,
+    "never": true
+   },
+   "rounds_2015_48": {
+    "converged": 1313,
+    "games": 2000,
+    "median": 67.0,
+    "never": false
+   },
+   "rounds_2015_96": {
+    "converged": 0,
+    "games": 2000,
+    "median": 76,
+    "never": true
+   },
+   "rounds_2018_24": {
+    "converged": 1971,
+    "games": 2000,
+    "median": 46.0,
+    "never": false
+   },
+   "rounds_2018_48": {
+    "converged": 229,
+    "games": 2000,
+    "median": 76,
+    "never": true
+   },
+   "rounds_2018_96": {
+    "converged": 0,
+    "games": 2000,
+    "median": 76,
+    "never": true
+   }
+  },
+  "optimize": {
+   "cm_2018": 0.2676,
+   "cm_2018_hi": 0.2693,
+   "cm_2018_lo": 0.2662,
+   "cm_paper": 0.27,
+   "next_13plus": 0.7516,
+   "next_13plus_published": 0.752,
+   "next_all": 0.689346,
+   "p_top": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rounds_2015_24": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 21.0,
+    "never": false
+   },
+   "rounds_2015_48": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 18.0,
+    "never": false
+   },
+   "rounds_2015_96": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 22.0,
+    "never": false
+   },
+   "rounds_2018_24": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 15.0,
+    "never": false
+   },
+   "rounds_2018_48": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 25.0,
+    "never": false
+   },
+   "rounds_2018_96": {
+    "converged": 1999,
+    "games": 2000,
+    "median": 28.0,
+    "never": false
+   }
+  },
+  "threshold": {
+   "cm_2018": 0.2321,
+   "cm_2018_hi": 0.2333,
+   "cm_2018_lo": 0.2307,
+   "cm_paper": 0.24,
+   "next_13plus": 0.8787,
+   "next_13plus_published": 0.879,
+   "next_all": 0.878781,
+   "next_tp": 0.879,
+   "p_top": [
+    0.4166666666666667,
+    0.5,
+    0.5833333333333334
+   ],
+   "rounds_2015_24": {
+    "converged": 1334,
+    "games": 2000,
+    "median": 52.0,
+    "never": false
+   },
+   "rounds_2015_48": {
+    "converged": 1999,
+    "games": 2000,
+    "median": 37.0,
+    "never": false
+   },
+   "rounds_2015_96": {
+    "converged": 1886,
+    "games": 2000,
+    "median": 66.0,
+    "never": false
+   },
+   "rounds_2018_24": {
+    "converged": 2000,
+    "games": 2000,
+    "median": 30.0,
+    "never": false
+   },
+   "rounds_2018_48": {
+    "converged": 1388,
+    "games": 2000,
+    "median": 65.0,
+    "never": false
+   },
+   "rounds_2018_96": {
+    "converged": 706,
+    "games": 2000,
+    "median": 76,
+    "never": true
+   }
+  }
+ },
+ "summary_table_generated_utc": "2026-12-03 14:10",
+ "tolerances": {
+  "loose": {
+   "cm": 0.05,
+   "p_top": 0.15,
+   "rounds": 3
+  },
+  "strict": {
+   "cm": 0.0,
+   "p_top": 0.1,
+   "rounds": 0
+  }
+ }
+}
